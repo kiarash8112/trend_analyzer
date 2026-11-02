@@ -22,6 +22,16 @@ const (
 	menuButtonText  = "Open"
 )
 
+// startIntro takes the reminder hour.
+const startIntro = `Trend Analyzer explains why repos are trending on GitHub, not just which ones.
+
+For every repo on the daily list, it answers:
+1. What problem does it solve?
+2. How did it get popular?
+3. Where was it introduced?
+
+I'll remind you every day at %02d:00 UTC. Send /stop to turn reminders off.`
+
 // TelegramBot opens the site as a Mini App and reminds subscribers to read it every day.
 type TelegramBot struct {
 	api        *telegram.Provider
@@ -102,7 +112,7 @@ func (b *TelegramBot) HandleUpdate(ctx context.Context, u telegram.Update, now t
 	switch command(u.Message.Text) {
 	case "/start":
 		log.Printf("chat %d: /start", chat)
-		text = fmt.Sprintf("See what's trending on GitHub and why. I'll remind you every day at %02d:00 UTC. Send /stop to turn reminders off.", reminderHourUTC)
+		text = fmt.Sprintf(startIntro, reminderHourUTC)
 		if err := b.subs.Add(chat, reminderSlot(now)); err != nil {
 			log.Printf("chat %d: subscribe: %v", chat, err)
 			text = "Something went wrong and reminders are not on. Please send /start again."

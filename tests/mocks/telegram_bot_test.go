@@ -132,6 +132,18 @@ func TestStartThenRemindOncePerDay(t *testing.T) {
 	}
 }
 
+func TestStartIntroducesTheSite(t *testing.T) {
+	sends := stubSend(t)
+	bot, _, _ := newBot(t)
+
+	bot.HandleUpdate(context.Background(), start(1, telegram.ChatTypePrivate, "/start"), at(1, 12))
+	for _, want := range []string{"What problem does it solve?", "How did it get popular?", "Where was it introduced?", "09:00 UTC", "/stop"} {
+		if !strings.Contains(sends.texts[1], want) {
+			t.Errorf("intro misses %q:\n%s", want, sends.texts[1])
+		}
+	}
+}
+
 func TestRemindCatchesUpAfterDowntimeAndRestart(t *testing.T) {
 	sends := stubSend(t)
 	bot, subs, path := newBot(t)
