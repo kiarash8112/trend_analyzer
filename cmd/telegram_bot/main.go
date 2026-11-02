@@ -27,10 +27,11 @@ func main() {
 		log.Fatal("TELEGRAM_WEB_APP_URL must be the site's public https:// address")
 	}
 
-	subs, err := services.OpenSubscribers(cfg.SubscribersFile)
+	subs, err := services.OpenSubscribers(cfg.TelegramDBFile)
 	if err != nil {
 		log.Fatalf("subscribers: %v", err)
 	}
+	defer subs.Close()
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()

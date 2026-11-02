@@ -40,7 +40,11 @@ func (b *TelegramBot) Run(ctx context.Context) error {
 	if err := b.api.SetMenuButton(ctx, menuButtonText, b.webAppURL); err != nil {
 		return err
 	}
-	log.Printf("menu button set, %d subscribers, reminders daily at %02d:00 UTC", b.subs.Count(), reminderHourUTC)
+	count, err := b.subs.Count()
+	if err != nil {
+		return err
+	}
+	log.Printf("menu button set, %d subscribers, reminders daily at %02d:00 UTC", count, reminderHourUTC)
 
 	var wg sync.WaitGroup
 	wg.Go(func() { b.remindLoop(ctx) })
@@ -98,16 +102,18 @@ func (b *TelegramBot) HandleUpdate(ctx context.Context, u telegram.Update, now t
 	switch command(u.Message.Text) {
 	case "/start":
 		log.Printf("chat %d: /start", chat)
+		text = fmt.Sprintf("See what's trending on GitHub and why. I'll remind you every day at %02d:00 UTC. Send /stop to turn reminders off.", reminderHourUTC)
 		if err := b.subs.Add(chat, reminderSlot(now)); err != nil {
 			log.Printf("chat %d: subscribe: %v", chat, err)
+			text = "Something went wrong and reminders are not on. Please send /start again."
 		}
-		text = fmt.Sprintf("See what's trending on GitHub and why. I'll remind you every day at %02d:00 UTC. Send /stop to turn reminders off.", reminderHourUTC)
 	case "/stop":
 		log.Printf("chat %d: /stop", chat)
+		text = "Reminders are off. Send /start to turn them back on."
 		if err := b.subs.Remove(chat); err != nil {
 			log.Printf("chat %d: unsubscribe: %v", chat, err)
+			text = "Something went wrong and reminders are still on. Please send /stop again."
 		}
-		text = "Reminders are off. Send /start to turn them back on."
 	default:
 		// Only the fact: what people write to the bot stays out of the logs.
 		log.Printf("chat %d: other message", chat)
@@ -121,7 +127,11 @@ func (b *TelegramBot) HandleUpdate(ctx context.Context, u telegram.Update, now t
 // Remind sends the current slot's reminder to every chat that has not received it.
 func (b *TelegramBot) Remind(ctx context.Context, now time.Time) {
 	slot := reminderSlot(now)
-	due := b.subs.Due(slot)
+	due, err := b.subs.Due(slot)
+	if err != nil {
+		log.Printf("reminder %s: %v", slot, err)
+		return
+	}
 	if len(due) == 0 {
 		return
 	}

@@ -16,7 +16,7 @@ type Settings struct {
 
 	TelegramBotToken  string
 	TelegramWebAppURL string
-	SubscribersFile   string
+	TelegramDBFile    string
 }
 
 // Load reads settings from the environment, after loading a local .env file if present.
@@ -32,7 +32,7 @@ func Load() Settings {
 
 		TelegramBotToken:  os.Getenv("TELEGRAM_BOT_TOKEN"),
 		TelegramWebAppURL: os.Getenv("TELEGRAM_WEB_APP_URL"),
-		SubscribersFile:   getEnv("SUBSCRIBERS_FILE", ".data/telegram_subscribers.json"),
+		TelegramDBFile:    getEnv("TELEGRAM_DB_FILE", ".data/telegram.db"),
 	}
 }
 

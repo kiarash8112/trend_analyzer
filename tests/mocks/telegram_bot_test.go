@@ -9,8 +9,11 @@ import (
 	"log"
 	"net/http"
 	"os"
+	"os/exec"
 	"path/filepath"
+	"slices"
 	"strings"
+	"syscall"
 	"testing"
 	"time"
 
@@ -60,14 +63,39 @@ func stubSend(t *testing.T) *sent {
 	return s
 }
 
-func newBot(t *testing.T) (*services.TelegramBot, *services.Subscribers, string) {
+func openSubs(t *testing.T, path string) *services.Subscribers {
 	t.Helper()
-	dir := t.TempDir()
-	path := filepath.Join(dir, "data", "subs.json")
 	subs, err := services.OpenSubscribers(path)
 	if err != nil {
 		t.Fatal(err)
 	}
+	t.Cleanup(func() { subs.Close() })
+	return subs
+}
+
+func has(t *testing.T, subs *services.Subscribers, chat int64) bool {
+	t.Helper()
+	ok, err := subs.Has(chat)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return ok
+}
+
+func due(t *testing.T, subs *services.Subscribers, slot string) []int64 {
+	t.Helper()
+	chats, err := subs.Due(slot)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return chats
+}
+
+func newBot(t *testing.T) (*services.TelegramBot, *services.Subscribers, string) {
+	t.Helper()
+	dir := t.TempDir()
+	path := filepath.Join(dir, "data", "subs.db")
+	subs := openSubs(t, path)
 	return services.NewTelegramBot(telegram.New(testToken), subs, dir, "https://example.com"), subs, path
 }
 
@@ -117,12 +145,70 @@ func TestRemindCatchesUpAfterDowntimeAndRestart(t *testing.T) {
 		t.Fatal("expected one reminder after downtime")
 	}
 
-	reopened, err := services.OpenSubscribers(path)
+	reopened := openSubs(t, path)
+	if !has(t, reopened, 1) || len(due(t, reopened, "2026-11-02")) != 0 {
+		t.Error("the sent slot should survive a restart")
+	}
+}
+
+// The child process subscribes chats and dies by SIGKILL, with no chance to close the database.
+func TestSubscribersSurviveACrash(t *testing.T) {
+	const envPath = "TEST_CRASH_DB"
+	if path := os.Getenv(envPath); path != "" {
+		subs, err := services.OpenSubscribers(path)
+		if err != nil {
+			t.Fatal(err)
+		}
+		for chat := int64(1); chat <= 10; chat++ {
+			if err := subs.Add(chat, "2026-11-01"); err != nil {
+				t.Fatal(err)
+			}
+		}
+		if err := subs.MarkReminded(7, "2026-11-02"); err != nil {
+			t.Fatal(err)
+		}
+		syscall.Kill(os.Getpid(), syscall.SIGKILL)
+		select {}
+	}
+
+	path := filepath.Join(t.TempDir(), "subs.db")
+	cmd := exec.Command(os.Args[0], "-test.run=^TestSubscribersSurviveACrash$")
+	cmd.Env = append(os.Environ(), envPath+"="+path)
+	out, err := cmd.CombinedOutput()
+	var exit *exec.ExitError
+	if !errors.As(err, &exit) || exit.Sys().(syscall.WaitStatus).Signal() != syscall.SIGKILL {
+		t.Fatalf("child should die by SIGKILL, got %v:\n%s", err, out)
+	}
+
+	subs := openSubs(t, path)
+	if n, err := subs.Count(); err != nil || n != 10 {
+		t.Errorf("Count = %d, %v; want 10", n, err)
+	}
+	if chats := due(t, subs, "2026-11-02"); len(chats) != 9 || slices.Contains(chats, 7) {
+		t.Errorf("the slot sent before the crash was lost: due = %v", chats)
+	}
+}
+
+func TestSaveFailureIsToldToTheUser(t *testing.T) {
+	sends := stubSend(t)
+	bot, subs, _ := newBot(t)
+	subs.Close()
+
+	bot.HandleUpdate(context.Background(), start(1, telegram.ChatTypePrivate, "/start"), at(1, 12))
+	if !strings.Contains(sends.texts[1], "not on") {
+		t.Errorf("reply = %q", sends.texts[1])
+	}
+}
+
+func TestDatabaseIsPrivate(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "subs.db")
+	openSubs(t, path)
+	info, err := os.Stat(path)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !reopened.Has(1) || len(reopened.Due("2026-11-02")) != 0 {
-		t.Error("the sent slot should survive a restart")
+	if info.Mode().Perm() != 0o600 {
+		t.Errorf("mode = %o", info.Mode().Perm())
 	}
 }
 
@@ -135,17 +221,17 @@ func TestStopAndBlockedChatsLeaveTheList(t *testing.T) {
 	subs.Add(3, "")
 
 	bot.HandleUpdate(ctx, start(1, telegram.ChatTypePrivate, "/stop"), at(1, 12))
-	if subs.Has(1) {
+	if has(t, subs, 1) {
 		t.Error("/stop should unsubscribe")
 	}
 
 	sends.refuse[2] = `{"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}`
 	sends.refuse[3] = `{"ok":false,"error_code":500,"description":"Internal Server Error"}`
 	bot.Remind(ctx, at(1, 12))
-	if subs.Has(2) {
+	if has(t, subs, 2) {
 		t.Error("a blocked chat should be dropped")
 	}
-	if !subs.Has(3) || len(subs.Due("2026-11-01")) != 1 {
+	if !has(t, subs, 3) || len(due(t, subs, "2026-11-01")) != 1 {
 		t.Error("a temporary failure should keep the chat due for a retry")
 	}
 }
@@ -181,7 +267,7 @@ func TestIgnoresGroupChats(t *testing.T) {
 	bot, subs, _ := newBot(t)
 
 	bot.HandleUpdate(context.Background(), start(-5, "group", "/start"), at(1, 12))
-	if subs.Has(-5) || len(sends.texts) != 0 {
+	if has(t, subs, -5) || len(sends.texts) != 0 {
 		t.Error("group chats should be ignored: Web App buttons only work in private chats")
 	}
 }
@@ -189,10 +275,7 @@ func TestIgnoresGroupChats(t *testing.T) {
 func TestReminderNamesTheLatestReport(t *testing.T) {
 	sends := stubSend(t)
 	dir := t.TempDir()
-	subs, err := services.OpenSubscribers(filepath.Join(dir, "subs.json"))
-	if err != nil {
-		t.Fatal(err)
-	}
+	subs := openSubs(t, filepath.Join(dir, "subs.db"))
 	for name, body := range map[string]string{
 		"2026-10-29-daily.json": `[{}]`,
 		"2026-10-30-daily.json": `[{},{},{}]`,
