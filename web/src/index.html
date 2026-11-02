@@ -2,6 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      // Telegram adds tgWebApp* to the URL hash; other visitors skip this blocking script.
+      if (/tgWebApp/.test(location.hash)) {
+        document.write('<script src="https://telegram.org/js/telegram-web-app.js"><\/script>');
+      }
+    </script>
     <title>Trend Analyzer</title>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
