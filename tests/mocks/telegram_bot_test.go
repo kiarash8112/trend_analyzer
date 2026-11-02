@@ -13,6 +13,7 @@ import (
 	"path/filepath"
 	"slices"
 	"strings"
+	"sync"
 	"syscall"
 	"testing"
 	"time"
@@ -69,8 +70,16 @@ func openSubs(t *testing.T, path string) *services.Subscribers {
 	if err != nil {
 		t.Fatal(err)
 	}
-	t.Cleanup(func() { subs.Close() })
 	return subs
+}
+
+func readFile(t *testing.T, path string) string {
+	t.Helper()
+	data, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return string(data)
 }
 
 func has(t *testing.T, subs *services.Subscribers, chat int64) bool {
@@ -94,7 +103,7 @@ func due(t *testing.T, subs *services.Subscribers, slot string) []int64 {
 func newBot(t *testing.T) (*services.TelegramBot, *services.Subscribers, string) {
 	t.Helper()
 	dir := t.TempDir()
-	path := filepath.Join(dir, "data", "subs.db")
+	path := filepath.Join(dir, "data", "subs.json")
 	subs := openSubs(t, path)
 	return services.NewTelegramBot(telegram.New(testToken), subs, dir, "https://example.com"), subs, path
 }
@@ -163,9 +172,9 @@ func TestRemindCatchesUpAfterDowntimeAndRestart(t *testing.T) {
 	}
 }
 
-// The child process subscribes chats and dies by SIGKILL, with no chance to close the database.
+// The child process subscribes chats and dies by SIGKILL, with nothing left to flush.
 func TestSubscribersSurviveACrash(t *testing.T) {
-	const envPath = "TEST_CRASH_DB"
+	const envPath = "TEST_CRASH_FILE"
 	if path := os.Getenv(envPath); path != "" {
 		subs, err := services.OpenSubscribers(path)
 		if err != nil {
@@ -183,7 +192,7 @@ func TestSubscribersSurviveACrash(t *testing.T) {
 		select {}
 	}
 
-	path := filepath.Join(t.TempDir(), "subs.db")
+	path := filepath.Join(t.TempDir(), "subs.json")
 	cmd := exec.Command(os.Args[0], "-test.run=^TestSubscribersSurviveACrash$")
 	cmd.Env = append(os.Environ(), envPath+"="+path)
 	out, err := cmd.CombinedOutput()
@@ -203,8 +212,10 @@ func TestSubscribersSurviveACrash(t *testing.T) {
 
 func TestSaveFailureIsToldToTheUser(t *testing.T) {
 	sends := stubSend(t)
-	bot, subs, _ := newBot(t)
-	subs.Close()
+	bot, _, path := newBot(t)
+	if err := os.RemoveAll(filepath.Dir(path)); err != nil {
+		t.Fatal(err)
+	}
 
 	bot.HandleUpdate(context.Background(), start(1, telegram.ChatTypePrivate, "/start"), at(1, 12))
 	if !strings.Contains(sends.texts[1], "not on") {
@@ -212,8 +223,76 @@ func TestSaveFailureIsToldToTheUser(t *testing.T) {
 	}
 }
 
-func TestDatabaseIsPrivate(t *testing.T) {
-	path := filepath.Join(t.TempDir(), "subs.db")
+func TestFileCanBeReadByPeople(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "subs.json")
+	subs := openSubs(t, path)
+	if got := readFile(t, path); !strings.Contains(got, `"subscriber_count": 0`) {
+		t.Errorf("a new file should exist and be empty:\n%s", got)
+	}
+
+	subs.Add(237452127, "2026-11-02")
+	subs.Add(5, "2026-11-01")
+	subs.Remove(5)
+
+	got := readFile(t, path)
+	for _, want := range []string{`"subscriber_count": 1`, `"chat_id": 237452127`, `"last_slot": "2026-11-02"`} {
+		if !strings.Contains(got, want) {
+			t.Errorf("file misses %q:\n%s", want, got)
+		}
+	}
+	if _, err := os.Stat(path + ".tmp"); !errors.Is(err, os.ErrNotExist) {
+		t.Errorf("temporary file left behind: %v", err)
+	}
+}
+
+// The file is the only copy, so what it says is what the bot does.
+func TestBotFollowsTheFile(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "subs.json")
+	subs := openSubs(t, path)
+	subs.Add(1, "2026-11-01")
+
+	body := `{"subscribers":[{"chat_id":2,"last_slot":"2026-11-01"}]}`
+	if err := os.WriteFile(path, []byte(body), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if has(t, subs, 1) || !has(t, subs, 2) {
+		t.Errorf("the bot ignored an edit:\n%s", readFile(t, path))
+	}
+}
+
+func TestBrokenFileIsNeverOverwritten(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "subs.json")
+	const broken = `{"subscribers":[{"chat_id":1,`
+	if err := os.WriteFile(path, []byte(broken), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := services.OpenSubscribers(path); err == nil {
+		t.Error("opening a broken file should fail")
+	}
+
+	if got := readFile(t, path); got != broken {
+		t.Errorf("file changed: %q", got)
+	}
+}
+
+func TestConcurrentChangesAllLand(t *testing.T) {
+	subs := openSubs(t, filepath.Join(t.TempDir(), "subs.json"))
+	var wg sync.WaitGroup
+	for chat := int64(1); chat <= 20; chat++ {
+		wg.Go(func() {
+			if err := subs.Add(chat, "2026-11-01"); err != nil {
+				t.Error(err)
+			}
+		})
+	}
+	wg.Wait()
+	if n, err := subs.Count(); err != nil || n != 20 {
+		t.Errorf("Count = %d, %v; want 20", n, err)
+	}
+}
+
+func TestFileIsPrivate(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "subs.json")
 	openSubs(t, path)
 	info, err := os.Stat(path)
 	if err != nil {
@@ -287,7 +366,7 @@ func TestIgnoresGroupChats(t *testing.T) {
 func TestReminderNamesTheLatestReport(t *testing.T) {
 	sends := stubSend(t)
 	dir := t.TempDir()
-	subs := openSubs(t, filepath.Join(dir, "subs.db"))
+	subs := openSubs(t, filepath.Join(dir, "subs.json"))
 	for name, body := range map[string]string{
 		"2026-10-29-daily.json": `[{}]`,
 		"2026-10-30-daily.json": `[{},{},{}]`,

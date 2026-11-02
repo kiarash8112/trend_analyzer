@@ -30,7 +30,7 @@ COPY --from=build /usr/local/bin/xray /usr/local/bin/xray
 COPY cmd/telegram_bot/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
 ENV TELEGRAM_WEB_APP_URL=https://trend-analyzer.pages.dev \
-    TELEGRAM_DB_FILE=/data/telegram.db \
+    TELEGRAM_SUBSCRIBERS_FILE=/data/subscribers.json \
     REPORTS_DIR=/reports
 
 USER bot

@@ -1,108 +1,200 @@
 package services
 
 import (
-	"database/sql"
+	"encoding/json"
+	"errors"
 	"fmt"
+	"io/fs"
+	"maps"
 	"os"
 	"path/filepath"
-
-	_ "modernc.org/sqlite" // Pure Go driver, so the bot builds and deploys without cgo.
+	"slices"
+	"sync"
 )
 
-// WAL keeps readers and the writer out of each other's way. synchronous(FULL) syncs every
-// commit to disk, so a subscriber the bot has saved survives a process crash or a power cut.
-const subscribersPragmas = "?_pragma=busy_timeout(5000)&_pragma=journal_mode(WAL)&_pragma=synchronous(FULL)"
-
-const subscribersSchema = `CREATE TABLE IF NOT EXISTS subscribers (
-	chat_id   INTEGER PRIMARY KEY,
-	last_slot TEXT NOT NULL
-)`
-
-// Subscribers is a SQLite table of the chats that get the daily reminder.
-// Each chat maps to the reminder slot it last received, so a restart never sends a slot twice.
-type Subscribers struct {
-	db *sql.DB
+type subscriberRecord struct {
+	ChatID   int64  `json:"chat_id"`
+	LastSlot string `json:"last_slot"`
 }
 
-// OpenSubscribers opens the database at path, creating it if it does not exist yet.
+// subscribersFile is the file's layout. The count is only there for people reading the file:
+// reading ignores it and every write recomputes it.
+type subscribersFile struct {
+	SubscriberCount int                `json:"subscriber_count"`
+	Subscribers     []subscriberRecord `json:"subscribers"`
+}
+
+// Subscribers is a JSON file of the chats that get the daily reminder.
+// Each chat maps to the reminder slot it last received, so a restart never sends a slot twice.
+// The file is the only copy: every call reads it, and every change rewrites it.
+type Subscribers struct {
+	mu   sync.Mutex // The poll and reminder loops both use the file.
+	path string
+}
+
+// OpenSubscribers checks the file at path, creating it if it does not exist yet. Creating it
+// now means it can be read right away, and a disk the bot cannot write to stops it at startup
+// instead of failing the first /start.
 func OpenSubscribers(path string) (*Subscribers, error) {
 	if err := os.MkdirAll(filepath.Dir(path), 0o700); err != nil {
 		return nil, err
 	}
-	// Create the file first: chat IDs are private, and SQLite's WAL files copy its mode.
-	f, err := os.OpenFile(path, os.O_CREATE|os.O_RDWR, 0o600)
-	if err != nil {
+	s := &Subscribers{path: path}
+	if _, err := os.Stat(path); errors.Is(err, fs.ErrNotExist) {
+		if err := s.write(map[int64]string{}); err != nil {
+			return nil, err
+		}
+	}
+	if _, err := s.read(); err != nil {
 		return nil, err
 	}
-	if err := f.Close(); err != nil {
-		return nil, err
-	}
-
-	db, err := sql.Open("sqlite", path+subscribersPragmas)
-	if err != nil {
-		return nil, err
-	}
-	// One connection: the bot has little traffic and this rules out write contention.
-	db.SetMaxOpenConns(1)
-	if _, err := db.Exec(subscribersSchema); err != nil {
-		db.Close()
-		return nil, fmt.Errorf("open %s: %w", path, err)
-	}
-	return &Subscribers{db: db}, nil
-}
-
-// Close closes the database.
-func (s *Subscribers) Close() error {
-	return s.db.Close()
+	return s, nil
 }
 
 // Add subscribes a chat, counting slot as already received. Existing chats are left alone.
 func (s *Subscribers) Add(chatID int64, slot string) error {
-	_, err := s.db.Exec(`INSERT INTO subscribers (chat_id, last_slot) VALUES (?, ?)
-		ON CONFLICT (chat_id) DO NOTHING`, chatID, slot)
-	return err
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
+	if err != nil {
+		return err
+	}
+	if _, ok := chats[chatID]; ok {
+		return nil
+	}
+	chats[chatID] = slot
+	return s.write(chats)
 }
 
 // Remove unsubscribes a chat.
 func (s *Subscribers) Remove(chatID int64) error {
-	_, err := s.db.Exec(`DELETE FROM subscribers WHERE chat_id = ?`, chatID)
-	return err
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
+	if err != nil {
+		return err
+	}
+	if _, ok := chats[chatID]; !ok {
+		return nil
+	}
+	delete(chats, chatID)
+	return s.write(chats)
 }
 
 // Has reports whether a chat is subscribed.
 func (s *Subscribers) Has(chatID int64) (bool, error) {
-	var has bool
-	err := s.db.QueryRow(`SELECT EXISTS (SELECT 1 FROM subscribers WHERE chat_id = ?)`, chatID).Scan(&has)
-	return has, err
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
+	if err != nil {
+		return false, err
+	}
+	_, ok := chats[chatID]
+	return ok, nil
 }
 
 // Count returns the number of subscribed chats.
 func (s *Subscribers) Count() (int, error) {
-	var n int
-	err := s.db.QueryRow(`SELECT COUNT(*) FROM subscribers`).Scan(&n)
-	return n, err
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
+	return len(chats), err
 }
 
 // Due returns the chats that have not received slot yet.
 func (s *Subscribers) Due(slot string) ([]int64, error) {
-	rows, err := s.db.Query(`SELECT chat_id FROM subscribers WHERE last_slot <> ? ORDER BY chat_id`, slot)
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
 	if err != nil {
 		return nil, err
 	}
-	defer rows.Close()
 	var out []int64
-	for rows.Next() {
-		var id int64
-		if err := rows.Scan(&id); err != nil {
-			return nil, err
+	for _, id := range slices.Sorted(maps.Keys(chats)) {
+		if chats[id] != slot {
+			out = append(out, id)
 		}
-		out = append(out, id)
 	}
-	return out, rows.Err()
+	return out, nil
 }
 
 // MarkReminded records that a chat received slot. A chat that unsubscribed meanwhile stays out.
 func (s *Subscribers) MarkReminded(chatID int64, slot string) error {
-	_, err := s.db.Exec(`UPDATE subscribers SET last_slot = ? WHERE chat_id = ?`, slot, chatID)
-	return err
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	chats, err := s.read()
+	if err != nil {
+		return err
+	}
+	if _, ok := chats[chatID]; !ok {
+		return nil
+	}
+	chats[chatID] = slot
+	return s.write(chats)
+}
+
+// read returns an error for a file it cannot parse, so a bad edit is never overwritten.
+func (s *Subscribers) read() (map[int64]string, error) {
+	data, err := os.ReadFile(s.path)
+	if err != nil {
+		return nil, err
+	}
+	var file subscribersFile
+	if err := json.Unmarshal(data, &file); err != nil {
+		return nil, fmt.Errorf("read %s: %w", s.path, err)
+	}
+	chats := make(map[int64]string, len(file.Subscribers))
+	for _, r := range file.Subscribers {
+		chats[r.ChatID] = r.LastSlot
+	}
+	return chats, nil
+}
+
+// write replaces the file in one step and syncs it, so a crash or power cut leaves either the
+// old list or the new one, never part of a file.
+func (s *Subscribers) write(chats map[int64]string) error {
+	file := subscribersFile{SubscriberCount: len(chats), Subscribers: make([]subscriberRecord, 0, len(chats))}
+	for _, id := range slices.Sorted(maps.Keys(chats)) {
+		file.Subscribers = append(file.Subscribers, subscriberRecord{ChatID: id, LastSlot: chats[id]})
+	}
+	data, err := json.MarshalIndent(file, "", "  ")
+	if err != nil {
+		return err
+	}
+
+	tmp := s.path + ".tmp"
+	if err := writeSynced(tmp, append(data, '\n')); err != nil {
+		return err
+	}
+	if err := os.Rename(tmp, s.path); err != nil {
+		return err
+	}
+	return syncDir(filepath.Dir(s.path))
+}
+
+// writeSynced creates the file for the bot's user only, because chat IDs are private.
+func writeSynced(path string, data []byte) error {
+	f, err := os.OpenFile(path, os.O_CREATE|os.O_WRONLY|os.O_TRUNC, 0o600)
+	if err != nil {
+		return err
+	}
+	if _, err := f.Write(data); err != nil {
+		f.Close()
+		return err
+	}
+	if err := f.Sync(); err != nil {
+		f.Close()
+		return err
+	}
+	return f.Close()
+}
+
+// syncDir makes a rename survive a power cut.
+func syncDir(path string) error {
+	d, err := os.Open(path)
+	if err != nil {
+		return err
+	}
+	defer d.Close()
+	return d.Sync()
 }

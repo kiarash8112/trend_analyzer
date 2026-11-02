@@ -14,9 +14,9 @@ type Settings struct {
 	CacheDir   string
 	ReportsDir string
 
-	TelegramBotToken  string
-	TelegramWebAppURL string
-	TelegramDBFile    string
+	TelegramBotToken        string
+	TelegramWebAppURL       string
+	TelegramSubscribersFile string
 }
 
 // Load reads settings from the environment, after loading a local .env file if present.
@@ -30,9 +30,9 @@ func Load() Settings {
 		CacheDir:   getEnv("CACHE_DIR", ".cache/insights"),
 		ReportsDir: getEnv("REPORTS_DIR", "reports"),
 
-		TelegramBotToken:  os.Getenv("TELEGRAM_BOT_TOKEN"),
-		TelegramWebAppURL: os.Getenv("TELEGRAM_WEB_APP_URL"),
-		TelegramDBFile:    getEnv("TELEGRAM_DB_FILE", ".data/telegram.db"),
+		TelegramBotToken:        os.Getenv("TELEGRAM_BOT_TOKEN"),
+		TelegramWebAppURL:       os.Getenv("TELEGRAM_WEB_APP_URL"),
+		TelegramSubscribersFile: getEnv("TELEGRAM_SUBSCRIBERS_FILE", ".data/subscribers.json"),
 	}
 }
 
