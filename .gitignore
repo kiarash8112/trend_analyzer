@@ -17,3 +17,6 @@
 
 # Telegram subscribers (chat IDs)
 .data/
+
+# Impeccable design tool output
+.impeccable/
