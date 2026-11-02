@@ -1,0 +1,6 @@
+# Only go.mod, go.sum, cmd/ and src/ are needed. Keeping the rest out also keeps .env out of the build.
+*
+!go.mod
+!go.sum
+!cmd
+!src
