@@ -3,9 +3,13 @@
   <ol>
     @for (e of events(); track $index) {
       <li>
-        <span class="mono">{{ e.date }}</span>
+        @if (markDay(e.date); as day) {
+          <span><app-date-mark [mark]="day" /></span>
+        } @else {
+          <span class="mono">{{ e.date }}</span>
+        }
         <span>
-          {{ e.event }}
+          <app-marked-text [text]="e.event" />&ngsp;
           @if (e.source_url) {
             <a [href]="e.source_url" target="_blank" rel="noopener">{{ e.source_url | host }}</a>
           }

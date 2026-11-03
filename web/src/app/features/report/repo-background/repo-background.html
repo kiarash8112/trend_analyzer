@@ -1,8 +1,8 @@
 <section class="spread">
   <h3>How it spread</h3>
-  <p>{{ insight().how_it_spread }}</p>
+  <p><app-marked-text [text]="insight().how_it_spread" /></p>
   <p class="fact">
-    <b>Launched on</b> {{ insight().launch_channel }}
+    <b>Launched on</b> <app-marked-text [text]="insight().launch_channel" />&ngsp;
     @if (insight().launch_url) {
       <a [href]="insight().launch_url" target="_blank" rel="noopener">{{
         insight().launch_url | host

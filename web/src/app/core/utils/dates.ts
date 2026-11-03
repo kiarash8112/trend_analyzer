@@ -36,3 +36,11 @@ export function spanLabel(ms: number): string {
 function plural(n: number, unit: string): string {
   return `${n} ${unit}${n === 1 ? '' : 's'}`;
 }
+
+/** The parts of "YYYY-MM-DD" or "YYYY-MM"; month is 0-based, day is null when only the month is known. */
+export function dayParts(
+  value: string,
+): { year: number; month: number; day: number | null } | null {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(value);
+  return m ? { year: +m[1], month: +m[2] - 1, day: m[3] ? +m[3] : null } : null;
+}

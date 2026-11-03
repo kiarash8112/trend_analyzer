@@ -1,0 +1,13 @@
+<ng-container>{{ mark().lead }}</ng-container
+><span class="tag">
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    <path d="M2.5 2.5h5.2l5.8 5.8-5.2 5.2-5.8-5.8z" />
+    <circle cx="5.6" cy="5.6" r="0.8" />
+  </svg>
+  @for (version of mark().versions; track $index) {
+    @if ($index) {
+      <span class="to">to</span>
+    }
+    <span>{{ version }}</span>
+  }
+</span>

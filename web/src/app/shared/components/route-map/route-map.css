@@ -40,6 +40,19 @@ svg {
   stroke-width: 4;
 }
 
+.stop,
+.now {
+  transition:
+    fill 160ms var(--ease),
+    stroke 160ms var(--ease);
+}
+
+.stop.lit,
+.now.lit {
+  fill: var(--cobalt-deep);
+  stroke: var(--wash-rule);
+}
+
 .tick {
   stroke: var(--wash-rule);
 }
@@ -97,6 +110,14 @@ svg {
   font-size: 10.5px;
   font-weight: 400;
   color: var(--muted);
+}
+
+.event.lit {
+  border-color: var(--cobalt);
+}
+
+.event.lit .date {
+  color: var(--cobalt-deep);
 }
 
 .strip {

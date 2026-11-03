@@ -69,7 +69,7 @@
 <div class="card" aria-live="polite">
   <p class="date">{{ current().date }}</p>
   <p class="since mono">{{ current().since }}</p>
-  <p class="event">{{ current().event }}</p>
+  <p class="event"><app-marked-text [text]="current().event" [linked]="false" /></p>
   @if (current().sourceUrl) {
     <a class="source" [href]="current().sourceUrl" target="_blank" rel="noopener">{{
       current().sourceUrl | host

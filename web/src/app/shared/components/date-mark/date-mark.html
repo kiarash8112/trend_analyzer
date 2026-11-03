@@ -1,0 +1,13 @@
+<ng-container>{{ mark().lead }}</ng-container
+><time
+  [attr.datetime]="mark().datetime"
+  [attr.tabindex]="canPoint() ? 0 : null"
+  [attr.title]="stop() !== null ? 'A stop on this repo’s route' : null"
+  [class.pointable]="canPoint()"
+  (mouseenter)="point()"
+  (mouseleave)="leave()"
+  (focus)="point()"
+  (blur)="leave()"
+  (click)="point()"
+  ><span class="dot" aria-hidden="true"></span>{{ mark().label }}</time
+>

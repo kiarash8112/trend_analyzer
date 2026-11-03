@@ -25,6 +25,7 @@
         @if (s.span) {
           <rect
             class="stop"
+            [class.lit]="isLit(s.times)"
             [attr.x]="s.x - 9"
             [attr.y]="s.y - 9"
             [attr.width]="s.span + 18"
@@ -34,6 +35,7 @@
         } @else {
           <circle
             [class]="s.now ? 'now' : 'stop'"
+            [class.lit]="isLit(s.times)"
             [attr.cx]="s.x"
             [attr.cy]="s.y"
             [attr.r]="s.now ? 11 : 7"
@@ -55,11 +57,12 @@
         <p
           class="event"
           [class.end]="lb.alignEnd"
+          [class.lit]="isLit(lb.times)"
           [style.margin-left.%]="lb.left"
           [style.width.%]="l.labelWidth"
         >
           <span class="date mono">{{ lb.date }}</span>
-          {{ lb.text }}
+          <app-marked-text [text]="lb.text" [linked]="false" />
         </p>
       }
     }

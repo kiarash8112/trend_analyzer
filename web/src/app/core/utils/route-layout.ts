@@ -7,6 +7,8 @@ export interface RouteStop {
   /** Width of an interchange pill when several events fall on nearly the same day; 0 for a station. */
   span: number;
   now: boolean;
+  /** Timestamps of the events at this stop. */
+  times: number[];
 }
 
 export interface RouteLabel {
@@ -17,6 +19,7 @@ export interface RouteLabel {
   alignEnd: boolean;
   text: string;
   date: string;
+  times: number[];
   /** Connector from the station to the label row, in route units. */
   x: number;
   y1: number;
@@ -52,6 +55,7 @@ export interface StripStation {
   sourceUrl: string;
   /** How long after the event before it. */
   since: string;
+  time: number;
 }
 
 /** A repo's route small enough for a phone: the same line, one selectable station per event. */
@@ -175,6 +179,7 @@ export function routeLayout(insight: Insight, reportDay: number): RouteLayout | 
       y: sy,
       span: g.length > 1 ? x(g.at(-1)!.t) - sx : 0,
       now: i === groups.length - 1,
+      times: g.map((e) => e.t),
     });
 
     const alignEnd = sx + LABEL_WIDTH > WIDTH;
@@ -192,7 +197,8 @@ export function routeLayout(insight: Insight, reportDay: number): RouteLayout | 
       side,
       alignEnd,
       text: g.map((e) => e.event).join(' · '),
-      date: g[0].date,
+      date: dayLabel(g[0].date),
+      times: g.map((e) => e.t),
       x: sx,
       y1: side === 'above' ? 0 : sy + 10,
       y2: side === 'above' ? sy - 10 : HEIGHT,
@@ -214,7 +220,7 @@ export function routeLayout(insight: Insight, reportDay: number): RouteLayout | 
     stops,
     labels,
     months,
-    start: isoDay(start),
+    start: dayLabel(isoDay(start)),
     eventCount: events.length,
   };
 }
@@ -251,6 +257,7 @@ export function routeStripLayout(insight: Insight, reportDay: number): RouteStri
         date: dayLabel(e.date),
         event: e.event,
         sourceUrl: e.source_url,
+        time: e.t,
         since: !before
           ? 'First event'
           : e.t === before.t

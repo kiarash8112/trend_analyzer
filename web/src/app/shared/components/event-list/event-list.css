@@ -6,7 +6,7 @@ ol {
 
 li {
   display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
+  grid-template-columns: 136px minmax(0, 1fr);
   gap: 12px;
   padding: 4px 0;
   font-size: 15px;

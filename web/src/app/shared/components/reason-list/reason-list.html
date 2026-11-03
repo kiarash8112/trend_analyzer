@@ -1,7 +1,7 @@
 <ol>
   @for (reason of reasons(); track $index) {
     <li>
-      <span>{{ reason }}</span>
+      <span><app-marked-text [text]="reason" /></span>
     </li>
   }
 </ol>

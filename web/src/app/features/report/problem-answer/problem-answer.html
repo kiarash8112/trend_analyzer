@@ -1,8 +1,8 @@
 <div class="stop">
   <h2>The problem</h2>
-  <p>{{ problem() }}</p>
+  <p><app-marked-text [text]="problem()" /></p>
 </div>
 <div class="stop answer">
   <h2>{{ repoName() }}’s answer</h2>
-  <p>{{ solution() }}</p>
+  <p><app-marked-text [text]="solution()" /></p>
 </div>

@@ -1,0 +1,42 @@
+/* Keeps an opening bracket on the same line as the date. */
+:host {
+  white-space: nowrap;
+}
+
+time {
+  font: 500 0.9em var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  word-spacing: -0.18em;
+  color: var(--cobalt-deep);
+  white-space: nowrap;
+  border-radius: 3px;
+  transition:
+    background-color 160ms var(--ease),
+    box-shadow 160ms var(--ease);
+}
+
+.dot {
+  display: inline-block;
+  width: 0.68em;
+  height: 0.68em;
+  margin-right: 0.36em;
+  border-radius: 50%;
+  border: 2px solid var(--rule-2);
+  background: var(--surface);
+  vertical-align: -0.02em;
+}
+
+:host(.on-route) .dot {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+}
+
+.pointable {
+  cursor: pointer;
+}
+
+.pointable:hover,
+.pointable:focus-visible {
+  background: var(--wash);
+  box-shadow: 0 0 0 2px var(--wash);
+}

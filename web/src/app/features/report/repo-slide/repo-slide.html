@@ -6,13 +6,11 @@
 <p class="meta">
   <span class="stars">+{{ repo().stars_in_period | number }} today</span>
   @if (insight(); as i) {
-    <span
-      >Launched on {{ channel() }} · <span class="mono">{{ i.launch_date }}</span></span
-    >
+    <span>Launched on {{ channel() }} · <app-marked-text [text]="i.launch_date" /></span>
   }
 </p>
 @if (repo().description) {
-  <p class="description">{{ repo().description }}</p>
+  <p class="description"><app-marked-text [text]="repo().description" /></p>
 }
 
 @if (insight(); as i) {
@@ -21,10 +19,10 @@
       <app-problem-answer [problem]="i.problem" [solution]="i.solution" [repoName]="repo().name" />
     } @else {
       <h2>The problem it solves</h2>
-      <p>{{ i.problem_solved }}</p>
+      <p><app-marked-text [text]="i.problem_solved ?? ''" /></p>
     }
     @if (i.target_users) {
-      <p class="for"><b>For</b> {{ i.target_users }}</p>
+      <p class="for"><b>For</b> <app-marked-text [text]="i.target_users" /></p>
     }
   </section>
 
@@ -32,7 +30,7 @@
 
   <h2>Why it is trending</h2>
   @if (why().intro) {
-    <p class="intro">{{ why().intro }}</p>
+    <p class="intro"><app-marked-text [text]="why().intro" /></p>
   }
   <app-reason-list [reasons]="why().reasons" />
 

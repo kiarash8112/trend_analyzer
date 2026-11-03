@@ -1,0 +1,9 @@
+@for (part of parts(); track $index) {
+  @if (typeof part === 'string') {
+    <ng-container>{{ part }}</ng-container>
+  } @else if (part.kind === 'date') {
+    <app-date-mark [mark]="part" [linked]="linked()" />
+  } @else {
+    <app-version-mark [mark]="part" />
+  }
+}

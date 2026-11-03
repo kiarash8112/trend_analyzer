@@ -4,6 +4,7 @@ import {
   ElementRef,
   afterNextRender,
   computed,
+  effect,
   inject,
   input,
   linkedSignal,
@@ -11,7 +12,9 @@ import {
   viewChild,
 } from '@angular/core';
 import { HostPipe } from '../../../core/pipes/host.pipe';
+import { RepoMarks } from '../../../core/services/repo-marks';
 import { RouteStripLayout } from '../../../core/utils/route-layout';
+import { MarkedText } from '../marked-text/marked-text';
 
 /** Movement before a press counts as dragging along the route instead of a tap. */
 const DRAG_THRESHOLD_PX = 4;
@@ -52,7 +55,7 @@ function rememberLearned(): void {
  */
 @Component({
   selector: 'app-route-strip',
-  imports: [HostPipe],
+  imports: [HostPipe, MarkedText],
   templateUrl: './route-strip.html',
   styleUrl: './route-strip.css',
 })
@@ -82,6 +85,13 @@ export class RouteStrip {
 
   constructor() {
     const destroyRef = inject(DestroyRef);
+    // Tapping a date in the text moves the strip to that event.
+    const repoMarks = inject(RepoMarks, { optional: true });
+    effect(() => {
+      const day = repoMarks?.activeDay();
+      const found = this.layout().stations.findIndex((s) => s.time === day);
+      if (found !== -1) this.index.set(found);
+    });
     afterNextRender(() => {
       if (this.learned() || this.count() < 2) return;
       // A hidden route never intersects, so this only fires on phones, each time it comes into view.

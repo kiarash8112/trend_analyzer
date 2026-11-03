@@ -1,0 +1,35 @@
+/* Keeps an opening bracket on the same line as the tag. */
+:host {
+  white-space: nowrap;
+}
+
+.tag {
+  font: 500 0.82em var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--cobalt-deep);
+  background: var(--wash);
+  border: 1px solid var(--wash-rule);
+  border-radius: 4px;
+  padding: 1px 6px 1px 5px;
+  white-space: nowrap;
+}
+
+svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.3em;
+  vertical-align: -0.14em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.to {
+  font-family: var(--font-body);
+  font-weight: 400;
+  margin: 0 0.35em;
+  opacity: 0.85;
+}
