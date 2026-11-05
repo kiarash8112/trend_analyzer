@@ -1,0 +1,1642 @@
+[
+  {
+    "evidence": {
+      "repo": {
+        "owner": "NVIDIA",
+        "name": "auto-ontology",
+        "url": "https://github.com/NVIDIA/auto-ontology",
+        "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "stars": 6113,
+        "forks": 482,
+        "stars_in_period": 2050,
+        "period": "daily",
+        "built_by": [
+          "DinaLaptii",
+          "yuvalshkolar",
+          "liavnave",
+          "liofnv",
+          "tomer-levin-nv"
+        ],
+        "created_at": "2026-04-27T21:45:56Z",
+        "pushed_at": "2026-11-04T19:31:19Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FNVIDIA%2Fauto-ontology\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "NVIDIA/auto-ontology",
+      "analyzed_at": "2026-11-05T09:51:06.620083614Z",
+      "why_popular": [
+        "NVIDIA, the dominant maker of AI chips, announced it at its GTC Berlin conference, which gave a new infrastructure project immediate credibility.",
+        "It targets a problem that is easy to grasp: an AI agent can give a clean, confident revenue figure calculated from the wrong column.",
+        "Standalone coverage from 1 November separated it from the larger Agent Knowledge Foundation announcement.",
+        "X posts from data and AI accounts around 3-4 November retold the project through the wrong-revenue example.",
+        "A Hacker News front-page appearance on 3 November coincided with the steepest reported star growth and prompted debate about its value.",
+        "The word ontology was already a contested topic because of Palantir, so a free NVIDIA tool invited comparison.",
+        "Its free Apache-2.0 licence and connections through MCP, CLI and API make it easy for developers to try with existing AI tools, although setup is still technical.",
+        "GitHub Trending and automated digests likely amplified the momentum once it appeared there."
+      ],
+      "problem": "Company data is scattered across many tables with unclear names and conflicting definitions, so AI assistants can query the right database and still return a wrong number that looks correct. Hand-building shared business definitions to prevent this takes considerable expert time.",
+      "solution": "Auto Ontology reads a company's database metadata and sample values to draft a business dictionary of terms, reviewed calculations and table relationships. People then test and certify it, and AI agents use it through a web chat, MCP, CLI or API to write SQL, check whether a question can be answered, and show how each answer was produced.",
+      "target_users": "Data and platform engineers at organisations with many databases who want AI agents to answer business questions reliably and have experts available to review definitions. It is not aimed at casual AI users or small teams with a few simple tables.",
+      "launch_channel": "NVIDIA blog, as part of the GTC Berlin conference announcements",
+      "launch_url": "https://blogs.nvidia.com/?p=99221",
+      "launch_date": "2026-10-21",
+      "how_it_spread": "NVIDIA introduced it on 21 October 2026 as one part of a larger agent toolkit announcement. Star snapshots suggest modest interest until early November, when standalone AI news coverage, X posts and a Hacker News front-page appearance on 3 November coincided with a sharp rise. Automated GitHub Trending digests then repeated it around 4-5 November, when it gained about 2,050 stars in a day. This order is established, but the share of stars from each channel is not.",
+      "timeline": [
+        {
+          "date": "2026-04-27",
+          "event": "Repository created under NVIDIA's GitHub account; the date it became public is unknown.",
+          "source_url": "https://dev.to/frankchu/0-contributions-nvidias-2036-star-ontology-audit-3ofl"
+        },
+        {
+          "date": "2026-07-02",
+          "event": "Companion evaluation kit reportedly released, according to one secondary source.",
+          "source_url": "https://agentspulse.github.io/tutorials/nvidia-auto-ontology/"
+        },
+        {
+          "date": "2026-10-21",
+          "event": "NVIDIA's blog introduced Auto-Ontology as part of the Agent Knowledge Foundation during GTC Berlin.",
+          "source_url": "https://blogs.nvidia.com/?p=99221"
+        },
+        {
+          "date": "2026-11-01",
+          "event": "MarkTechPost covered it as a standalone project.",
+          "source_url": "https://www.marktechpost.com/2026/11/01/nvidia-auto-ontology-open-source-semantic-layer-ai-agents/"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Silver Owl published an analysis questioning the unverified 90% claim.",
+          "source_url": "https://silverowl.si/blog/daily-2026-11-02-nvidia-auto-ontology"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "X post by Charly Wargnier spread the wrong-answer framing; the date was worked out from the post ID.",
+          "source_url": "https://x.com/DataChaz/status/2117621667669389684"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "The project reached the Hacker News front page; one author described this as a resurfacing rather than a launch.",
+          "source_url": "https://agentspulse.github.io/tutorials/nvidia-auto-ontology/"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "An audit using GitHub's API recorded 2,036 stars and 148 forks.",
+          "source_url": "https://dev.to/frankchu/0-contributions-nvidias-2036-star-ontology-audit-3ofl"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Automated GitHub Trending digests listed the repository, with about 2,050 stars gained in a day.",
+          "source_url": "https://github.com/Rain1er/trending/issues/426"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://blogs.nvidia.com/?p=99221",
+        "https://developer.nvidia.com/topics/ai/agent-knowledge-foundation",
+        "https://intelligenthq.com/nvidia-agent-knowledge-foundation-enterprise-ai-gtc-berlin-2026",
+        "https://byteiota.com/nvidia-agent-knowledge-foundation-enterprise-agents/",
+        "https://agentspulse.github.io/tutorials/nvidia-auto-ontology/",
+        "https://dev.to/frankchu/0-contributions-nvidias-2036-star-ontology-audit-3ofl",
+        "https://dev.to/sun_young_517829fc09d0c05/auto-ontology-a-chinese-translation-of-nvidias-context-layer-for-agents-5cjf",
+        "https://news.ycombinator.com/item?id=50348962",
+        "https://x.com/Ldataengineer/status/2117418155647684676",
+        "https://x.com/DataChaz/status/2117621667669389684",
+        "https://x.com/Sumanth_077/status/2117968195793650056",
+        "https://www.marktechpost.com/2026/11/01/nvidia-auto-ontology-open-source-semantic-layer-ai-agents/",
+        "https://silverowl.si/blog/daily-2026-11-02-nvidia-auto-ontology",
+        "https://www.besthub.dev/articles/nvidia-s-auto-ontology-90-faster-ontology-building-but-governance-remains-key-b83fd98bb262",
+        "https://vonng.com/en/db/ontology-again/",
+        "https://github.com/web1992/github-trending/issues/1934",
+        "https://github.com/Rain1er/trending/issues/426",
+        "https://reporank.net/en/repo/nvidia-auto-ontology.html",
+        "https://note.com/nob75note/n/n77a698adb384?hl=en",
+        "https://explainx.ai/blog/nvidia-auto-ontology-open-source-context-layer-agents-mcp-text-to-sql-2026",
+        "https://catalog.ngc.nvidia.com/orgs/nvidia/-/helm-charts/auto-ontology/-"
+      ],
+      "cost_usd": 0.9154784
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "max-sixty",
+        "name": "worktrunk",
+        "url": "https://github.com/max-sixty/worktrunk",
+        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+        "language": "Rust",
+        "topics": [
+          "agents",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "git",
+          "worktrees"
+        ],
+        "homepage": "https://worktrunk.dev",
+        "stars": 11269,
+        "forks": 423,
+        "stars_in_period": 531,
+        "period": "daily",
+        "built_by": [
+          "max-sixty",
+          "claude",
+          "worktrunk-bot",
+          "dependabot",
+          "github-actions"
+        ],
+        "created_at": "2025-10-17T22:13:14Z",
+        "pushed_at": "2026-11-05T08:57:29Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmax-sixty%2Fworktrunk\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "max-sixty/worktrunk",
+      "analyzed_at": "2026-11-05T09:59:55.355210062Z",
+      "why_popular": [
+        "The launch post on X reached far beyond the author's audience: 98,047 views and 1,026 likes (current totals) from an account with 1,962 followers.",
+        "It arrived as running several AI coding agents at once became common, which made Git's awkward worktree feature something many developers suddenly needed.",
+        "It reduces multi-step Git chores to single commands, which is easy to show in a short demo or a before-and-after table.",
+        "The creator has a track record with PRQL, xarray and insta, which plausibly added credibility (interpretation, not proven).",
+        "Word of mouth spread it through independent blog posts and Hacker News comments, including a user who installed it after another user's recommendation.",
+        "Frequent releases and integrations with multiple agents kept it relevant, with 149 releases by 2026-09-13.",
+        "The current spike follows YouTube videos, a post from a 271,000-follower X account and explainer articles in the days before it; the timing fits, but causation is not established."
+      ],
+      "problem": "Programmers who run several AI coding assistants on one project find they overwrite each other's work when sharing a folder. Git's built-in way of giving each its own folder works, but it takes several clumsy commands to create, track and clean up each one.",
+      "solution": "Worktrunk is a free command-line tool that makes Git worktrees as easy as branches: one command creates a branch and folder and starts an agent there, another lists the status of all of them, and another merges the work and cleans up, with optional hooks and AI-written commit messages.",
+      "target_users": "Developers comfortable in a terminal who run multiple AI coding agents such as Claude Code or Codex in parallel, or who juggle many branches even without AI. It is not aimed at non-programmers or people who work on one branch at a time.",
+      "launch_channel": "X",
+      "launch_url": "https://x.com/max_sixty/status/2006077845391724739",
+      "launch_date": "2025-12-30",
+      "how_it_spread": "The code began in October 2025 and was announced on X on 2025-12-30; the author's own Hacker News post drew almost no response. Interest then grew through independent blog posts, Hacker News comments and other tools pointing to it, reaching 7,259 stars by 2026-09-13 and about 10,200 by 2026-11-03 (roughly 58 stars a day on average). Around the turn of November, YouTube videos, a large X account's post and explainer articles appeared, and the rate rose to over 500 stars a day, placing it on GitHub Trending. No funding, corporate partnership or platform integration was found.",
+      "timeline": [
+        {
+          "date": "2025-10-17",
+          "event": "Repository created and first commit made by Maximilian Roos (max-sixty).",
+          "source_url": "https://zentor.ai/blog/worktrunk"
+        },
+        {
+          "date": "2025-11-03",
+          "event": "First published to crates.io, Rust's package directory, making it installable.",
+          "source_url": "https://crates.io/api/v1/crates/worktrunk"
+        },
+        {
+          "date": "unknown (about December 2025 to January 2026; page shows only '10 months ago')",
+          "event": "Author's Hacker News post received 1 point and 1 comment, so it was not the spark.",
+          "source_url": "https://news.ycombinator.com/item?id=46236772"
+        },
+        {
+          "date": "2025-12-30",
+          "event": "Launch announcement on X, linked by the README as the release; now has 98,047 views and 1,026 likes.",
+          "source_url": "https://api.fxtwitter.com/max_sixty/status/2006077845391724739"
+        },
+        {
+          "date": "2026-01-12",
+          "event": "Henry Stanley's workflow post praises it, an early independent user account.",
+          "source_url": "https://henryaj.substack.com/p/my-claude-code-workflow"
+        },
+        {
+          "date": "unknown (about January to February 2026; comments show '9 months ago')",
+          "event": "Ghostree, a worktree-focused fork of the Ghostty terminal, points to Worktrunk in a Show HN thread, showing other tool builders noticed it.",
+          "source_url": "https://news.ycombinator.com/item?id=46759048"
+        },
+        {
+          "date": "2026-02 (secondary sources; version disputed)",
+          "event": "Claude Code reportedly ships built-in worktree support, validating the need and adding competition.",
+          "source_url": "https://www.verdent.ai/guides/claude-code-worktree-setup-guide"
+        },
+        {
+          "date": "2026-03-31",
+          "event": "Laurent Kempé writes about choosing Worktrunk rather than maintaining their own worktree tool.",
+          "source_url": "https://laurentkempe.com/2026/03/31/from-3-worktrees-to-n-ai-powered-parallel-development-on-windows/"
+        },
+        {
+          "date": "unknown (about September 2026; comments show '54 days ago')",
+          "event": "Hacker News users recommend it in a 147-point thread about Git worktrees in Magit; one installs it after reading the recommendation.",
+          "source_url": "https://news.ycombinator.com/item?id=49606281"
+        },
+        {
+          "date": "2026-09-13",
+          "event": "Reported at 7,259 stars and 78 contributors, the baseline before the current spike.",
+          "source_url": "https://zentor.ai/blog/worktrunk"
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Version 0.81.0, the latest release, ships about two weeks before the star jump, so a new release is an unlikely trigger.",
+          "source_url": "https://github.com/max-sixty/worktrunk/releases"
+        },
+        {
+          "date": "2026-10-31 (approximate for the videos)",
+          "event": "YouTube video 'The Best Git Worktree Tool I've Used (Worktrunk)' surfaces around this date, and a Stork article cites a video claim.",
+          "source_url": "https://www.youtube.com/watch?v=mNo24Omj8X4"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Promotional post from an X account with 271,072 followers gets 39,245 views and 79 likes; explainer articles put stars near 10,200.",
+          "source_url": "https://api.fxtwitter.com/RoundtableSpace/status/2117757464619688330"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "Repository at 11,269 stars with +531 today, on GitHub Trending; a same-day article reports about +524 a day.",
+          "source_url": "https://dev.to/max_quimby/your-agents-cant-share-a-room-thats-the-bug-2d34"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/max-sixty/worktrunk",
+        "https://github.com/max-sixty/worktrunk/releases",
+        "https://github.com/max-sixty",
+        "https://github.com/max-sixty/tend",
+        "https://worktrunk.dev",
+        "https://worktrunk.dev/faq/",
+        "https://worktrunk.dev/claude-code/",
+        "https://worktrunk.dev/llm-commits/",
+        "https://x.com/max_sixty/status/2006077845391724739",
+        "https://api.fxtwitter.com/max_sixty/status/2006077845391724739",
+        "https://x.com/RoundtableSpace/status/2117757464619688330",
+        "https://api.fxtwitter.com/RoundtableSpace/status/2117757464619688330",
+        "https://news.ycombinator.com/item?id=46236772",
+        "https://news.ycombinator.com/item?id=46759048",
+        "https://news.ycombinator.com/item?id=49606281",
+        "https://news.ycombinator.com/item?id=48374357",
+        "https://formulae.brew.sh/api/formula/worktrunk.json",
+        "https://crates.io/api/v1/crates/worktrunk",
+        "https://henryaj.substack.com/p/my-claude-code-workflow",
+        "https://laurentkempe.com/2026/03/31/from-3-worktrees-to-n-ai-powered-parallel-development-on-windows/",
+        "https://zentor.ai/blog/worktrunk",
+        "https://explainx.ai/blog/worktrunk-git-worktree-cli-parallel-ai-agents-claude-code-2026",
+        "https://dev.to/max_quimby/your-agents-cant-share-a-room-thats-the-bug-2d34",
+        "https://dev.to/arshtechpro/worktrunk-git-worktrees-made-simple-for-parallel-ai-agents-1106",
+        "https://www.opensourcealternatives.to/item/worktrunk",
+        "https://www.stork.ai/blog/the-tiny-cli-taming-ai-agent-chaos",
+        "https://www.stork.ai/blog/the-git-worktree-tool-built-for-claude-swarms",
+        "https://hysenlabs.com/projects/max-sixty-worktrunk",
+        "https://www.verdent.ai/guides/claude-code-worktree-setup-guide",
+        "https://www.youtube.com/watch?v=mNo24Omj8X4",
+        "https://www.youtube.com/shorts/A0ZqO1LqSyc"
+      ],
+      "cost_usd": 1.0887226
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "homepage": "https://aihero.dev/skills",
+        "license": "MIT",
+        "stars": 313956,
+        "forks": 26324,
+        "stars_in_period": 1379,
+        "period": "daily",
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "gabimoncha"
+        ],
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-11-04T11:45:30Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmattpocock%2Fskills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "mattpocock/skills",
+      "analyzed_at": "2026-11-05T09:51:38.106123502Z",
+      "why_popular": [
+        "The grill-me skill offered a simple, shareable idea: the AI interviews you before building, and Pocock reported on 2026-03-23 that it had gone viral.",
+        "Matt Pocock already had credibility and an audience as a developer educator through Total TypeScript, which generated over $2.5 million in sales, and a newsletter of about 60,000 people.",
+        "It arrived while Agent Skills were a new format and developers were looking for useful examples; the reported October 2025 launch date comes from a vendor guide.",
+        "The Claude Code for Real Engineers course ran 2026-03-30 to 2026-04-10, just before the April surge, though a causal link is not proven.",
+        "Implicator.ai credited YouTube and open-source discovery posts for the April 2026 spread.",
+        "Its 'real engineering, not vibe coding' message and use of classic software practices gave experienced developers a clear reason to pay attention.",
+        "Regular releases from v1.0 to v1.3 and support for several coding agents kept it current and easy to install.",
+        "Theo's August review and Gergely Orosz's September interview and React comparison brought further attention among developers, though their exact effect is unmeasured."
+      ],
+      "problem": "AI coding assistants can quickly produce code that misses the request, lacks useful testing, or makes a project harder to change. Developers end up re-explaining their intent, fixing mistakes afterwards, or adopting heavy processes.",
+      "solution": "mattpocock/skills is a free, MIT-licensed collection of plain-text instruction files that teach coding agents engineering habits on demand, such as interviewing the developer before building, writing tests first, breaking work into small tickets, and reviewing code.",
+      "target_users": "Developers already using AI coding agents such as Claude Code, Codex, GitHub Copilot, or Gemini CLI on real projects, from solo developers using a subset to teams with task trackers. Its interview skill can also help non-coders planning other work.",
+      "launch_channel": "GitHub repository; no launch announcement found",
+      "launch_url": "",
+      "launch_date": "2026-02-03",
+      "how_it_spread": "The repository appeared quietly on GitHub in February 2026, and attention grew after the grill-me skill was added on February 25. Pocock discussed it on X in March and reported it had gone viral at about 9,000 stars. Stars surged in late April, reaching 45,289 by April 29 amid YouTube coverage and discovery posts. Frequent releases, a native Claude Code plugin, Theo's video review, and a Pragmatic Engineer interview followed. By November it had 313,959 stars. The current trending appearance looks more like sustained momentum than a newly identified event, though the cause is not established.",
+      "timeline": [
+        {
+          "date": "2026-02-03",
+          "event": "Matt Pocock made the repository's first commit; no launch post was found.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills/commits?until=2026-03-05T00:00:00Z\u0026per_page=100"
+        },
+        {
+          "date": "2026-02-25",
+          "event": "The grill-me skill began as a 28-word prompt.",
+          "source_url": "https://dplouffe.ca/2026/10/23/matt-pocock-skills-review/"
+        },
+        {
+          "date": "2026-03-03",
+          "event": "Pocock posted that grill-me had asked 24 consecutive questions, the earliest public discussion found.",
+          "source_url": "https://x.com/mattpocockuk/status/2028742165048799335"
+        },
+        {
+          "date": "2026-03-16",
+          "event": "Pocock's AI Hero article was published, as dated by Implicator.ai.",
+          "source_url": "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Pocock said grill-me went viral and the repository had reached 9K stars.",
+          "source_url": "https://x.com/mattpocockuk/status/2036076132924100760"
+        },
+        {
+          "date": "2026-03-30",
+          "event": "The Claude Code for Real Engineers course cohort started, running through April 10.",
+          "source_url": "https://www.aihero.dev/cohorts"
+        },
+        {
+          "date": "2026-04-29",
+          "event": "A GitHub data snapshot showed 45,289 stars during the first mass surge.",
+          "source_url": "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/"
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Version 1.0.0 was released.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills/releases?per_page=20"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "Version 1.2.0 added a native Claude Code plugin.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills/releases?per_page=20"
+        },
+        {
+          "date": "2026-08-19",
+          "event": "Theo's video review was published, with the repository described as having 200k+ stars.",
+          "source_url": "https://daily.dev/posts/so-i-tried-matt-s-skills--0f5yy5jlx"
+        },
+        {
+          "date": "2026-09-06",
+          "event": "One article reported a #2 GitHub Trending rank and 2,206 stars added in 24 hours; its suggested cause is unverified.",
+          "source_url": "https://mer.vin/news/mattpocock-skills-the-skill-pack-topping-github-trending/"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "The Pragmatic Engineer published an interview with Pocock, and Gergely Orosz noted the repository had more stars than React.",
+          "source_url": "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock"
+        },
+        {
+          "date": "2026-10-04",
+          "event": "Version 1.3 added new workflow skills and renamed a key project file.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills/releases?per_page=20"
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Patch release v1.3.2 was published.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills/releases?per_page=20"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "GitHub data showed 313,959 stars and 26,325 forks; no single new trending trigger was identified.",
+          "source_url": "https://api.github.com/repos/mattpocock/skills"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://api.github.com/repos/mattpocock/skills",
+        "https://api.github.com/repos/mattpocock/skills/commits?until=2026-03-05T00:00:00Z\u0026per_page=100",
+        "https://api.github.com/repos/mattpocock/skills/commits?since=2026-10-20T00:00:00Z\u0026per_page=40",
+        "https://api.github.com/repos/mattpocock/skills/releases?per_page=20",
+        "https://api.github.com/repos/mattpocock/skills/contributors?per_page=15",
+        "https://api.github.com/repos/facebook/react",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/README.md",
+        "https://www.aihero.dev/skills-changelog-v13-implement-spec-pr-retro-and-glossary-md",
+        "https://www.aihero.dev/cohorts",
+        "https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock",
+        "https://digg.com/ai/abhyj57e",
+        "https://www.linkedin.com/posts/gergelyorosz_pretty-incredible-how-the-skills-repo-activity-7506412040731779074-eDMt",
+        "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/",
+        "https://dev.to/_46ea277e677b888e0cd13/matt-pococks-agent-skills-30k-stars-and-the-start-of-the-skill-economy-lg2",
+        "https://mcp.directory/blog/matt-pocock-skills-the-npm-moment-explained-2026",
+        "https://dplouffe.ca/2026/10/23/matt-pocock-skills-review/",
+        "https://www.ssdnodes.com/learn/matt-pocock-skills-for-coding-agents",
+        "https://daily.dev/posts/so-i-tried-matt-s-skills--0f5yy5jlx",
+        "https://mer.vin/news/mattpocock-skills-the-skill-pack-topping-github-trending/",
+        "https://developer.tenten.co/mattpocock-skills-v1-3-pr-implement-spec-retro",
+        "https://www.coddykit.com/pages/blog-detail?id=5130009\u0026slug=github-trending-october-2026-from-a-307k-star-skills-for-real-engineers-to-a-zig",
+        "https://claude.com/marketplace/plugins/mattpocock-skills",
+        "https://www.besthub.dev/articles/what-makes-the-matt-pocock-skills-repo-reach-230k-stars-and-18m-installs-a36190c0b852",
+        "https://www.feedough.com/best-matt-pocock-skills/",
+        "https://github.com/uibm/trending-watcher/issues/5482",
+        "https://x.com/mattpocockuk/status/2028742165048799335",
+        "https://x.com/mattpocockuk/status/2036076132924100760",
+        "https://trendshift.io/repositories/21589",
+        "https://news.ycombinator.com/item?id=49851420",
+        "https://www.skills.sh/mattpocock/skills",
+        "https://skills.sh/mattpocock/skills/grilling",
+        "https://llmbase.ai/skills/mattpocock/",
+        "https://www.verdent.ai/guides/claude-skills-announcement-news"
+      ],
+      "cost_usd": 1.2610344000000002
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "floci-io",
+        "name": "floci",
+        "url": "https://github.com/floci-io/floci",
+        "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+        "language": "Java",
+        "topics": [
+          "aws",
+          "aws-emulation",
+          "devops",
+          "docker",
+          "ec2",
+          "ecs",
+          "localstack",
+          "s3",
+          "sqs",
+          "testcontainers"
+        ],
+        "homepage": "https://floci.io/floci/",
+        "license": "MIT",
+        "stars": 29937,
+        "forks": 3298,
+        "stars_in_period": 1090,
+        "period": "daily",
+        "built_by": [
+          "hectorvent",
+          "pgermosen",
+          "AndreKurait",
+          "okinaka",
+          "exoego"
+        ],
+        "created_at": "2026-02-18T02:28:29Z",
+        "pushed_at": "2026-11-05T08:59:10Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Ffloci-io%2Ffloci\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "floci-io/floci",
+      "analyzed_at": "2026-11-05T10:02:31.242744786Z",
+      "why_popular": [
+        "LocalStack, the best-known AWS emulator, ended its free Community edition on 2026-03-23, requiring an account and token and barring commercial use on the free tier, which pushed existing users to look for a replacement.",
+        "Floci was open-sourced on 2026-03-15, about a week before that cutoff, so it was available at the moment users were forced to decide.",
+        "Switching was cheap: it uses LocalStack's port 4566, translates LocalStack settings, and can often be adopted by changing one Docker image name.",
+        "A Hacker News thread with 292 points and 95 comments around 2026-03-21/22 gave it its first wide audience, helped by a striking self-reported comparison of 24 ms startup against about 3.3 seconds.",
+        "Named projects adopted it for testing, including Apache Camel and Atmos, showing it could handle real test suites, although most such reports come from the project itself.",
+        "Integrations with Testcontainers and Quarkus placed it inside tools developers already use.",
+        "Frequent releases, added emulators for other clouds, and a repeated commitment to staying free helped sustain interest.",
+        "The current spike (+845, +846 and +1,090 stars on Nov 3-5) coincides with GitHub Trending placement and X posts, but no specific trigger was established."
+      ],
+      "problem": "Developers building software for Amazon's cloud need to test it, but real cloud testing costs money, is slower, and can touch real resources, while simple code mocks can behave differently from the real service. The most popular free local emulator stopped being freely available for commercial use in March 2026, breaking some automated test setups.",
+      "solution": "Floci runs on a developer's own machine and answers standard AWS requests at localhost:4566 with no account, token or paid tier. It handles simpler services itself and starts real software in Docker, such as PostgreSQL or Redis, for heavier ones.",
+      "target_users": "Backend developers and platform teams who build on AWS and want fast automated tests, former LocalStack users, and people using AI coding agents on cloud code. Sibling emulators cover Azure, Google Cloud and Oracle Cloud. It is not aimed at non-programmers or at replacing production AWS.",
+      "launch_channel": "GitHub (open-sourced by creator Hector Ventura on 2026-03-15); first wide discussion found on Hacker News around 2026-03-21/22, followed by Reddit r/java and r/aws",
+      "launch_url": "",
+      "launch_date": "2026-03-15",
+      "how_it_spread": "It spread first through Hacker News and Reddit, as LocalStack's free edition ended, with aggregators copying the news. Developer blogs and comparison articles followed, then tech media at 10,000 stars in May. Real projects moved their test suites to it, Testcontainers and Quarkus integrations reduced friction, and a podcast and conference workshop extended its reach. In late October and early November 2026 it entered GitHub Trending's top 10, with X posts and a star spike around Nov 3-5, though the cause of that spike is not established.",
+      "timeline": [
+        {
+          "date": "2025-12-18",
+          "event": "LocalStack announces its plan to merge Community and Pro into one image requiring an auth token, creating the coming gap.",
+          "source_url": "https://blog.localstack.cloud/the-road-ahead-for-localstack/"
+        },
+        {
+          "date": "2026-02-27",
+          "event": "LocalStack sets 2026-03-23 as the end of Community edition support, giving users a deadline.",
+          "source_url": "https://blog.localstack.cloud/2026-upcoming-pricing-changes/"
+        },
+        {
+          "date": "2026-03-15",
+          "event": "Hector Ventura open-sources Floci as a part-time project; this is the original launch per the creator. GitHub metadata shows the repository was created 2026-02-18.",
+          "source_url": "https://quarkus.io/blog/quarkus-insights-256-what-is-floci/"
+        },
+        {
+          "date": "2026-03-21 or 2026-03-22",
+          "event": "Hacker News thread reaches 292 points and 95 comments, the first wide discussion found; exact date inferred from secondary listings.",
+          "source_url": "https://news.ycombinator.com/item?id=47471801"
+        },
+        {
+          "date": "2026-03-22 (approximate)",
+          "event": "Posts on r/aws and r/java reach core users, with mixed and skeptical reactions.",
+          "source_url": "https://reddit.sentinel-team.org/posts/1s013jq/snapshots/2026-03-23T01%3A39%3A37.59627Z"
+        },
+        {
+          "date": "2026-03-26",
+          "event": "A DEV post reports 1,600+ stars in 48 hours, an early sign of the surge.",
+          "source_url": "https://dev.to/peytongreen_dev/localstack-is-gone-floci-vs-moto-vs-testcontainers-which-one-replaces-it-c7c"
+        },
+        {
+          "date": "2026-04-15",
+          "event": "Project reports nearly 4,000 stars and 60+ contributors, showing outside code contributions.",
+          "source_url": "https://floci.io/chronicle/30-days-of-floci/"
+        },
+        {
+          "date": "2026-05-15",
+          "event": "Passes 10,000 stars and receives tech media coverage; no disclosed funding reported.",
+          "source_url": "https://www.techtimes.com/articles/316682/20260515/floci-tops-10000-github-stars-free-mit-licensed-aws-emulator-fills-localstacks-39-month.htm"
+        },
+        {
+          "date": "2026-06-12",
+          "event": "Atmos release records moving its demo from LocalStack to Floci, with the test job dropping from about 3 minutes to 1m50s.",
+          "source_url": "https://github.com/cloudposse/atmos/releases/tag/v1.221.1"
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Project reports adoption by Apache Camel, Just Eat Takeaway and UK government programs, with 16,700 stars and 861,000 Docker pulls.",
+          "source_url": "https://floci.io/chronicle/state-of-the-flock-001/"
+        },
+        {
+          "date": "2026-08-10",
+          "event": "Creator appears on the Quarkus Insights podcast, reaching Java developers.",
+          "source_url": "https://quarkus.io/blog/quarkus-insights-256-what-is-floci/"
+        },
+        {
+          "date": "2026-09-01",
+          "event": "Version 2.0.0 is released, a major version milestone.",
+          "source_url": "https://github.com/floci-io/floci/releases"
+        },
+        {
+          "date": "2026-10-15",
+          "event": "Project reports 26,829 stars, 329 contributors and 4,365,939 Docker pulls.",
+          "source_url": "https://floci.io/chronicle/state-of-the-flock-004/"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Version 2.4.0 ships, the latest release before the spike.",
+          "source_url": "https://floci.io/chronicle/release-train-2026-10/"
+        },
+        {
+          "date": "2026-11-03 to 2026-11-05",
+          "event": "Peak star gains of +845 and +846 on Trendshift, then +1,090 and rank #4 in a daily digest on Nov 5; no specific trigger established.",
+          "source_url": "https://trendshift.io/repositories/25152"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/floci-io/floci",
+        "https://github.com/floci-io/floci/releases",
+        "https://github.com/floci-io/floci-cli",
+        "https://floci.io/",
+        "https://floci.io/aws/",
+        "https://floci.io/chronicle/30-days-of-floci/",
+        "https://floci.io/chronicle/three-months-of-floci/",
+        "https://floci.io/chronicle/introducing-floci/",
+        "https://floci.io/chronicle/state-of-the-flock-001/",
+        "https://floci.io/chronicle/state-of-the-flock-002/",
+        "https://floci.io/chronicle/state-of-the-flock-003/",
+        "https://floci.io/chronicle/state-of-the-flock-004/",
+        "https://floci.io/chronicle/release-train-2026-10/",
+        "https://hectorvent.dev/posts/introducing-floci/",
+        "https://dev.to/hectorvent/meet-floci-a-fast-free-no-strings-aws-emulator-no-auth-token-no-quotas-2gdh",
+        "https://blog.localstack.cloud/the-road-ahead-for-localstack/",
+        "https://blog.localstack.cloud/2026-upcoming-pricing-changes/",
+        "https://news.ycombinator.com/item?id=47471801",
+        "https://reddit.sentinel-team.org/posts/1s017s1/snapshots/2026-03-23T01%3A30%3A37.451454Z",
+        "https://reddit.sentinel-team.org/posts/1s013jq/snapshots/2026-03-23T01%3A39%3A37.59627Z",
+        "https://news.hada.io/topic?id=27744",
+        "https://www.80aj.com/2026/03/22/floci-localstack-aws-simulator/",
+        "https://github.com/cloudposse/atmos/releases/tag/v1.221.1",
+        "https://quarkus.io/blog/quarkus-insights-256-what-is-floci/",
+        "https://www.techtimes.com/articles/316682/20260515/floci-tops-10000-github-stars-free-mit-licensed-aws-emulator-fills-localstacks-39-month.htm",
+        "https://wavect.io/blog/floci-vs-localstack-aws-emulator/",
+        "https://codenote.net/en/posts/localstack-archived-oss-alternatives-comparison/",
+        "https://dev.to/peytongreen_dev/localstack-is-gone-floci-vs-moto-vs-testcontainers-which-one-replaces-it-c7c",
+        "https://www.promptzone.com/astrid_hartley/floci-free-local-aws-emulator-for-ai-developers-3bb0",
+        "https://trendshift.io/repositories/25152",
+        "https://github.com/OnClickListener2048/github-trending-daily/issues/8",
+        "https://github.com/uibm/trending-watcher/issues/5534",
+        "https://www.coddykit.com/pages/blog-detail?id=5130019\u0026slug=github-trending-november-2026-from-a-28k-star-aws-emulator-to-a-16k-star-ai-comm",
+        "https://hub.docker.com/r/floci/floci"
+      ],
+      "cost_usd": 1.2704124999999997
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "thedotmack",
+        "name": "claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+        "language": "TypeScript",
+        "stars": 113209,
+        "forks": 9823,
+        "stars_in_period": 1172,
+        "period": "daily",
+        "built_by": [
+          "thedotmack",
+          "claude",
+          "rudycelekli",
+          "cursoragent",
+          "rodboev"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "thedotmack/claude-mem",
+      "analyzed_at": "2026-11-05T09:40:45.966754517Z",
+      "why_popular": [
+        "It addresses a widely felt frustration: AI coding assistants often start new sessions without the context of earlier work.",
+        "Its pitch is simple to repeat, and X posts in January and April 2026 framed it as giving Claude Code memory or filling a gap Anthropic had not yet closed.",
+        "Its one-line install and automatic capture mean users do not have to maintain notes by hand.",
+        "Its token-savings claim landed amid complaints about Claude Code usage limits, although the roughly 10x figure is the project's own and no independent test was found.",
+        "A third-party cryptocurrency token, $CMEM, embraced by the creator, may have added attention, but its effect on stars is unproven.",
+        "Repeated GitHub Trending appearances and automated digests likely created a feedback loop of further exposure, though this has not been measured.",
+        "Rapid releases and support for many more AI coding tools widened its audience and gave people new reasons to notice it.",
+        "The late-October 2026 surge followed v15 product releases and agent-memory coverage, but no specific trigger could be established."
+      ],
+      "problem": "AI coding assistants often begin each new session with little memory of earlier work. People lose time and usage re-explaining their projects, and the assistant may repeat approaches that already failed.",
+      "solution": "claude-mem automatically records what an AI coding assistant does, uses an AI model to condense that activity into short notes stored on the user's computer, and supplies relevant notes in later sessions. The local engine is free and open source under Apache-2.0, while optional paid services add hosted summarizing, sync between computers, and team features.",
+      "target_users": "Developers who use AI coding assistants such as Claude Code, Codex, or Gemini regularly on long-running projects, especially those who switch tools or computers. It is less useful for casual ChatGPT users, short one-off tasks, or anyone uncomfortable with terminal setup and storing session data.",
+      "launch_channel": "unknown",
+      "launch_url": "",
+      "launch_date": "unknown",
+      "how_it_spread": "The repository was created on 2025-08-31, but no launch announcement was found. Trendshift's trending history begins on 2025-12-10, and X posts promoted the project in January and April 2026. Its stars grew from 17,733 on 2026-02-02 to 46.1K and 65.8K in reports from April, and to about 90K by early August. The project added cloud services in June and expanded to more AI tools. New surges came in early October and from 2026-10-29, the latter reaching about 1,250 stars a day and the top of GitHub Trending digests. No specific trigger for the latest surge was established, and Hacker News could not be checked.",
+      "timeline": [
+        {
+          "date": "2025-08-31",
+          "event": "Alex Newman (thedotmack) created the repository, the earliest confirmed date. The original launch announcement is unknown.",
+          "source_url": "https://github.com/thedotmack/claude-mem"
+        },
+        {
+          "date": "2025-12-10",
+          "event": "Start of Trendshift's GitHub Trending history for the project, suggesting it had reached a wider audience by then.",
+          "source_url": "https://trendshift.io/repositories/15496"
+        },
+        {
+          "date": "2026-01-05",
+          "event": "Approximate date, inferred from the post ID: Lior Alexander's X post described the project as giving Claude Code infinite memory. Its reach is unknown.",
+          "source_url": "https://x.com/LiorOnAI/status/2008161724902355118"
+        },
+        {
+          "date": "2026-02-02",
+          "event": "A reported surge of 1,469 stars in a day brought the total to 17,733, with the $CMEM token linked from the repository. The AI-written source only speculates that the token drove the surge.",
+          "source_url": "https://claudeopus45.substack.com/p/claude-code-plugin-claude-mem-explodes"
+        },
+        {
+          "date": "2026-04-07",
+          "event": "An article reported 46.1K stars, showing growth continued well beyond the February spike.",
+          "source_url": "https://www.augmentcode.com/learn/claude-mem-46k-stars-persistent-memory-claude-code"
+        },
+        {
+          "date": "2026-04-13",
+          "event": "Approximate date, inferred from the post ID: Aakash Gupta's X post cited about 50K stars and framed the project as filling a gap Anthropic had not yet closed.",
+          "source_url": "https://x.com/aakashgupta/status/2043719893217128839"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "An article reported 65.8K stars, a rapid gain from earlier April reports, although article dates may lag the actual counts.",
+          "source_url": "https://www.augmentcode.com/learn/claude-mem-65k-stars"
+        },
+        {
+          "date": "2026-05-24",
+          "event": "A user reported about 649 million tokens consumed without notice. The maintainer said the problem was fixed on 2026-05-26, making this a major documented cost concern.",
+          "source_url": "https://github.com/thedotmack/claude-mem/issues/2643"
+        },
+        {
+          "date": "2026-06-06",
+          "event": "CMEM Cloud launched, marking a shift from a free tool toward a business with hosted services.",
+          "source_url": "https://cmem.ai/blog"
+        },
+        {
+          "date": "2026-10-03",
+          "event": "A renewed star surge began, with about 3,800 stars gained from October 3 to 9. No clear cause was found.",
+          "source_url": "https://trendshift.io/repositories/15496"
+        },
+        {
+          "date": "2026-10-20",
+          "event": "v15.0.0 made Smart memory search the default, shortly after My Work and TeamBrain announcements expanded the product.",
+          "source_url": "https://github.com/thedotmack/claude-mem/releases?page=2"
+        },
+        {
+          "date": "2026-10-29",
+          "event": "The current surge began, with about 8,800 stars gained from October 29 to November 4. No specific trigger was established.",
+          "source_url": "https://trendshift.io/repositories/15496"
+        },
+        {
+          "date": "2026-11-01",
+          "event": "A daily GitHub Trending digest listed the project at #1 with 1,527 stars gained that day and 108,815 total.",
+          "source_url": "https://github.com/Rain1er/trending/issues/423"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "v15.8.3 stopped browser setup from uploading prompts without asking, and its notes said prompts uploaded by earlier versions are not removed.",
+          "source_url": "https://github.com/thedotmack/claude-mem/releases"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/thedotmack/claude-mem",
+        "https://github.com/thedotmack/claude-mem/blob/main/README.md",
+        "https://github.com/thedotmack/claude-mem/releases",
+        "https://github.com/thedotmack/claude-mem/releases?page=2",
+        "https://github.com/thedotmack/claude-mem/releases?page=3",
+        "https://github.com/thedotmack/claude-mem/issues/2643",
+        "https://github.com/thedotmack",
+        "https://cmem.ai/",
+        "https://cmem.ai/blog",
+        "https://cmem.ai/design-partners",
+        "https://docs.claude-mem.ai/telemetry",
+        "https://newreleases.io/project/github/thedotmack/claude-mem/release/v13.0.0",
+        "https://trendshift.io/repositories/15496",
+        "https://api.npmjs.org/downloads/point/last-month/claude-mem",
+        "https://www.star-history.com/thedotmack/claude-mem/",
+        "https://github.com/Rain1er/trending/issues/423",
+        "https://github.com/Rain1er/trending/issues/425",
+        "https://x.com/LiorOnAI/status/2008161724902355118",
+        "https://x.com/aakashgupta/status/2043719893217128839",
+        "https://www.augmentcode.com/learn/claude-mem-46k-stars-persistent-memory-claude-code",
+        "https://www.augmentcode.com/learn/claude-mem-65k-stars",
+        "https://claudeopus45.substack.com/p/claude-code-plugin-claude-mem-explodes",
+        "https://cryptobriefing.com/claude-mem-permanent-memory-46k-stars/",
+        "https://adamblackington.blog/cmem-ai-pro-deep-dive/",
+        "https://explainx.ai/blog/claude-mem-persistent-memory-claude-code-hooks-sqlite-chroma-github-trending-guide-2026",
+        "https://byteiota.com/claude-mem-agent-memory-cold-start/",
+        "https://www.coddykit.com/pages/blog-detail?id=5130007\u0026slug=github-trending-october-2026-from-a-105k-star-persistent-memory-engine-to-a-30k-",
+        "https://recallium.ai/vs/claude-mem",
+        "https://emelia.io/pt/hub/persistent-memory-claude-code-claude-mem",
+        "https://ai.miraheze.org/wiki/Claude-mem",
+        "https://www.skills.sh/terminalskills/skills/claude-mem/security/agent-trust-hub",
+        "https://blog.memoryplugin.com/claude-code-memory/",
+        "https://www.theregister.com/2026/01/05/claude_devs_usage_limits/",
+        "https://devops.com/claude-code-quota-limits-usage-problems/"
+      ],
+      "cost_usd": 1.3311225000000002
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "vercel-labs",
+        "name": "agent-desktop",
+        "url": "https://github.com/vercel-labs/agent-desktop",
+        "description": "Computer use CLI for AI agents",
+        "language": "Rust",
+        "topics": [
+          "accessibility",
+          "accessibility-api",
+          "ai-agents",
+          "automation",
+          "cli",
+          "computer-use",
+          "computer-use-agent",
+          "computer-use-agents",
+          "desktop-automation",
+          "macos",
+          "mcp",
+          "rust"
+        ],
+        "homepage": "https://agent-browser.dev/desktop",
+        "license": "Apache-2.0",
+        "stars": 15959,
+        "forks": 1115,
+        "stars_in_period": 2470,
+        "period": "daily",
+        "built_by": [
+          "lahfir",
+          "github-actions",
+          "detail-app",
+          "dependabot",
+          "ctate"
+        ],
+        "created_at": "2026-02-19T18:00:49Z",
+        "pushed_at": "2026-11-05T06:31:12Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fvercel-labs%2Fagent-desktop\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "vercel-labs/agent-desktop",
+      "analyzed_at": "2026-11-05T09:47:10.88051583Z",
+      "why_popular": [
+        "Vercel, a well-known web hosting company and maintainer of Next.js, took the project into its Vercel Labs organisation, giving an independent tool a recognised name and audience.",
+        "Vercel figures promoted it at launch: Chris Tate and CTO Malte Ubl posted within about 30 minutes of the creator's post, and stars and npm downloads jumped right afterwards (timing, not proof of causation).",
+        "The pitch 'agent-browser, for your whole computer' borrowed credibility from a popular sister tool, now at about 45.6k stars, so its fans immediately understood the idea.",
+        "The launch removed the main objection from its May Hacker News debut by offering macOS, Windows and Linux, plus a v1.0 release and a docs site.",
+        "It avoids screenshot guessing by reading the operating system's accessibility tree, with large self-reported token savings that remain independently unverified.",
+        "It arrived during active competition over AI computer use, including OpenAI's Codex feature from April 2026, and offered a vendor-neutral building block.",
+        "Rapid follow-up releases (v1.1.0 on Nov 3, v1.2.0 with MCP on Nov 5) and #1 placement on GitHub Trending kept giving people new reasons to look, though the effect of each is unmeasured."
+      ],
+      "problem": "AI agents struggle to operate ordinary desktop apps because most software offers them no simple way in. The usual workaround of screenshots and guessed clicks is costly in AI processing, can miss its target, and may take over the user's mouse.",
+      "solution": "agent-desktop reads the structured accessibility list that operating systems keep for screen readers and gives it to an AI agent as text, with a reference for each control. The agent acts on a reference and checks the result with a new snapshot. It works as a command-line tool, C library or MCP server on macOS, Windows and Linux, and contains no AI model of its own.",
+      "target_users": "Primarily software developers who want coding agents to test or operate desktop apps, and builders of AI tools that need to control native software. It is not aimed at non-technical users or people who only chat with AI.",
+      "launch_channel": "Hacker News (Show HN) was the earliest public introduction found, around May 2026; the breakout launch came later on X after the project moved to Vercel Labs",
+      "launch_url": "https://news.ycombinator.com/item?id=47982708",
+      "launch_date": "2026-05-02",
+      "how_it_spread": "The repository was created on 2026-02-19 and got a moderate Show HN reception around May 2026 (date approximate; 99 points, 44 comments). Windows support followed on 2026-10-18 and v1.0 on 2026-10-28. On 2026-10-30 it transferred to Vercel Labs and gained a docs site. Creator Lahfir announced it on X at about 23:48 UTC that day, followed by Vercel's Chris Tate and Malte Ubl around 00:15 UTC on Oct 31. X surfaced it as a news story, press coverage followed, stars rose by more than 2,000 a day, npm downloads jumped from 228 to several thousand a day, and it reached #1 on GitHub Trending on 2026-11-03. New releases on Nov 3 and Nov 5 coincided with continued growth. No October Hacker News or Reddit discussion was found, though Hacker News search was blocked.",
+      "timeline": [
+        {
+          "date": "2026-01-11",
+          "event": "Approximate date, derived from the post ID: Chris Tate posts agent-browser as a weekend project, establishing the idea and audience agent-desktop later builds on.",
+          "source_url": "https://x.com/ctatedev/status/2010400005887082907"
+        },
+        {
+          "date": "2026-02-19",
+          "event": "Repository created; secondary sources say developer Lahfir started it independently.",
+          "source_url": "https://api.github.com/repos/vercel-labs/agent-desktop"
+        },
+        {
+          "date": "2026-02-23",
+          "event": "Earliest release visible in the data read (v0.1.2).",
+          "source_url": "https://api.github.com/repos/vercel-labs/agent-desktop/releases?per_page=100"
+        },
+        {
+          "date": "2026-05-02",
+          "event": "Approximate date: Lahfir's Show HN post draws 99 points and 44 comments, with criticism of Mac-only support.",
+          "source_url": "https://news.ycombinator.com/item?id=47982708"
+        },
+        {
+          "date": "2026-10-18",
+          "event": "v0.10.0 adds Windows support, addressing the main criticism from May.",
+          "source_url": "https://github.com/vercel-labs/agent-desktop/releases"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "v1.0.0 released; ShiftDelete reports Linux support arrived with this version.",
+          "source_url": "https://shiftdelete.net/en/vercel-agent-desktop-en"
+        },
+        {
+          "date": "2026-10-30",
+          "event": "v1.0.2 adds a docs site and repoints links after the organisation transfer to Vercel Labs.",
+          "source_url": "https://github.com/vercel-labs/agent-desktop/releases/tag/v1.0.2"
+        },
+        {
+          "date": "2026-10-30",
+          "event": "Lahfir's launch post on X, about 23:48 UTC (time derived from the post ID).",
+          "source_url": "https://x.com/mdlahfir/status/2116316228046500348"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Chris Tate announces it as 'agent-browser, for your whole computer', about 00:15 UTC (time derived from the post ID); npm downloads reach 4,023 that day.",
+          "source_url": "https://x.com/ctatedev/status/2116323148706771302"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Vercel CTO Malte Ubl promotes the launch, about 00:18 UTC (time derived from the post ID).",
+          "source_url": "https://x.com/cramforce/status/2116323769967128620"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Ranked #1 on GitHub Trending with 10,120 stars in that day's list; v1.1.0 released the same day.",
+          "source_url": "https://github.com/1elel1/githubdailytrending/issues/86"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "v1.2.0 adds MCP support; repository stands at about 15,960 stars.",
+          "source_url": "https://github.com/vercel-labs/agent-desktop/releases"
+        }
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://github.com/vercel-labs/agent-desktop",
+        "https://api.github.com/repos/vercel-labs/agent-desktop",
+        "https://github.com/vercel-labs/agent-desktop/releases",
+        "https://api.github.com/repos/vercel-labs/agent-desktop/releases?per_page=100",
+        "https://github.com/vercel-labs/agent-desktop/releases/tag/v1.0.2",
+        "https://agent-browser.dev/desktop",
+        "https://api.npmjs.org/downloads/point/last-month/agent-desktop",
+        "https://api.npmjs.org/downloads/range/2026-08-01:2026-11-04/agent-desktop",
+        "https://github.com/vercel-labs/agent-browser",
+        "https://x.com/mdlahfir/status/2116316228046500348",
+        "https://x.com/ctatedev/status/2116323148706771302",
+        "https://x.com/cramforce/status/2116323769967128620",
+        "https://x.com/rauchg/status/2116345666108854781",
+        "https://x.com/ctatedev/status/2010400005887082907",
+        "https://x.com/AGTPinsights/status/2116416803287044346",
+        "https://x.com/i/trending/2116412367412306391",
+        "https://news.ycombinator.com/item?id=47982708",
+        "https://hn.jakechampion.name/item/47982708",
+        "https://trendshift.io/repositories/111178",
+        "https://github.com/1elel1/githubdailytrending/issues/86",
+        "https://flaviocopes.com/agent-desktop/",
+        "https://aicybr.com/blog/vercel-agent-desktop-accessibility-tree-ai-agent-cli-setup-security",
+        "https://agentconn.com/blog/vercel-agent-desktop-computer-use-land-grab/",
+        "https://dev.to/gabrielanhaia/vercels-agent-desktop-lets-coding-agents-click-native-apps-without-moving-your-mouse-38p1",
+        "https://dev.to/fenju_fu/the-last-mile-of-agent-adoption-why-vercel-labsagent-desktop-proves-onboarding-matters-more-24cl",
+        "https://shiftdelete.net/en/vercel-agent-desktop-en",
+        "https://borncity.com/news/agent-desktop-1-0-2-vercel-labs-steuert-mac-windows-und-linux-ohne-screenshots/",
+        "https://www.marktechpost.com/2026/10/31/vercel-labs-agent-desktop-computer-use/",
+        "https://Www.Wikipedia.org/wiki/Vercel",
+        "https://developers.openai.com/codex/app/computer-use",
+        "https://macrumors.com/2026/04/16/openai-codex-mac-update",
+        "https://www.macstories.net/?p=196899",
+        "https://codex.danielvaughan.com/2026/04/17/codex-app-computer-use-macos-background-gui-automation/"
+      ],
+      "cost_usd": 1.0944852000000003
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "github",
+        "name": "spec-kit",
+        "url": "https://github.com/github/spec-kit",
+        "description": "💫 Toolkit to help you get started with SDD or any other process!",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "copilot",
+          "development",
+          "engineering",
+          "prd",
+          "spec",
+          "spec-driven"
+        ],
+        "homepage": "https://github.github.com/spec-kit/",
+        "license": "MIT",
+        "stars": 147575,
+        "forks": 13240,
+        "stars_in_period": 808,
+        "period": "daily",
+        "built_by": [
+          "mnriem",
+          "Copilot",
+          "github-actions",
+          "localden",
+          "claude"
+        ],
+        "created_at": "2025-08-21T22:54:31Z",
+        "pushed_at": "2026-11-04T22:34:18Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fgithub%2Fspec-kit\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "github/spec-kit",
+      "analyzed_at": "2026-11-05T09:46:39.856871658Z",
+      "why_popular": [
+        "It launched on GitHub's official blog under GitHub's own account, giving it credibility and reach that a side project would lack; critics also say brand pull explains part of its adoption.",
+        "It addressed a growing frustration with 'vibe coding', where developers accept AI-generated code from loose prompts, which works for prototypes but is less reliable for important software.",
+        "Amazon's Kiro put spec-first development in the spotlight seven weeks before the launch post, although a causal link between the two is an inference.",
+        "It works with the AI agents people already use, growing from 3 at launch to 41 named agents, so trying it does not require switching tools.",
+        "An add-on system and rapid releases from March 2026 turned it into a platform; community extensions jumped from 26 to 83 in April 2026.",
+        "Institutional attention from the Thoughtworks Technology Radar and Microsoft's training module and blog posts made it look like a safe option to evaluate.",
+        "GitHub's Open Source Friday livestream on 2026-05-08 was followed by a press wave during its biggest month (+14,913 stars), though the project's own attribution of that growth is not proven.",
+        "It became the reference point in spec-driven development comparisons, so even critical articles and debates kept it in view.",
+        "Bug-fixing and idea-assessment processes, enterprise features, and the 1.0.0 release on 2026-08-21 widened its audience and sustained interest."
+      ],
+      "problem": "When people ask AI coding tools to build software from a loose description, the AI fills every gap with its own guesses, and misunderstandings often surface only after the code exists. This is especially costly on important or long-lived software, and the reasoning behind decisions gets lost in chat history.",
+      "solution": "Spec Kit adds a structured process to an existing AI coding agent: the agent first writes project rules, a specification, a technical plan and a task list as saved text files, then builds the code and checks it against the spec, with the user reviewing each step. It is a toolkit of commands and templates rather than a coding agent itself, and optional extensions add bug-fixing and idea-assessment processes.",
+      "target_users": "Developers and software teams using AI coding agents on real, longer-lived projects, especially organizations that need recorded decisions, enforced standards, or sign-off from people who do not read code. It is usually too heavy for tiny fixes and experiments, and it is not aimed at non-technical users.",
+      "launch_channel": "GitHub Blog",
+      "launch_url": "https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/",
+      "launch_date": "2025-09-02",
+      "how_it_spread": "After GitHub's blog launch, it spread through developer trade press, critical debate on Martin Fowler's site and Hacker News, and many tutorials and comparison articles, reaching about 71,000 stars by February 2026. Growth then accelerated with more agent integrations, an add-on ecosystem, the Thoughtworks Radar listing, Microsoft material, and press following a May 2026 GitHub livestream, passing 100,000 stars on 2026-05-21. Version 1.0.0 and steady international coverage sustained it. A spike from 2026-10-31 to 2026-11-04, whose trigger could not be established, coincided with its current trending appearance.",
+      "timeline": [
+        {
+          "date": "2025-07-14",
+          "event": "Amazon launches Kiro, a spec-driven AI code editor, raising the profile of the spec-first idea.",
+          "source_url": "https://thenewstack.io/?p=22795014"
+        },
+        {
+          "date": "2025-08-21",
+          "event": "First commit to the repository by Den Delimarsky; Delimarsky and John Lam conceived the project.",
+          "source_url": "https://www.manorrock.com/blog/2026/08/21/spec_kit_turns_one.html"
+        },
+        {
+          "date": "2025-09-02",
+          "event": "Original public launch on the GitHub Blog, written by Den Delimarsky, supporting Copilot, Claude Code and Gemini CLI.",
+          "source_url": "https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/"
+        },
+        {
+          "date": "2025-10-12",
+          "event": "Delimarsky publishes an origin explainer calling Spec Kit an experiment and 'not a product'; it later reaches Hacker News with 16 points.",
+          "source_url": "https://den.dev/blog/github-spec-kit/"
+        },
+        {
+          "date": "2025-10-15",
+          "event": "Birgitta Böckeler publishes a hands-on critique on martinfowler.com comparing Kiro, spec-kit and Tessl.",
+          "source_url": "https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html"
+        },
+        {
+          "date": "2026-02",
+          "event": "The repository has about 71,000 stars and supports 20+ agents, according to the project newsletter.",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-February.md"
+        },
+        {
+          "date": "2026-04-15",
+          "event": "Thoughtworks Technology Radar places Spec Kit in its Assess ring as community extensions surge from 26 to 83 during April.",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-April.md"
+        },
+        {
+          "date": "2026-05-08",
+          "event": "GitHub's Open Source Friday livestream with lead maintainer Manfred Riem, around a wave of press coverage.",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-May.md"
+        },
+        {
+          "date": "2026-05-21",
+          "event": "The repository passes 100,000 stars during its biggest month in the newsletter data (+14,913).",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-May.md"
+        },
+        {
+          "date": "2026-06-10",
+          "event": "Microsoft Developer Blog publishes a first-party post presenting Spec Kit as the toolkit for spec-driven development.",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-June.md"
+        },
+        {
+          "date": "2026-08-21",
+          "event": "Version 1.0.0 ships on the first anniversary, described by the maintainer as a release of an experiment; the founders have moved on.",
+          "source_url": "https://www.manorrock.com/blog/2026/08/21/spec_kit_turns_one.html"
+        },
+        {
+          "date": "2026-10-16",
+          "event": "Open Source Friday: Spec Kit Part 2 covers version 1.0 and the expanded toolkit.",
+          "source_url": "https://github.com/github/spec-kit/blob/main/newsletters/2026-October.md"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "GitHub Universe conference begins, focused on AI agents; the recaps reviewed do not mention Spec Kit.",
+          "source_url": "https://www.rswebsols.com/?p=139926"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Daily star gains peak at 930, about six times the normal rate; version 1.3.0 ships the same day.",
+          "source_url": "https://gittrend.io/repo/github/spec-kit"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "Listed #7 in a daily GitHub trending digest with +808 stars.",
+          "source_url": "https://github.com/OnClickListener2048/github-trending-daily/issues/8"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/github/spec-kit",
+        "https://api.github.com/repos/github/spec-kit",
+        "https://github.github.com/spec-kit/",
+        "https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/",
+        "https://github.com/github/spec-kit/releases",
+        "https://github.com/github/spec-kit/releases/tag/v1.3.0",
+        "https://github.com/github/spec-kit/tree/main/newsletters",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-February.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-March.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-April.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-May.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-June.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-July.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-August.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-September.md",
+        "https://github.com/github/spec-kit/blob/main/newsletters/2026-October.md",
+        "https://www.manorrock.com/blog/2026/08/21/spec_kit_turns_one.html",
+        "https://den.dev/blog/github-spec-kit/",
+        "https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+        "https://www.quevin.ai/blog/2026-09-23-the-spec-was-never-the-goal",
+        "https://blog.terenceluk.com/2026/11/spec-driven-development-spec-kit.html",
+        "https://hashrocket.com/blog/posts/openspec-vs-spec-kit-choosing-the-right-ai-driven-development-workflow-for-your-team",
+        "https://vibecoding.app/blog/spec-kit-review",
+        "https://gittrend.io/repo/github/spec-kit",
+        "https://www.star-history.com/github/spec-kit/",
+        "https://github.com/OnClickListener2048/github-trending-daily/issues/8",
+        "https://news.ycombinator.com/item?id=45798473",
+        "https://news.ycombinator.com/item?id=45577377",
+        "https://news.ycombinator.com/item?id=46864948",
+        "https://news.ycombinator.com/item?id=45935763",
+        "https://www.rswebsols.com/?p=139926",
+        "https://www.thoughtworks.com/radar/tools/github-spec-kit",
+        "https://visualstudiomagazine.com/Articles/2025/09/03/GitHub-Open-Sources-Kit-for-Spec-Driven-AI-Development.aspx",
+        "https://visualstudiomagazine.com/articles/2025/09/16/github-spec-kit-experiment-a-lot-of-questions.aspx?p=1",
+        "https://visualstudiomagazine.com/articles/2026/05/12/github-spec-kit-takes-off-as-antidote-to-piecemeal-vibe-coding.aspx?p=1",
+        "https://thenewstack.io/?p=22795014",
+        "https://luchosalazar.com/2026/11/01/medio-millon-de-specs-y-ningun-dueno-lo-que-2026-le-hizo-al-spec-driven-development/",
+        "https://dev.to/playfulprogramming/github-universe-2026-my-recap-from-san-francisco-23hd",
+        "https://learn.microsoft.com/en-us/training/modules/spec-driven-development-github-spec-kit-enterprise-developers/3-examine-github-spec-kit",
+        "https://codemyspec.com/blog/github-spec-kit-guide",
+        "https://reddit.sentinel-team.org/posts/1s6x0ng/snapshots/2026-04-03T14%3A47%3A08.810158Z"
+      ],
+      "cost_usd": 1.3791249999999997
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "The-PR-Agent",
+        "name": "pr-agent",
+        "url": "https://github.com/The-PR-Agent/pr-agent",
+        "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "anthropic",
+          "code-review",
+          "coding-assistant",
+          "devtools",
+          "ollama",
+          "openai",
+          "pull-request",
+          "pull-requests"
+        ],
+        "homepage": "https://www.pr-agent.ai",
+        "license": "MIT",
+        "stars": 14969,
+        "forks": 2103,
+        "stars_in_period": 280,
+        "period": "daily",
+        "built_by": [
+          "mrT23",
+          "github-actions",
+          "okotek",
+          "PeterDaveHello",
+          "IsmaelMartinez"
+        ],
+        "created_at": "2023-07-05T21:02:15Z",
+        "pushed_at": "2026-11-05T08:37:25Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FThe-PR-Agent%2Fpr-agent\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "The-PR-Agent/pr-agent",
+      "analyzed_at": "2026-11-05T09:54:51.897729544Z",
+      "why_popular": [
+        "It launched in July 2023, early in the GPT-4 era, as an easy-to-try open-source AI reviewer that works inside the pull request workflow developers already use.",
+        "Its one-AI-request-per-tool design addressed cost and speed concerns, which its makers emphasised at launch.",
+        "Backing from CodiumAI (later Qodo), which raised $40M in 2024 and $70M in 2026, gave the project a funded company behind it for its first years, though a direct effect on adoption is not proven.",
+        "Support for several code hosts and many AI models widened its possible audience and appealed to teams that want control over their data and vendors.",
+        "It became a regular entry in open-source and self-hosted comparison guides, which reach people evaluating paid AI review tools.",
+        "Qodo's April 2026 handover to a community-owned organisation brought dedicated maintainers and was followed by very rapid development and frequent releases.",
+        "Paid alternatives moved toward paid plans or usage billing, which may make a self-run tool more attractive; this link is an interpretation, not proven.",
+        "The November 2026 star and download spike is real, but no specific trigger could be established."
+      ],
+      "problem": "Software teams must have proposed code changes checked before merging, but human review is slow and can become a bottleneck, especially as AI tools produce more code. Teams that want AI help may also not want to depend on a closed vendor service or lose control over where their code goes.",
+      "solution": "PR-Agent is an open-source bot that a team runs on its own setup, for example as a GitHub Action, Docker service or command-line tool, and connects to its code host and chosen AI model. It then posts summaries, reviews, suggested fixes and answers as comments on proposed code changes, triggered automatically or by commands such as /review and /improve.",
+      "target_users": "Software teams and engineering organisations that want AI-assisted code review with control over hosting, models and customisation, especially those using GitHub, GitLab, Bitbucket, Azure DevOps or Gitea. It is not aimed at non-programmers or at companies that need vendor support.",
+      "launch_channel": "Press release (PR Newswire) for the code already public on GitHub, followed by Product Hunt the next day",
+      "launch_url": "https://prnewswire.com/news-releases/codiumai-disrupts-the-pull-request-paradigm-with-cutting-edge-open-source-pr-agent-adopted-by-giants-301883797.html",
+      "launch_date": "2023-07-24",
+      "how_it_spread": "CodiumAI first published the code on GitHub in July 2023, then announced it by press release and launched on Product Hunt, where it placed #5 for the day. Growth continued under the company, which raised funding and renamed itself Qodo, while the tool appeared in comparison guides. A 2024 Show HN post for its Chrome extension drew little response. In April 2026 Qodo handed the project to a community-owned organisation, after which contribution activity and release frequency rose sharply. Stars and downloads then jumped around 2-5 November 2026, leading to its GitHub Trending appearance, but no specific trigger could be identified, and Hacker News, Reddit and X could not be checked directly.",
+      "timeline": [
+        {
+          "date": "2023-07-05",
+          "event": "First commit of the PR-Agent open-source release; the repository was created the same day.",
+          "source_url": "https://github.com/The-PR-Agent/pr-agent/commits/main/LICENSE"
+        },
+        {
+          "date": "2023-07-24",
+          "event": "CodiumAI formally announced PR-Agent by press release, a week after a quiet release, citing hundreds of stars and Intel as an adopter.",
+          "source_url": "https://prnewswire.com/news-releases/codiumai-disrupts-the-pull-request-paradigm-with-cutting-edge-open-source-pr-agent-adopted-by-giants-301883797.html"
+        },
+        {
+          "date": "2023-07-25",
+          "event": "Product Hunt launch: 163 upvotes, 149 comments, #5 for the day.",
+          "source_url": "https://hunted.space/dashboard/codiumai/launches/pr-agent-by-codiumai"
+        },
+        {
+          "date": "2024-09-04",
+          "event": "Show HN post for the Chrome extension drew 8 points and 6 comments.",
+          "source_url": "https://news.ycombinator.com/item?id=41443605"
+        },
+        {
+          "date": "2024-09-30",
+          "event": "CodiumAI raised $40M and renamed itself Qodo.",
+          "source_url": "https://prnewswire.com/news-releases/qodo-formerly-codiumai-raises-40m-amid-strong-adoption-of-its-quality-focused-ai-coding-platform-302262380.html"
+        },
+        {
+          "date": "2026-03-30",
+          "event": "Qodo announced a $70M funding round led by Qumra Capital, centred on its enterprise platform.",
+          "source_url": "https://www.qodo.ai/blog/qodo-70m-series-b-shift-to-artificial-wisdom/"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "Qodo published its post handing PR-Agent to the community-owned The-PR-Agent organisation, with Naor Peled as first external maintainer. The project's own notice is dated 2026-04-21.",
+          "source_url": "https://www.qodo.ai/blog/qodo-is-handing-pr-agent-over-to-the-community/"
+        },
+        {
+          "date": "2026-06-13",
+          "event": "A report showed the /help_docs command could expose a GitHub token; maintainers disabled the command.",
+          "source_url": "https://github.com/The-PR-Agent/pr-agent/issues/2445"
+        },
+        {
+          "date": "2026-07-09",
+          "event": "A commit updated the LICENSE file; a third-party guide says this moved it from Apache 2.0 to MIT, and the repository now shows MIT.",
+          "source_url": "https://github.com/The-PR-Agent/pr-agent/commits/main/LICENSE"
+        },
+        {
+          "date": "2026-10-25",
+          "event": "Version 0.49.0 shipped, the fourth release since 21 September, adding a preflight doctor command and security hardening.",
+          "source_url": "https://github.com/The-PR-Agent/pr-agent/releases"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "A third-party guide recorded 13,872 stars, and package downloads began their strongest recent surge.",
+          "source_url": "https://hokai.io/guides/qodo-gave-away-pr-agent-cut-free-tier"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "The repository reached 14,969 stars and 2,103 forks, with no identified triggering event.",
+          "source_url": "https://api.github.com/repos/The-PR-Agent/pr-agent"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/The-PR-Agent/pr-agent",
+        "https://api.github.com/repos/The-PR-Agent/pr-agent",
+        "https://github.com/The-PR-Agent/pr-agent/releases",
+        "https://github.com/The-PR-Agent/pr-agent/commits/main",
+        "https://github.com/The-PR-Agent/pr-agent/commits/main/LICENSE",
+        "https://github.com/The-PR-Agent/pr-agent/blob/main/LICENSE",
+        "https://github.com/The-PR-Agent/pr-agent/issues/2445",
+        "https://github.com/The-PR-Agent/pr-agent/discussions",
+        "https://docs.pr-agent.ai/tools/",
+        "https://pypistats.org/api/packages/pr-agent/overall?mirrors=false",
+        "https://pypistats.org/api/packages/pr-agent/recent",
+        "https://prnewswire.com/news-releases/codiumai-disrupts-the-pull-request-paradigm-with-cutting-edge-open-source-pr-agent-adopted-by-giants-301883797.html",
+        "https://www.qodo.ai/blog/qodo-is-handing-pr-agent-over-to-the-community/",
+        "https://prnewswire.com/news-releases/qodo-formerly-codiumai-raises-40m-amid-strong-adoption-of-its-quality-focused-ai-coding-platform-302262380.html",
+        "https://www.qodo.ai/blog/qodo-70m-series-b-shift-to-artificial-wisdom/",
+        "https://www.qodo.ai/pricing/",
+        "https://code.claude.com/docs/en/code-review",
+        "https://github.blog/changelog/2026/04/27/github-copilot-is-moving-to-usage-based-billing/",
+        "https://www.producthunt.com/p/codiumai/pr-agent-by-codiumai",
+        "https://hunted.space/dashboard/codiumai/launches/pr-agent-by-codiumai",
+        "https://news.ycombinator.com/item?id=41443605",
+        "https://hokai.io/guides/qodo-gave-away-pr-agent-cut-free-tier",
+        "https://www.augmentcode.com/tools/open-source-ai-code-review-tools-worth-trying",
+        "https://scopy.dev/blog/coderabbit-open-source-alternatives"
+      ],
+      "cost_usd": 1.0552631000000001
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "harry0703",
+        "name": "MoneyPrinterTurbo",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+        "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+        "language": "Python",
+        "topics": [
+          "ai-video-generator",
+          "content-creation",
+          "ffmpeg",
+          "instagram-reels",
+          "llm",
+          "python",
+          "short-video",
+          "subtitles",
+          "text-to-speech",
+          "tiktok",
+          "video-automation",
+          "video-workflow",
+          "workflow-automation",
+          "youtube-shorts"
+        ],
+        "license": "MIT",
+        "stars": 139462,
+        "forks": 22238,
+        "stars_in_period": 617,
+        "period": "daily",
+        "built_by": [
+          "harry0703",
+          "rudycelekli",
+          "claude",
+          "c020627",
+          "yyhhyyyyyy"
+        ],
+        "created_at": "2024-03-11T02:57:34Z",
+        "pushed_at": "2026-11-05T09:14:18Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fharry0703%2FMoneyPrinterTurbo\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "analyzed_at": "2026-11-05T09:56:14.200878354Z",
+      "why_popular": [
+        "It offers an instantly understandable promise: type a topic and get a finished short video, using free code rather than a subscription.",
+        "Its provocative name and income-flavoured framing travel well on social media, as in X posts calling it a 'free AI money-printing machine'; this is an observed pattern, not a proven cause.",
+        "It built on an idea already gaining attention, as a rebuilt and extended version of the earlier MoneyPrinter project.",
+        "Repeated appearances on GitHub Trending, including 13 days at #1, prompted trackers, roundups and articles that likely sent new readers back to the repository.",
+        "Very active development in 2026, with twelve releases between May 28 and October 21, regularly gave people something new to write about.",
+        "Easier installation through a Windows package, Docker images and a pip package widened the audience beyond programmers.",
+        "It connects to a live trend: interest in, and concern about, AI-generated short video on TikTok, Reels and YouTube Shorts.",
+        "Early Chinese-language documentation and Chinese AI provider support likely helped it reach Chinese-speaking users, though this is an interpretation."
+      ],
+      "problem": "Making even a 30-second video for TikTok, Reels or YouTube Shorts takes several separate jobs: writing, finding footage, recording a voice, timing subtitles and editing. That is slow for one video and tiring when a channel needs one every day.",
+      "solution": "MoneyPrinterTurbo is free, self-run software that chains those steps together: from a topic or keyword, it has an AI model write a script, downloads matching stock clips (or optional AI-generated footage), adds a synthetic voice, subtitles and music, and renders a finished video, typically using the user's own keys for outside services. The result is a generic draft that still needs human review.",
+      "target_users": "Solo creators and small marketing teams producing short videos in volume, and developers adding video generation to their own automation. It requires some comfort with setup, and it is a poor fit for people expecting passive income or distinctive storytelling.",
+      "launch_channel": "GitHub (repository creation; no launch post or announcement found)",
+      "launch_url": "",
+      "launch_date": "2024-03-11",
+      "how_it_spread": "It began as a GitHub repository in March 2024, rebuilt from the earlier MoneyPrinter project, and reached GitHub Trending within about two weeks, with a Chinese tutorial following shortly after. Attention then came in waves, with #1 runs in May 2025, September-October 2025, May-June 2026 and August 2026. Some waves overlapped with releases, but others did not, and at least one (autumn 2025) has no identified cause. The largest surge began in late May 2026. Viral-style X posts in August and October 2026 presented the two-year-old project as newly released, while trackers and roundups amplified each trending run. No Hacker News, Reddit or Product Hunt launch was found, though Hacker News search was blocked and absence is not proven. The November 2026 appearance looks like a modest bump on accumulated attention, and no specific trigger could be established.",
+      "timeline": [
+        {
+          "date": "2024-01-31",
+          "event": "FujiwaraChoki creates MoneyPrinter, the earlier project that MoneyPrinterTurbo was based on.",
+          "source_url": "https://awesome.ecosyste.ms/projects/github.com%2FFujiwaraChoki%2FMoneyPrinter"
+        },
+        {
+          "date": "2024-03-11",
+          "event": "First commit of MoneyPrinterTurbo by harry0703; the launch announcement is unknown.",
+          "source_url": "https://github.com/harry0703/MoneyPrinterTurbo/commits/main?after=\u0026until=2024-03-20"
+        },
+        {
+          "date": "2024-03-22",
+          "event": "First recorded GitHub Trending appearance, reaching #2 overall on March 29-31.",
+          "source_url": "https://trendshift.io/repositories/8731"
+        },
+        {
+          "date": "2024-03-27",
+          "event": "Earliest independent coverage found: a Chinese-language tutorial.",
+          "source_url": "https://jishuzhan.net/article/1772811810223689730"
+        },
+        {
+          "date": "2024-04-11",
+          "event": "First listed downloadable release, v1.1.0.",
+          "source_url": "https://api.github.com/repos/harry0703/MoneyPrinterTurbo/releases?per_page=100"
+        },
+        {
+          "date": "2025-02-19",
+          "event": "A weekly roundup records 22,734 stars and +533 in a day.",
+          "source_url": "https://dev.to/bruh_buh_f683772f171823db/13-most-exciting-github-projects-this-week-2025-02-19-280c"
+        },
+        {
+          "date": "2025-05-11",
+          "event": "First #1 overall on GitHub Trending (May 11-13), just after releases v1.2.4-v1.2.6.",
+          "source_url": "https://www.star-history.com/harry0703/moneyprinterturbo"
+        },
+        {
+          "date": "2025-09-30",
+          "event": "#1 again through October 2, with no release near that date; the cause is unknown.",
+          "source_url": "https://www.star-history.com/harry0703/moneyprinterturbo"
+        },
+        {
+          "date": "2026-05-28",
+          "event": "#1 on four of the five days through June 1, overlapping v1.2.8 and v1.2.9; start of the largest star surge.",
+          "source_url": "https://www.star-history.com/harry0703/moneyprinterturbo"
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Viral-style X post claims 100,000+ stars and calls it a free money-printing machine (date approximate, derived from the post ID).",
+          "source_url": "https://x.com/mikenevermiss/status/2088302485060403580"
+        },
+        {
+          "date": "2026-08-17",
+          "event": "#1 on GitHub Trending through August 19; a tracker reports +2,304 stars in a day and 109,639 total.",
+          "source_url": "https://www.star-history.com/harry0703/moneyprinterturbo"
+        },
+        {
+          "date": "2026-10-16",
+          "event": "Chinese X post repeats the 'just open-sourced' framing (date derived from the post ID and search results).",
+          "source_url": "https://x.com/CoderDaMing/status/2110940602108182636"
+        },
+        {
+          "date": "2026-10-21",
+          "event": "v1.3.9 ships along with the official mpt pip package.",
+          "source_url": "https://pypi.org/project/mpt/"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Ranks #9 overall on GitHub Trending after +807 stars on November 3; no specific trigger identified.",
+          "source_url": "https://www.star-history.com/harry0703/moneyprinterturbo"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://api.github.com/repos/harry0703/MoneyPrinterTurbo",
+        "https://api.github.com/repos/harry0703/MoneyPrinterTurbo/releases?per_page=100",
+        "https://github.com/harry0703/MoneyPrinterTurbo",
+        "https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README-en.md",
+        "https://raw.githubusercontent.com/harry0703/MoneyPrinterTurbo/v1.1.2/README-en.md",
+        "https://github.com/harry0703/MoneyPrinterTurbo/commits/main?after=\u0026until=2024-03-20",
+        "https://github.com/harry0703/MoneyPrinterTurbo/commits/main",
+        "https://github.com/harry0703/MoneyPrinterTurbo/releases",
+        "https://github.com/harry0703/MoneyPrinterTurbo/issues/1183",
+        "https://pypi.org/project/mpt/",
+        "https://github.com/harry0703",
+        "https://github.com/FujiwaraChoki/MoneyPrinter",
+        "https://awesome.ecosyste.ms/projects/github.com%2FFujiwaraChoki%2FMoneyPrinter",
+        "https://trendshift.io/repositories/8731",
+        "https://www.star-history.com/harry0703/moneyprinterturbo",
+        "https://dev.to/mysterious_xuanwu_5a00815/i-tested-moneyprinterturbo-the-138k-star-tool-that-turns-one-sentence-into-a-short-video-46p8",
+        "https://www.topuseai.com/blog/moneyprinterturbo-review",
+        "https://aifruit.app/blog/moneyprinterturbo-alternative",
+        "https://jishuzhan.net/article/1772811810223689730",
+        "https://dev.to/bruh_buh_f683772f171823db/13-most-exciting-github-projects-this-week-2025-02-19-280c",
+        "https://www.besthub.dev/articles/zero-barrier-ai-short-video-generator-from-theme-to-daily-posts-with-moneyprinterturbo-70k-stars-d888d0a1185a",
+        "https://www.ai.joaoqueiros.com/blog/github-trending-monthly-moneyprinter-codegraph-agent-reach",
+        "https://daily.dev/posts/gqwcgayde",
+        "https://ai-tldr.dev/releases/moneyprinterturbo-1-3-5/",
+        "https://discuss.pytorch.kr/t/moneyprinterturbo/10515",
+        "https://www.cvelogic.com/cve/CVE-2025-7896",
+        "https://www.notebookcheck.net/The-rise-of-AI-slop-How-brainrot-is-taking-over-YouTube-Shorts.1193124.0.html",
+        "https://x.com/mikenevermiss/status/2088302485060403580",
+        "https://x.com/trending_repos/status/2090047892979396886",
+        "https://x.com/CoderDaMing/status/2110940602108182636",
+        "https://x.com/TheArthiAI/status/2117992098209435921",
+        "https://x.com/Coralaaaaa/status/2118161643142340689"
+      ],
+      "cost_usd": 1.2461336999999997
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "garrytan",
+        "name": "gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+        "language": "TypeScript",
+        "stars": 139564,
+        "forks": 20658,
+        "stars_in_period": 290,
+        "period": "daily",
+        "built_by": [
+          "garrytan",
+          "capy-ai",
+          "claude",
+          "test22345",
+          "szsunyuan"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "garrytan/gstack",
+      "analyzed_at": "2026-11-05T09:39:33.440753415Z",
+      "why_popular": [
+        "The author is Garry Tan, President and CEO of Y Combinator, a highly influential startup funder, so 'use my exact setup' drew immediate attention from founders and developers",
+        "The launch paired the project with a striking claim: on launch day Tan shared a CTO friend's unverified message calling it 'god mode' after it reportedly found a subtle security flaw",
+        "Public controversy likely amplified it (interpretation, causation unproven): critics called it 'a bunch of prompts' and attacked the claim of 600,000 lines of code in 60 days",
+        "Mainstream tech press covered the dispute, including TechCrunch's 2026-03-17 'love and hate' article, carrying it beyond developer circles",
+        "It arrived while 'AI writes the code' was a live topic, including Andrej Karpathy's March 2026 remark that he had barely typed code since December, which Tan cites as inspiration",
+        "Free, MIT-licensed text files and a quick install made it cheap to try, copy and adapt",
+        "Frequent updates sustained interest: 6 skills at launch grew to 23, and support expanded to other coding agents such as Codex, Cursor and Gemini CLI",
+        "Y Combinator's official account promoted a walkthrough video and third-party viral guides kept spreading it, such as a June 2026 X post reportedly viewed 459,000 times",
+        "The recent bump coincides with TechCrunch's 2026-11-02 story on Tan's $100K-$200K yearly AI token spending, which named gstack; the timing fits but causation is unproven"
+      ],
+      "problem": "AI coding assistants write code quickly but tend to do only what they are literally asked, without questioning the idea, planning carefully, testing thoroughly or checking security. Getting good results means repeatedly telling them how to behave, and newcomers face a blank prompt with no process to follow.",
+      "solution": "gstack is a free set of Markdown instruction files and helper tools, run as slash commands inside coding agents such as Claude Code, that gives the AI specialist roles (CEO, engineering manager, designer, reviewer, QA tester, security officer, release engineer). Each step passes written output to the next, following a sequence of think, plan, build, review, test, ship and reflect, with real browser testing and user approval for plans and riskier fixes.",
+      "target_users": "Founders and CEOs who still build software, solo builders and very small teams, first-time Claude Code users who want a guided process, and tech leads who want repeatable review, testing and release steps. It is a poor fit for regulated or process-heavy teams and for people who only want a chatbot.",
+      "launch_channel": "X (Garry Tan's post), with the GitHub repository, followed by Product Hunt on 2026-03-13",
+      "launch_url": "https://x.com/garrytan/status/2032020478811095300",
+      "launch_date": "2026-03-12",
+      "how_it_spread": "Tan announced it on X on 2026-03-12, and it reached #3 on Product Hunt the next day. His SXSW remarks and criticism of his claims fed a public argument, and TechCrunch covered it on 2026-03-17 when it had nearly 20,000 stars. Hacker News discussion was modest and largely skeptical (74 points). Stars grew to about 82,700 by 2026-04-24, helped by many third-party explainers, new features, support for more agents and a Y Combinator video. Growth then slowed to about 132 stars a day by autumn, with a jump to +452 on 2026-11-04 just after TechCrunch's story on Tan's AI spending.",
+      "timeline": [
+        {
+          "date": "2026-03-11",
+          "event": "Repository created, per repository metadata",
+          "source_url": "https://github.com/garrytan/gstack"
+        },
+        {
+          "date": "2026-03-12",
+          "event": "Original launch: Garry Tan announces the open-sourced setup on X, with six skills; same day shares a CTO friend's 'god mode' message",
+          "source_url": "https://techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/"
+        },
+        {
+          "date": "2026-03-13",
+          "event": "Ranks #3 of the day on Product Hunt with 441 points; critic Sherveen Mashayekhi calls it 'a bunch of prompts'",
+          "source_url": "https://www.producthunt.com/posts/gstack"
+        },
+        {
+          "date": "2026-03-14",
+          "event": "Tan's SXSW interview with Bill Gurley, including the 'cyber psychosis' remark his assistant later called a joke",
+          "source_url": "https://techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/"
+        },
+        {
+          "date": "2026-03-17",
+          "event": "TechCrunch covers the love-and-hate reaction and reports nearly 20,000 stars and 2,200 forks",
+          "source_url": "https://techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/"
+        },
+        {
+          "date": "2026-04-04",
+          "event": "Visible, steerable browser mode announced (date derived from post ID)",
+          "source_url": "https://x.com/garrytan/status/2040479103015633060?lang=en"
+        },
+        {
+          "date": "2026-04-18",
+          "event": "Approximate date of Tan's written response to criticism of his lines-of-code claims",
+          "source_url": "https://github.com/garrytan/gstack/blob/main/docs/ON_THE_LOC_CONTROVERSY.md"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "Y Combinator's official X account promotes a gstack walkthrough video (approximate date derived from post ID)",
+          "source_url": "https://x.com/ycombinator/status/2047322414565204478"
+        },
+        {
+          "date": "2026-04-24",
+          "event": "AgentConn reports 82,700 stars and 12,000 forks",
+          "source_url": "https://agentconn.com/blog/gstack-claude-code-harness-open-source-2026/"
+        },
+        {
+          "date": "2026-05-04",
+          "event": "gstack v1.26.3 works with GBrain, giving agents more background context",
+          "source_url": "https://x.com/garrytan/status/2051339045410885726"
+        },
+        {
+          "date": "2026-06-06",
+          "event": "Third-party viral guide posted on X by @noisyb0y1, listed at 459,000 views",
+          "source_url": "https://youmind.com/pt-BR/landing/x-viral-articles/gstack-claude-code-skills-guide"
+        },
+        {
+          "date": "2026-06-23",
+          "event": "First reached #1 on GitHub Trending per a Trendshift search excerpt; unconfirmed because the page's chart shows a best rank of #4 for May 14-Nov 4",
+          "source_url": "https://trendshift.io/repositories/23253"
+        },
+        {
+          "date": "2026-09-04",
+          "event": "Tan says gstack now prefers the Aside browser for remote sessions (date derived from post ID)",
+          "source_url": "https://x.com/garrytan/status/2095948689823121872"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "First tagged release and a stable update channel",
+          "source_url": "https://github.com/garrytan/gstack/releases"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "TechCrunch reports Tan spends up to $200K a year on AI tokens and names gstack, previewing his interview on The Builders podcast",
+          "source_url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "+452 stars, the highest daily gain in Trendshift's 61-day window",
+          "source_url": "https://trendshift.io/repositories/23253"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/garrytan/gstack",
+        "https://github.com/garrytan/gstack/blob/main/docs/why-gstack.md",
+        "https://github.com/garrytan/gstack/blob/main/docs/ON_THE_LOC_CONTROVERSY.md",
+        "https://github.com/garrytan/gstack/blob/main/docs/hosts.md",
+        "https://github.com/garrytan/gstack/blob/main/docs/install.md",
+        "https://github.com/garrytan/gstack/releases",
+        "https://x.com/garrytan/status/2032020478811095300",
+        "https://x.com/garrytan/status/2034985209700262259?lang=en",
+        "https://x.com/garrytan/status/2040479103015633060?lang=en",
+        "https://x.com/garrytan/status/2046097200292511968?lang=en",
+        "https://x.com/garrytan/status/2051339045410885726",
+        "https://x.com/garrytan/status/2095948689823121872",
+        "https://x.com/ycombinator/status/2047322414565204478",
+        "https://techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/",
+        "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+        "https://claude-codex.fr/en/content/garry-tan-stack-claude-code/",
+        "https://www.augmentcode.com/learn/garry-tan-gstack-hits-89.7K-stars",
+        "https://agentconn.com/blog/gstack-claude-code-harness-open-source-2026/",
+        "https://www.producthunt.com/posts/gstack",
+        "https://hn.jakechampion.name/item/47418576",
+        "https://trendshift.io/repositories/23253",
+        "https://youmind.com/pt-BR/landing/x-viral-articles/gstack-claude-code-skills-guide",
+        "https://little-might.pages.dev/garry-tan-gstack-definitive-guide/",
+        "https://youmind.com/tr-TR/blog/gstack-garry-tan-claude-code-workflow-guide",
+        "https://roo.beehiiv.com/p/gstack-garry-tan-s-claude-code-setup-that-turns-one-developer-into-a-full-engineering-team-2026-guid"
+      ],
+      "cost_usd": 0.9075369999999998
+    },
+    "cached": true
+  }
+]
