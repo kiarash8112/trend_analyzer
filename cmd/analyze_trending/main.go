@@ -29,7 +29,7 @@ func main() {
 	since := flag.String("since", github.SinceDaily, "date range: daily, weekly or monthly")
 	limit := flag.Int("limit", 10, "analyze at most this many repos (0 = all)")
 	concurrency := flag.Int("concurrency", 2, "repos analyzed in parallel")
-	maxAge := flag.Duration("max-age", 72*time.Hour, "reuse cached analyses younger than this (0 = always re-analyze)")
+	maxAge := flag.Duration("max-age", 72*time.Hour, "reuse cached analyses younger than this (0 = always re-analyze, ignoring past reports too)")
 	starSamples := flag.Int("star-samples", 10, "stargazer pages to sample per repo (needs GITHUB_TOKEN; 0 = skip)")
 	model := flag.String("model", "", "Claude model alias or id (default: CLAUDE_MODEL or your account default)")
 	flag.Parse()
@@ -57,6 +57,15 @@ func main() {
 		StarSamples: *starSamples,
 		Concurrency: *concurrency,
 		Logf:        logf,
+	}
+
+	if *maxAge > 0 {
+		reported, err := services.RecentInsights(settings.ReportsDir, time.Now().AddDate(0, -1, 0))
+		if err != nil {
+			fmt.Fprintln(os.Stderr, "error:", err)
+			os.Exit(1)
+		}
+		analyzer.Reported = reported
 	}
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)

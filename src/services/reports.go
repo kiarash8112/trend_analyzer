@@ -8,6 +8,9 @@ import (
 	"regexp"
 	"sort"
 	"strings"
+	"time"
+
+	"trend_analyzer/src/models"
 )
 
 // ReportSummary describes one saved report file.
@@ -57,4 +60,37 @@ func ReadReport(dir, name string) ([]byte, error) {
 		return nil, ErrReportNotFound
 	}
 	return b, err
+}
+
+// RecentInsights returns the newest analysis of each repo in the reports dated
+// on or after since, keyed by "owner/name". Failed analyses are left out, so
+// those repos get another try.
+func RecentInsights(dir string, since time.Time) (map[string]*models.TrendInsight, error) {
+	reports, err := ListReports(dir)
+	if err != nil {
+		return nil, err
+	}
+	cutoff := since.Format(time.DateOnly)
+
+	insights := map[string]*models.TrendInsight{}
+	for _, report := range reports { // newest first, so the first analysis seen wins
+		if report.Date < cutoff {
+			continue
+		}
+		b, err := ReadReport(dir, report.Name)
+		if err != nil {
+			return nil, err
+		}
+		var results []Result
+		if err := json.Unmarshal(b, &results); err != nil {
+			return nil, err
+		}
+		for _, res := range results {
+			name := res.Evidence.Repo.FullName()
+			if _, seen := insights[name]; !seen && res.Insight != nil {
+				insights[name] = res.Insight
+			}
+		}
+	}
+	return insights, nil
 }

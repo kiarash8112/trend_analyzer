@@ -31,7 +31,7 @@ See [`reports/`](reports/) for real examples.
 1. Reads [github.com/trending](https://github.com/trending).
 2. Collects evidence for each repo: GitHub repo data, star history and Hacker News posts.
 3. Asks Claude (through the local [Claude Code](https://claude.com/claude-code) CLI) to research the repo and answer the questions.
-4. Writes the report. Analyses are cached, so a repo that stays trending isn't re-researched every day.
+4. Writes the report. A repo already in a report from the last month isn't researched again: its earlier analysis is reused.
 
 
 ## Usage
@@ -47,7 +47,7 @@ go run ./cmd/analyze_trending -since weekly -limit 5
 #   -since         daily, weekly or monthly (default daily)
 #   -limit         max repos to analyze (default 10, 0 = all)
 #   -concurrency   repos analyzed in parallel (default 2)
-#   -max-age       reuse cached analyses younger than this (default 72h)
+#   -max-age       reuse cached analyses younger than this (default 72h, 0 = re-analyze everything)
 #   -model         Claude model alias or id
 
 # just print the trending list

@@ -17,10 +17,11 @@ type Analyzer struct {
 	GitHub      *adapters.GitHub
 	HackerNews  *adapters.HackerNews
 	Claude      *adapters.Claude
-	Cache       *cache.Store  // optional
-	MaxAge      time.Duration // reuse cached analyses younger than this; 0 always re-analyzes
-	StarSamples int           // stargazer pages to sample per repo
-	Concurrency int           // repos analyzed in parallel
+	Cache       *cache.Store                    // optional
+	MaxAge      time.Duration                   // reuse cached analyses younger than this; 0 always re-analyzes
+	Reported    map[string]*models.TrendInsight // analyses from earlier reports, by "owner/name"; these repos aren't re-analyzed
+	StarSamples int                             // stargazer pages to sample per repo
+	Concurrency int                             // repos analyzed in parallel
 	Logf        func(format string, args ...any)
 }
 
@@ -67,6 +68,10 @@ func (a *Analyzer) Analyze(ctx context.Context, repo models.Repo) Result {
 			a.logf("%s: using cached analysis from %s", name, in.AnalyzedAt.Format(time.DateTime))
 			return Result{Evidence: models.Evidence{Repo: repo}, Insight: in, Cached: true}
 		}
+	}
+	if in, ok := a.Reported[name]; ok {
+		a.logf("%s: already reported, reusing analysis from %s", name, in.AnalyzedAt.Format(time.DateTime))
+		return Result{Evidence: models.Evidence{Repo: repo}, Insight: in, Cached: true}
 	}
 
 	ev := a.gather(ctx, repo)

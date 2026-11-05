@@ -1,8 +1,10 @@
 package mocks
 
 import (
+	"context"
 	"encoding/json"
 	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 	"time"
@@ -67,5 +69,54 @@ func TestBuildPromptIncludesEvidence(t *testing.T) {
 		if !strings.Contains(prompt, want) {
 			t.Errorf("prompt is missing %q", want)
 		}
+	}
+}
+
+func TestRecentInsights(t *testing.T) {
+	dir := t.TempDir()
+	write := func(date string, results ...services.Result) {
+		t.Helper()
+		b, err := json.Marshal(results)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(filepath.Join(dir, date+"-daily.json"), b, 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	result := func(name, problem string) services.Result {
+		return services.Result{
+			Evidence: models.Evidence{Repo: models.Repo{Owner: "acme", Name: name}},
+			Insight:  &models.TrendInsight{Problem: problem},
+		}
+	}
+
+	write("2026-09-30", result("too-old", "old"))
+	write("2026-10-10", result("rocket", "older"), result("kept", "kept"))
+	write("2026-10-20", result("rocket", "newer"), services.Result{
+		Evidence: models.Evidence{Repo: models.Repo{Owner: "acme", Name: "failed"}},
+		Err:      "analysis failed",
+	})
+
+	got, err := services.RecentInsights(dir, time.Date(2026, 10, 5, 0, 0, 0, 0, time.UTC))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(got) != 2 || got["acme/rocket"].Problem != "newer" || got["acme/kept"] == nil {
+		t.Errorf("unexpected insights: %v", got)
+	}
+}
+
+func TestAnalyzeReusesReportedRepo(t *testing.T) {
+	reported := &models.TrendInsight{Repo: "acme/rocket"}
+	// No GitHub or Claude clients: reaching them would panic.
+	a := &services.Analyzer{Reported: map[string]*models.TrendInsight{"acme/rocket": reported}}
+
+	res := a.Analyze(context.Background(), models.Repo{Owner: "acme", Name: "rocket", StarsInPeriod: 900})
+	if res.Insight != reported || !res.Cached {
+		t.Errorf("expected the reported analysis to be reused, got %+v", res)
+	}
+	if res.Evidence.Repo.StarsInPeriod != 900 {
+		t.Errorf("expected today's repo stats, got %+v", res.Evidence.Repo)
 	}
 }
