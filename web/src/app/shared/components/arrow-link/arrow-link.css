@@ -20,7 +20,7 @@ a.next {
   background: var(--cobalt);
   border-color: var(--cobalt-deep);
   box-shadow: 0 2px 0 var(--cobalt-deep);
-  color: #fff;
+  color: var(--on-cobalt);
 }
 
 a:hover {

@@ -35,6 +35,6 @@ nav {
 .key[aria-current='date'] {
   background: var(--cobalt);
   border-color: var(--cobalt-deep);
-  color: #fff;
+  color: var(--on-cobalt);
   box-shadow: 0 2px 0 var(--cobalt-deep);
 }

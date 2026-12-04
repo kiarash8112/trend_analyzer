@@ -19,7 +19,7 @@ span {
 a:hover {
   background: var(--cobalt);
   border-color: var(--cobalt);
-  color: #fff;
+  color: var(--on-cobalt);
 }
 
 span.off {

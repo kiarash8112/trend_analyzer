@@ -11,6 +11,7 @@
   --rule-2: #c9d0dc;
   --cobalt: #2856d9;
   --cobalt-deep: #1d3fa6;
+  --on-cobalt: #fff;
   --danger: #b42318;
   --warn: #8a5a00;
   --ok: #11734b;
@@ -23,6 +24,26 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #101522;
+  --surface: #181f30;
+  --wash: #1d2b48;
+  --wash-rule: #354669;
+  --ink: #edf1fc;
+  --ink-2: #c4cce1;
+  --muted: #a4afca;
+  --rule: #303b52;
+  --rule-2: #53617c;
+  --cobalt: #9ab5ff;
+  --cobalt-deep: #b7caff;
+  --on-cobalt: #111b35;
+  --danger: #ff9a92;
+  --warn: #efc579;
+  --ok: #87dcad;
+
+  color-scheme: dark;
 }
 
 * {

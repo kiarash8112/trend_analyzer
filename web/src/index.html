@@ -8,6 +8,18 @@
         document.write('<script src="https://telegram.org/js/telegram-web-app.js"><\/script>');
       }
     </script>
+    <script>
+      let theme;
+      try {
+        theme = localStorage.getItem('trend-analyzer-theme');
+      } catch {
+        // Use the system preference when storage is unavailable.
+      }
+      document.documentElement.dataset.theme =
+        theme === 'light' || theme === 'dark'
+          ? theme
+          : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    </script>
     <title>Trend Analyzer</title>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -1,6 +1,7 @@
 import { Location } from '@angular/common';
-import { inject, Injectable } from '@angular/core';
+import { effect, inject, Injectable, Injector } from '@angular/core';
 import { NavigationEnd, NavigationStart, Router } from '@angular/router';
+import { Theme } from './theme';
 
 interface TelegramWebApp {
   ready(): void;
@@ -19,6 +20,8 @@ interface TelegramWebApp {
 /** Fits the site to Telegram when it runs as a Mini App; does nothing in a normal browser. */
 @Injectable({ providedIn: 'root' })
 export class TelegramMiniApp {
+  private readonly injector = inject(Injector);
+  private readonly theme = inject(Theme);
   private readonly router = inject(Router);
   private readonly location = inject(Location);
 
@@ -29,9 +32,12 @@ export class TelegramMiniApp {
     app.ready();
     app.expand();
     if (app.isVersionAtLeast('6.9')) {
-      const styles = getComputedStyle(document.documentElement);
-      app.setHeaderColor(styles.getPropertyValue('--surface').trim());
-      app.setBackgroundColor(styles.getPropertyValue('--paper').trim());
+      effect(() => {
+        this.theme.apply();
+        const styles = getComputedStyle(document.documentElement);
+        app.setHeaderColor(styles.getPropertyValue('--surface').trim());
+        app.setBackgroundColor(styles.getPropertyValue('--paper').trim());
+      }, { injector: this.injector });
     }
     if (app.isVersionAtLeast('6.1')) {
       this.syncBackButton(app);
