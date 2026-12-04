@@ -1,0 +1,67 @@
+name: Daily trend reports
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+      timezone: Asia/Tehran
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-trend-reports
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      TZ: Asia/Tehran
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - name: Install Codex CLI
+        run: npm install --global @openai/codex@0.174.0
+
+      - name: Build the analyzer
+        run: go build -o "$RUNNER_TEMP/analyze-trending" ./cmd/analyze_trending
+
+      - name: Analyze today's trends
+        id: analyze
+        env:
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.TREND_GITHUB_TOKEN }}
+        run: |
+          report_date=$(date +%F)
+          if [[ -s "reports/$report_date-daily.md" && -s "reports/$report_date-daily.json" ]]; then
+            echo "Today's reports are already published."
+            exit 0
+          fi
+          if [[ -z "$CODEX_API_KEY" ]]; then
+            echo "::error::Add the CODEX_API_KEY repository secret to run this workflow."
+            exit 1
+          fi
+          "$RUNNER_TEMP/analyze-trending" -provider codex -since daily
+          test -s "reports/$report_date-daily.md"
+          test -s "reports/$report_date-daily.json"
+          echo "report_date=$report_date" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push the reports
+        if: steps.analyze.outputs.report_date != ''
+        env:
+          REPORT_DATE: ${{ steps.analyze.outputs.report_date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "reports/$REPORT_DATE-daily.md" "reports/$REPORT_DATE-daily.json"
+          git commit -m "Add the $REPORT_DATE daily trending report"
+          git push origin HEAD:main

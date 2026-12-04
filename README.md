@@ -62,6 +62,12 @@ go run ./cmd/github_trending
 
 Set `ANALYSIS_PROVIDER=codex` in `.env` to use Codex for future runs. Set `CODEX_MODEL` or `CLAUDE_MODEL` to choose that provider's model. Analyses are reused across providers. Use `-max-age 0` to regenerate the report with the selected provider.
 
+### Hosted daily reports
+
+The **Daily trend reports** GitHub Actions workflow runs at 3:00 AM in `Asia/Tehran` and commits the day's Markdown and JSON reports to `main` after a successful analysis. It skips days whose reports are already present.
+
+Add a billing-enabled OpenAI API key as the `CODEX_API_KEY` repository secret under **Settings → Secrets and variables → Actions**. The workflow uses API billing. Add `TREND_GITHUB_TOKEN` as an optional secret to enable star history. To test the schedule immediately, open **Actions → Daily trend reports → Run workflow** and select `main`.
+
 ### Web UI
 
 ```bash
