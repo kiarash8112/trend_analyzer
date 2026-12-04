@@ -30,17 +30,22 @@ See [`reports/`](reports/) for real examples.
 
 1. Reads [github.com/trending](https://github.com/trending).
 2. Collects evidence for each repo: GitHub repo data, star history and Hacker News posts.
-3. Asks Claude (through the local [Claude Code](https://claude.com/claude-code) CLI) to research the repo and answer the questions.
+3. Uses the local Claude Code or Codex CLI to research the repo and answer the questions.
 4. Writes the report. A repo already in a report from the last month isn't researched again: its earlier analysis is reused.
 
 
 ## Usage
 
+Install and sign in to [Claude Code](https://claude.com/claude-code) for the default backend, or put the [Codex CLI](https://learn.chatgpt.com/docs/non-interactive-mode) on your PATH and run `codex login` to use Codex.
+
 ```bash
-cp .env.example .env    # add GITHUB_TOKEN, optionally CLAUDE_MODEL
+cp .env.example .env    # add GITHUB_TOKEN for star history
 
 # analyze today's trending repos
 go run ./cmd/analyze_trending
+
+# analyze today's trending repos with Codex
+go run ./cmd/analyze_trending -provider codex
 
 # options
 go run ./cmd/analyze_trending -since weekly -limit 5
@@ -48,11 +53,14 @@ go run ./cmd/analyze_trending -since weekly -limit 5
 #   -limit         max repos to analyze (default 10, 0 = all)
 #   -concurrency   repos analyzed in parallel (default 2)
 #   -max-age       reuse cached analyses younger than this (default 72h, 0 = re-analyze everything)
-#   -model         Claude model alias or id
+#   -provider      claude or codex (default ANALYSIS_PROVIDER or claude)
+#   -model         model override for the selected provider
 
 # just print the trending list
 go run ./cmd/github_trending
 ```
+
+Set `ANALYSIS_PROVIDER=codex` in `.env` to use Codex for future runs. Set `CODEX_MODEL` or `CLAUDE_MODEL` to choose that provider's model. Analyses are reused across providers. Use `-max-age 0` to regenerate the report with the selected provider.
 
 ### Web UI
 

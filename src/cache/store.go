@@ -1,4 +1,4 @@
-// Package cache stores Claude analyses on disk so a repo that stays on
+// Package cache stores analyses on disk so a repo that stays on
 // trending for several days isn't re-analyzed every run.
 package cache
 

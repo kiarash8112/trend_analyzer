@@ -11,7 +11,7 @@ import (
 func RenderMarkdown(results []Result, since string, now time.Time) string {
 	var b strings.Builder
 	fmt.Fprintf(&b, "# GitHub Trending analysis: %s (%s)\n\n", now.Format("2006-01-02"), since)
-	fmt.Fprintf(&b, "%d repositories, analyzed by Claude from github.com/trending, the GitHub API, Hacker News and web search.\n", len(results))
+	fmt.Fprintf(&b, "%d repositories from GitHub Trending, with research from the GitHub API, Hacker News and web search.\n", len(results))
 
 	for i, res := range results {
 		r := res.Evidence.Repo

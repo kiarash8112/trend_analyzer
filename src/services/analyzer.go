@@ -12,11 +12,16 @@ import (
 	"trend_analyzer/src/models"
 )
 
+// AnalysisBackend turns a research prompt into an insight.
+type AnalysisBackend interface {
+	Analyze(ctx context.Context, prompt string) (models.TrendInsight, error)
+}
+
 // Analyzer explains why trending repositories are popular.
 type Analyzer struct {
 	GitHub      *adapters.GitHub
 	HackerNews  *adapters.HackerNews
-	Claude      *adapters.Claude
+	Backend     AnalysisBackend
 	Cache       *cache.Store                    // optional
 	MaxAge      time.Duration                   // reuse cached analyses younger than this; 0 always re-analyzes
 	Reported    map[string]*models.TrendInsight // analyses from earlier reports, by "owner/name"; these repos aren't re-analyzed
@@ -60,7 +65,7 @@ func (a *Analyzer) AnalyzeTrending(ctx context.Context, since string, limit int)
 	return results, nil
 }
 
-// Analyze gathers evidence for one repo and asks Claude to explain its popularity.
+// Analyze gathers evidence for one repo and asks the backend to explain its popularity.
 func (a *Analyzer) Analyze(ctx context.Context, repo models.Repo) Result {
 	name := repo.FullName()
 	if a.Cache != nil && a.MaxAge > 0 {
@@ -76,9 +81,9 @@ func (a *Analyzer) Analyze(ctx context.Context, repo models.Repo) Result {
 
 	ev := a.gather(ctx, repo)
 
-	a.logf("%s: asking Claude...", name)
+	a.logf("%s: researching popularity...", name)
 	start := time.Now()
-	in, err := a.Claude.Analyze(ctx, BuildPrompt(ev))
+	in, err := a.Backend.Analyze(ctx, BuildPrompt(ev))
 	if err != nil {
 		a.logf("%s: analysis failed: %v", name, err)
 		return Result{Evidence: ev, Err: err.Error()}
@@ -96,7 +101,7 @@ func (a *Analyzer) Analyze(ctx context.Context, repo models.Repo) Result {
 }
 
 // gather collects evidence from every source. A failing source becomes a note
-// for Claude rather than an error, so one blocked API doesn't stop the analysis.
+// in the research prompt so one blocked API doesn't stop the analysis.
 func (a *Analyzer) gather(ctx context.Context, repo models.Repo) models.Evidence {
 	ev := models.Evidence{Repo: repo}
 	name := repo.FullName()

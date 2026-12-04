@@ -1,6 +1,5 @@
-// Command analyze_trending asks Claude why each repository on GitHub Trending is
-// popular, what problem it solves, and how it got popular. It runs Claude through
-// the local Claude Code CLI, so it uses your Claude subscription.
+// Command analyze_trending uses Claude Code or Codex to research why GitHub
+// Trending repositories are popular and what problems they solve.
 //
 //	go run ./cmd/analyze_trending
 //	go run ./cmd/analyze_trending -since weekly -limit 5
@@ -20,6 +19,7 @@ import (
 	"trend_analyzer/src/cache"
 	"trend_analyzer/src/config"
 	"trend_analyzer/src/providers/claude"
+	"trend_analyzer/src/providers/codex"
 	"trend_analyzer/src/providers/github"
 	"trend_analyzer/src/providers/hackernews"
 	"trend_analyzer/src/services"
@@ -31,12 +31,29 @@ func main() {
 	concurrency := flag.Int("concurrency", 2, "repos analyzed in parallel")
 	maxAge := flag.Duration("max-age", 72*time.Hour, "reuse cached analyses younger than this (0 = always re-analyze, ignoring past reports too)")
 	starSamples := flag.Int("star-samples", 10, "stargazer pages to sample per repo (needs GITHUB_TOKEN; 0 = skip)")
-	model := flag.String("model", "", "Claude model alias or id (default: CLAUDE_MODEL or your account default)")
+	provider := flag.String("provider", "", "analysis provider: claude or codex (default: ANALYSIS_PROVIDER or claude)")
+	model := flag.String("model", "", "model alias or id (default: CLAUDE_MODEL, CODEX_MODEL or the selected CLI's default)")
 	flag.Parse()
 
 	settings := config.Load()
-	if *model == "" {
-		*model = settings.ClaudeModel
+	if *provider == "" {
+		*provider = settings.AnalysisProvider
+	}
+	var backend services.AnalysisBackend
+	switch *provider {
+	case "claude":
+		if *model == "" {
+			*model = settings.ClaudeModel
+		}
+		backend = adapters.NewClaude(claude.New(*model))
+	case "codex":
+		if *model == "" {
+			*model = settings.CodexModel
+		}
+		backend = adapters.NewCodex(codex.New(*model))
+	default:
+		fmt.Fprintf(os.Stderr, "error: unknown analysis provider %q (choose claude or codex)\n", *provider)
+		os.Exit(2)
 	}
 	logf := func(format string, args ...any) {
 		fmt.Fprintf(os.Stderr, time.Now().Format("15:04:05")+" "+format+"\n", args...)
@@ -51,7 +68,7 @@ func main() {
 	analyzer := &services.Analyzer{
 		GitHub:      adapters.NewGitHub(gh),
 		HackerNews:  adapters.NewHackerNews(hackernews.New()),
-		Claude:      adapters.NewClaude(claude.New(*model)),
+		Backend:     backend,
 		Cache:       cache.New(settings.CacheDir),
 		MaxAge:      *maxAge,
 		StarSamples: *starSamples,

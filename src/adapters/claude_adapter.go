@@ -22,7 +22,7 @@ func NewClaude(p *claude.Provider) *Claude {
 
 // Analyze runs the prompt and returns Claude's structured answer.
 func (a *Claude) Analyze(ctx context.Context, prompt string) (models.TrendInsight, error) {
-	res, err := a.p.Run(ctx, prompt, claude.AnalysisSchema)
+	res, err := a.p.Run(ctx, prompt, analysisSchema)
 	if err != nil {
 		return models.TrendInsight{}, err
 	}
@@ -35,13 +35,24 @@ func DecodeInsight(res *claude.CLIResult) (models.TrendInsight, error) {
 	if len(raw) == 0 || string(raw) == "null" {
 		raw = json.RawMessage(res.Result) // older CLIs put the JSON in result
 	}
-	if len(raw) == 0 {
-		return models.TrendInsight{}, errors.New("claude returned no analysis")
-	}
-
-	var out claude.AnalysisOutput
-	if err := json.Unmarshal(raw, &out); err != nil {
+	in, err := decodeAnalysis(raw)
+	if err != nil {
 		return models.TrendInsight{}, fmt.Errorf("decode claude analysis: %w", err)
+	}
+	in.CostUSD = res.TotalCostUSD
+	return in, nil
+}
+
+func decodeAnalysis(raw []byte) (models.TrendInsight, error) {
+	if len(raw) == 0 {
+		return models.TrendInsight{}, errors.New("empty analysis")
+	}
+	var out *analysisOutput
+	if err := json.Unmarshal(raw, &out); err != nil {
+		return models.TrendInsight{}, err
+	}
+	if out == nil {
+		return models.TrendInsight{}, errors.New("empty analysis")
 	}
 
 	timeline := make([]models.TimelineEvent, 0, len(out.Timeline))
@@ -60,6 +71,5 @@ func DecodeInsight(res *claude.CLIResult) (models.TrendInsight, error) {
 		Timeline:      timeline,
 		Confidence:    out.Confidence,
 		Sources:       out.Sources,
-		CostUSD:       res.TotalCostUSD,
 	}, nil
 }

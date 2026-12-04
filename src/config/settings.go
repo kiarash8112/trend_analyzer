@@ -8,8 +8,10 @@ import (
 
 // Settings holds configuration read from the environment.
 type Settings struct {
-	GitHubToken string
-	ClaudeModel string
+	GitHubToken      string
+	AnalysisProvider string
+	ClaudeModel      string
+	CodexModel       string
 
 	CacheDir   string
 	ReportsDir string
@@ -24,8 +26,10 @@ type Settings struct {
 func Load() Settings {
 	loadDotEnv(".env")
 	return Settings{
-		GitHubToken: os.Getenv("GITHUB_TOKEN"),
-		ClaudeModel: os.Getenv("CLAUDE_MODEL"),
+		GitHubToken:      os.Getenv("GITHUB_TOKEN"),
+		AnalysisProvider: getEnv("ANALYSIS_PROVIDER", "claude"),
+		ClaudeModel:      os.Getenv("CLAUDE_MODEL"),
+		CodexModel:       os.Getenv("CODEX_MODEL"),
 
 		CacheDir:   getEnv("CACHE_DIR", ".cache/insights"),
 		ReportsDir: getEnv("REPORTS_DIR", "reports"),

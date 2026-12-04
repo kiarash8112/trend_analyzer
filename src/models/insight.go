@@ -2,8 +2,7 @@ package models
 
 import "time"
 
-// TrendInsight is Claude's answer to: why is this repo popular, what does it solve,
-// and how did it get popular.
+// TrendInsight explains what problem a repo solves and how it became popular.
 type TrendInsight struct {
 	Repo          string          `json:"repo"`
 	AnalyzedAt    time.Time       `json:"analyzed_at"`

@@ -13,7 +13,7 @@ type Mention struct {
 	PostedAt      time.Time `json:"posted_at"`
 }
 
-// Evidence is everything collected about a repo before asking Claude.
+// Evidence is everything collected about a repo before analysis.
 type Evidence struct {
 	Repo     Repo        `json:"repo"`
 	Stars    StarHistory `json:"stars"`

@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 	"time"
@@ -12,6 +13,7 @@ import (
 	"trend_analyzer/src/adapters"
 	"trend_analyzer/src/models"
 	"trend_analyzer/src/providers/claude"
+	"trend_analyzer/src/providers/codex"
 	"trend_analyzer/src/services"
 )
 
@@ -55,6 +57,44 @@ func TestDecodeInsightFromCLIFixture(t *testing.T) {
 	}
 	if in.CostUSD == 0 {
 		t.Error("expected cost to be copied from the CLI result")
+	}
+}
+
+func TestCodexAnalysis(t *testing.T) {
+	if runtime.GOOS == "windows" {
+		t.Skip("fake Codex CLI uses a POSIX shell")
+	}
+	dir := t.TempDir()
+	t.Setenv("PATH", dir+string(os.PathListSeparator)+os.Getenv("PATH"))
+	script := `#!/bin/sh
+set -eu
+test "$1" = exec
+shift
+while [ "$#" -gt 1 ]; do
+  case "$1" in
+    --output-schema) grep -q '"why_popular"' "$2"; schema_found=1; shift ;;
+    --model) test "$2" = test-model; model_found=1; shift ;;
+    --sandbox|-c|--disable) shift ;;
+  esac
+  shift
+done
+test "$1" = -
+test "${schema_found:-}" = 1
+test "${model_found:-}" = 1
+test "$(cat)" = "research prompt"
+printf '%s\n' '{"why_popular":["Launch attention"],"problem":"Slow builds","solution":"Rocket speeds up builds","target_users":"Developers","launch_channel":"Hacker News","launch_url":"https://news.ycombinator.com/item?id=1","launch_date":"2026-10-10","how_it_spread":"Through a launch post","timeline":[{"date":"2026-10-10","event":"Launch","source_url":"https://news.ycombinator.com/item?id=1"}],"confidence":"high","sources":["https://news.ycombinator.com/item?id=1"]}'
+`
+	if err := os.WriteFile(filepath.Join(dir, "codex"), []byte(script), 0o700); err != nil {
+		t.Fatal(err)
+	}
+
+	in, err := adapters.NewCodex(codex.New("test-model")).Analyze(context.Background(), "research prompt")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if in.Problem != "Slow builds" || len(in.WhyPopular) != 1 || len(in.Timeline) != 1 ||
+		in.Timeline[0].SourceURL == "" || len(in.Sources) != 1 {
+		t.Errorf("unexpected insight: %+v", in)
 	}
 }
 
@@ -109,7 +149,7 @@ func TestRecentInsights(t *testing.T) {
 
 func TestAnalyzeReusesReportedRepo(t *testing.T) {
 	reported := &models.TrendInsight{Repo: "acme/rocket"}
-	// No GitHub or Claude clients: reaching them would panic.
+	// No GitHub client or analysis backend: reaching them would panic.
 	a := &services.Analyzer{Reported: map[string]*models.TrendInsight{"acme/rocket": reported}}
 
 	res := a.Analyze(context.Background(), models.Repo{Owner: "acme", Name: "rocket", StarsInPeriod: 900})
