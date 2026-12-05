@@ -72,7 +72,7 @@ test "$1" = exec
 shift
 while [ "$#" -gt 1 ]; do
   case "$1" in
-    --output-schema) grep -q '"why_popular"' "$2"; schema_found=1; shift ;;
+    --output-schema) grep -q '"why_popular"' "$2"; grep -q 'at most 65 words' "$2"; schema_found=1; shift ;;
     --model) test "$2" = test-model; model_found=1; shift ;;
     --sandbox|-c|--disable) shift ;;
   esac
@@ -109,6 +109,11 @@ func TestBuildPromptIncludesEvidence(t *testing.T) {
 		if !strings.Contains(prompt, want) {
 			t.Errorf("prompt is missing %q", want)
 		}
+	}
+	if !strings.Contains(prompt, "one short paragraph of two or three sentences, at most 65 words") ||
+		!strings.Contains(prompt, "without Markdown headings, numbered questions, or copied source titles") ||
+		strings.Contains(prompt, "### 3. How does it actually work?") {
+		t.Error("expected the prompt to ask for a brief solution without article headings")
 	}
 }
 

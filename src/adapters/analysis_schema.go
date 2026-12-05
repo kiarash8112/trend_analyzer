@@ -32,7 +32,7 @@ const analysisSchema = `{
     "why_popular":    {"type": "array", "items": {"type": "string"},
                        "description": "Concrete reasons it got popular now, one reason per item, without numbering"},
     "problem":        {"type": "string", "description": "The problem people have, in one or two sentences, without naming the project"},
-    "solution":       {"type": "string", "description": "How this project solves that problem, starting with its name"},
+    "solution":       {"type": "string", "description": "One plain paragraph of two or three sentences and at most 65 words. Start with the project name and explain how it solves the problem and what the user gets. Omit headings, numbered questions, tutorials, setup, pricing, and comparisons."},
     "target_users":   {"type": "string", "description": "Who it is for"},
     "launch_channel": {"type": "string", "description": "Where it was first introduced, e.g. Hacker News, X, Reddit, Product Hunt, blog; or unknown"},
     "launch_url":     {"type": "string", "description": "URL of the launch post, or empty if unknown"},
