@@ -52,7 +52,6 @@ export interface StripStation {
   y: number;
   date: string;
   event: string;
-  sourceUrl: string;
   /** How long after the event before it. */
   since: string;
   time: number;
@@ -256,7 +255,6 @@ export function routeStripLayout(insight: Insight, reportDay: number): RouteStri
         y: yAt(x(e.t)),
         date: dayLabel(e.date),
         event: e.event,
-        sourceUrl: e.source_url,
         time: e.t,
         since: !before
           ? 'First event'

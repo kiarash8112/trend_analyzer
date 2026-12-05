@@ -8,12 +8,7 @@
         } @else {
           <span class="mono">{{ e.date }}</span>
         }
-        <span>
-          <app-marked-text [text]="e.event" />&ngsp;
-          @if (e.source_url) {
-            <a [href]="e.source_url" target="_blank" rel="noopener">{{ e.source_url | host }}</a>
-          }
-        </span>
+        <app-marked-text [text]="e.event" />
       </li>
     }
   </ol>

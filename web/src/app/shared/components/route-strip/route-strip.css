@@ -179,13 +179,6 @@
   text-wrap: pretty;
 }
 
-.source {
-  display: block;
-  margin-top: 2px;
-  font-size: 12.5px;
-  overflow-wrap: anywhere;
-}
-
 .peek {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 14px;

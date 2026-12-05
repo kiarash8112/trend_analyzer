@@ -52,6 +52,7 @@ const analysisSchema = `{
       }
     },
     "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
-    "sources":    {"type": "array", "items": {"type": "string"}}
+    "sources":    {"type": "array", "items": {"type": "string"},
+                   "description": "A short list of distinct research sources, one plain URL per item. Keep citations out of article and event text."}
   }
 }`

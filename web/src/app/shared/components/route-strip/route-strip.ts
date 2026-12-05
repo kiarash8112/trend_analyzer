@@ -11,7 +11,6 @@ import {
   signal,
   viewChild,
 } from '@angular/core';
-import { HostPipe } from '../../../core/pipes/host.pipe';
 import { RepoMarks } from '../../../core/services/repo-marks';
 import { RouteStripLayout } from '../../../core/utils/route-layout';
 import { MarkedText } from '../marked-text/marked-text';
@@ -55,7 +54,7 @@ function rememberLearned(): void {
  */
 @Component({
   selector: 'app-route-strip',
-  imports: [HostPipe, MarkedText],
+  imports: [MarkedText],
   templateUrl: './route-strip.html',
   styleUrl: './route-strip.css',
 })

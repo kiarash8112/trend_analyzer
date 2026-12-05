@@ -1,7 +1,6 @@
 import { Component, computed, input } from '@angular/core';
 import { DatePipe, DecimalPipe } from '@angular/common';
 import { RepoResult } from '../../../core/models/report';
-import { HostPipe } from '../../../core/pipes/host.pipe';
 import { MarkedText } from '../../../shared/components/marked-text/marked-text';
 import { EventList } from '../../../shared/components/event-list/event-list';
 import { SourceList } from '../../../shared/components/source-list/source-list';
@@ -15,7 +14,7 @@ const CONFIDENCE: Record<string, string> = {
 /** The rest of a repo's story: how it spread, facts, events and sources. */
 @Component({
   selector: 'app-repo-background',
-  imports: [DatePipe, DecimalPipe, HostPipe, EventList, MarkedText, SourceList],
+  imports: [DatePipe, DecimalPipe, EventList, MarkedText, SourceList],
   templateUrl: './repo-background.html',
   styleUrl: './repo-background.css',
 })

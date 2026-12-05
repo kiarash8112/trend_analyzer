@@ -2,12 +2,7 @@
   <h3>How it spread</h3>
   <p><app-marked-text [text]="insight().how_it_spread" /></p>
   <p class="fact">
-    <b>Launched on</b> <app-marked-text [text]="insight().launch_channel" />&ngsp;
-    @if (insight().launch_url) {
-      <a [href]="insight().launch_url" target="_blank" rel="noopener">{{
-        insight().launch_url | host
-      }}</a>
-    }
+    <b>Launched on</b> <app-marked-text [text]="insight().launch_channel" />
   </p>
 </section>
 
@@ -31,10 +26,6 @@
 @if (insight().timeline.length) {
   <app-event-list [events]="insight().timeline" />
 }
-@if (insight().sources.length) {
-  <app-source-list [sources]="insight().sources" />
-}
-
 <p class="foot">
   Analyzed
   <span class="mono">{{ insight().analyzed_at | date: 'yyyy-MM-dd HH:mm' : 'UTC' }} UTC</span>
@@ -43,3 +34,7 @@
   }
   · <a [href]="repo().url" target="_blank" rel="noopener">Open on GitHub</a>
 </p>
+
+@if (insight().sources.length) {
+  <app-source-list [sources]="insight().sources" />
+}
