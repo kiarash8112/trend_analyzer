@@ -30,14 +30,14 @@ const analysisSchema = `{
                "launch_date", "how_it_spread", "timeline", "confidence", "sources"],
   "properties": {
     "why_popular":    {"type": "array", "items": {"type": "string"},
-                       "description": "Concrete reasons it got popular now, one reason per item, without numbering"},
+                       "description": "Concrete reasons it got popular now, one reason per item, in plain prose without numbering, Markdown, or bold lead-in titles"},
     "problem":        {"type": "string", "description": "The problem people have, in one or two sentences, without naming the project"},
     "solution":       {"type": "string", "description": "One plain paragraph of two or three sentences and at most 65 words. Start with the project name and explain how it solves the problem and what the user gets. Omit headings, numbered questions, tutorials, setup, pricing, and comparisons."},
     "target_users":   {"type": "string", "description": "Who it is for"},
     "launch_channel": {"type": "string", "description": "Where it was first introduced, e.g. Hacker News, X, Reddit, Product Hunt, blog; or unknown"},
     "launch_url":     {"type": "string", "description": "URL of the launch post, or empty if unknown"},
     "launch_date":    {"type": "string", "description": "YYYY-MM-DD, or unknown"},
-    "how_it_spread":  {"type": "string", "description": "How attention spread after the launch"},
+    "how_it_spread":  {"type": "string", "description": "One short paragraph of 2-3 sentences (at most 70 words) summarizing how attention spread after launch"},
     "timeline": {
       "type": "array",
       "items": {
@@ -46,7 +46,7 @@ const analysisSchema = `{
         "required": ["date", "event", "source_url"],
         "properties": {
           "date":       {"type": "string"},
-          "event":      {"type": "string"},
+          "event":      {"type": "string", "description": "One or two short sentences (at most 25 words) explaining what happened and why it mattered"},
           "source_url": {"type": "string"}
         }
       }

@@ -271,10 +271,10 @@ Return only the fields in the output schema. The report already supplies heading
 - problem: In one or two sentences, describe the problem as people experience it before introducing the project.
 - solution: Start with the project's name. Write one short paragraph of two or three sentences, at most 65 words, explaining how the project solves the stated problem and what the user gets. Include a short example only if it clarifies the main mechanism. Omit tutorials, setup, pricing, technical inventories, comparisons, and verdicts.
 - target_users: Briefly describe who benefits and what they would use it for.
-- why_popular: Give one evidence-based reason per item. Distinguish initial attention, growth, sustained interest, and why the project is trending now when those differences are supported. Explain what important metrics actually measure.
+- why_popular: Give one evidence-based reason per item in plain prose. Do not start items with bold lead-in titles, labels, or Markdown formatting (such as "**Initial attention.**"). Distinguish initial attention, growth, sustained interest, and why the project is trending now when those differences are supported. Explain what important metrics actually measure.
 - launch_channel, launch_url, launch_date: Identify the original launch. Use "Unknown" for an unverified channel or date and leave the URL empty if it is unverified.
-- how_it_spread: Summarize how awareness grew and note gaps that matter to that account.
-- timeline: Give dated milestones in chronological order. In each event, explain what happened and why it mattered.
+- how_it_spread: Write one short paragraph of two or three sentences, at most 70 words, summarizing how awareness grew after launch and noting any key gaps. Do not repeat metrics, confidence ratings, or summaries already covered in other fields.
+- timeline: Give dated milestones in chronological order. Keep each event concise (one or two short sentences, at most 25 words) explaining what happened and why it mattered.
 - confidence: Use high, medium, or low according to the strength of the evidence.
 - sources: List only the strongest URLs supporting the key claims, one plain URL per entry. Avoid duplicate URLs, redundant coverage, and links already supplied in launch_url or timeline source_url. The page gathers these fields in its final Sources section.
 
@@ -380,7 +380,7 @@ Whenever you mention an important name, event, number, partnership, or technical
 2. What happened.
 3. Why it matters.
 
-Before submitting, check that solution is a single paragraph of at most 65 words and that the prose contains no section headings or numbered questions.
+Before submitting, check that solution is a single paragraph of at most 65 words, how_it_spread is at most 70 words, each timeline event is at most 25 words, and the prose contains no section headings, bold lead-in titles, or numbered questions.
 `)
 
 	return b.String()

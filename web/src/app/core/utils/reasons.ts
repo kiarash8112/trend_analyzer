@@ -1,4 +1,9 @@
 const LEADING_NUMBER = /^\s*\(?\d{1,2}[.)]\s+/;
+const LEADING_TITLE = /^\s*\*\*[^*]+\*\*\s*/;
+
+function cleanReason(text: string): string {
+  return text.replace(LEADING_NUMBER, '').replace(LEADING_TITLE, '').trim();
+}
 
 export interface Reasons {
   intro: string;
@@ -11,7 +16,7 @@ export interface Reasons {
  */
 export function splitReasons(why: string[] | string): Reasons {
   if (Array.isArray(why)) {
-    return { intro: '', reasons: why.map((r) => r.replace(LEADING_NUMBER, '')) };
+    return { intro: '', reasons: why.map(cleanReason) };
   }
   // Keep only markers numbered 1, 2, 3... in order, so dates like "Oct 26. " are skipped.
   const marks: RegExpExecArray[] = [];
@@ -25,7 +30,7 @@ export function splitReasons(why: string[] | string): Reasons {
   }
   const reasons = marks.map((m, i) => {
     const end = i + 1 < marks.length ? marks[i + 1].index : why.length;
-    return why.slice(m.index + m[0].length, end).trim();
+    return cleanReason(why.slice(m.index + m[0].length, end));
   });
   return { intro: why.slice(0, marks[0].index).trim(), reasons };
 }
