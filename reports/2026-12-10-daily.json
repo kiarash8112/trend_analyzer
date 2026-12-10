@@ -1,0 +1,1271 @@
+[
+  {
+    "evidence": {
+      "repo": {
+        "owner": "magnitudedev",
+        "name": "magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stars": 15549,
+        "forks": 1287,
+        "stars_in_period": 1598,
+        "period": "daily",
+        "built_by": [
+          "anerli",
+          "thrgreenwald",
+          "github-actions",
+          "claude",
+          "ambikeesshh"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "magnitudedev/magnitude",
+      "analyzed_at": "2026-12-09T12:35:50.272836851Z",
+      "why_popular": [
+        "The first documented launch made a concrete promise about privacy and cost. An AI assistant could work with files on your own computer while the model that powered it also stayed on that computer. The August 7 announcement on X, a social platform, drew about 398,000 views by October 9 according to launch tracker Doomers. That measures exposure to the post.",
+        "The September engine launch gave developers with existing AI coding assistants a reason to try Magnitude. It could tune how a model ran on their particular chip and connect to the assistant they already used. The Hacker News discussion drew 194 points and roughly 100 comments, including readers testing and challenging the founders’ speed claims on different machines.",
+        "November’s release turned a speed story into a question people could test for themselves. Could a machine run a model much bigger than its memory? The Neuron, an AI newsletter, picked up the DeepSeek example. A Mac mini owner later reported on Reddit that they ran a 249 GB copy of that model on a machine with 48 GB of memory, albeit slowly.",
+        "The strongest lead for the December surge is a December 6 video from cofounder Tom Greenwald showing a 44 GB copy of the Qwen 4 AI model running on an older graphics card with 4 GB of its own memory. Social analytics site OffMedian recorded about 150,000 views. The December 8 release also added Amazon’s new Ergo AI model and the ability to split work across several graphics cards. Both gave readers timely reasons to try the project. Which event drove the star surge remains unknown.",
+        "GitHub’s daily Trending page showed 13,765 total stars, 1,409 stars that day and 1,161 forks. The supplied December 9 snapshot showed 14,037 total stars, 1,585 that day and 1,182 forks. Both snapshots show a surge. Stars are bookmarks or signs of interest, and forks are copies of the code. Active usage across the project remains unverified."
+      ],
+      "problem": "People who want to run AI on their own computers often find that larger downloadable models exceed the memory available on their machine. Using a hosted service can get around that limit, but it can also mean sending prompts or files to a provider and paying for usage.",
+      "solution": "Magnitude is an open-source app that runs supported AI models on your computer. It keeps frequently used parts of a model in fast memory and loads other parts from the solid-state drive as needed, so some models can run even when the full file would exceed available memory. You can chat with a model or connect it to an existing AI assistant.",
+      "target_users": "Software developers who want to power their AI coding assistants with models running on their own machines, and people who want to experiment with larger downloadable models or keep sensitive work on their computers.",
+      "launch_channel": "X",
+      "launch_url": "https://x.com/tomgreenwald/status/2085789053828616695",
+      "launch_date": "2026-08-07",
+      "how_it_spread": "The announcement circulated on X, and early write-ups presented Magnitude as an offline assistant. Once the model-running engine became a product in its own right, developer blogs showed how to connect it to existing tools. Later coverage focused on what people could run on hardware they already owned. Public records leave the source of individual stars and installations unknown.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "GitHub records this as the repository creation date. The first public announcement found came in August.",
+          "source_url": "https://codinghorizon.dev/magnitude-local-ai-router/"
+        },
+        {
+          "date": "2026-08-07",
+          "event": "Tom Greenwald and Anders Lie introduced the project on X as an offline AI assistant with its own model-running software.",
+          "source_url": "https://www.nitter.gq/tomgreenwald?cursor=originals%3ADAAHCgABHYksFsV__-oLAAIAAAATMjEwMDk4NTc3MzYwODg3ODE5MggAAwAAAAIAAA"
+        },
+        {
+          "date": "2026-09-30",
+          "event": "The founders launched the standalone engine on Hacker News, a technology discussion site, where readers compared its speed with tools they already used.",
+          "source_url": "https://news.ycombinator.com/item?id=49911995"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Version 0.3.0 let supported models load parts from disk as needed, expanding what could run on machines with limited memory.",
+          "source_url": "https://github.com/magnitudedev/magnitude/releases/tag/@magnitudedev%2Fcli@0.3.0"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Greenwald demonstrated a large Qwen 4 model on an older budget graphics card, giving readers a concrete example of disk streaming.",
+          "source_url": "https://x.com/tomgreenwald/status/2129388286355660860"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Magnitude added support for Amazon’s Ergo model and could now use several graphics cards to run a single model.",
+          "source_url": "https://github.com/magnitudedev/magnitude/releases/tag/@magnitudedev%2Fcli@0.3.20"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Magnitude appeared on GitHub’s daily Trending list, placing it among the code projects getting prominent attention on the platform.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/magnitudedev/magnitude",
+        "https://www.ycombinator.com/companies/magnitude",
+        "https://doomers.ai/launches/magnitude",
+        "https://www.withone.ai/blog/magnitude-local-model-real-tools-one-cli",
+        "https://syntheticanvil.com/sparks/magnitude-open-source-inference-engine-ssd-expert-offload",
+        "https://offmedian.com/kol/tomgreenwald",
+        "https://www.reddit.com/r/macmini/comments/1yfw1z3/a_249gb_model_running_on_my_48gb_mac_mini_slowly/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 10319,
+        "forks": 1924,
+        "stars_in_period": 601,
+        "period": "daily",
+        "built_by": [
+          "PurpleCHOIms",
+          "NetVar1337",
+          "claude",
+          "ChazyTheBest",
+          "dependabot"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "BitterSecurity/Decepticon",
+      "analyzed_at": "2026-12-09T12:37:07.636292383Z",
+      "why_popular": [
+        "PurpleAILAB’s early pitch was that AI could handle several steps of an authorized security exercise and adapt as it went. That idea gave security teams a concrete reason to pay attention. The early audience appears to have been small. A historical tracker recorded 201 GitHub stars by 2025-12-27.",
+        "Attention grew sharply after Minseok Choi released a rebuilt version in March 2026. A historical tracker recorded 764 stars on 2026-03-28 and 3,946 on 2026-05-30. An April recommendation on LinkedIn, a professional networking site, shows the rebuild reaching people outside the project. The available evidence cannot establish how much growth came from the release or any individual recommendation.",
+        "In October, the trade publication Cybersecurity News highlighted compatibility with Claude Code and Codex, two AI coding assistants. That gave practitioners who already used those tools a familiar way to work with the project. A separate thread on Reddit’s BestGitHubRepos developer forum showed readers debating whether to trust the tool and how well it worked. Neither source establishes widespread adoption.",
+        "The strongest lead for the December surge is a 2026-12-02 roundup on X, a public social platform, from @RoundtableSpace. The post featured Decepticon alongside four other security projects and drew about 1,900 likes across the whole roundup, according to the technology publication Stringers. That put the project in front of readers before it reached No. 7 on GitHub’s sitewide daily Trending list on 2026-12-05. The timing makes the roundup a plausible contributor, but there are no referral figures showing how many stars it drove. Plans for a desktop app and a rewrite in Rust, a programming language, were documented after the chart debut.",
+        "The supplied 2026-12-09 snapshot shows 9,514 total stars, 602 stars reported for the daily window, and 1,861 forks. Stars are bookmarks or signs of interest, and forks are copies of the code kept in other GitHub accounts. The daily count shows a burst of attention, while active use and company adoption remain unverified."
+      ],
+      "problem": "Security teams need to know how far an attacker could get by combining several weaknesses. Testing that realistically takes time because specialists have to coordinate tools, adapt as they learn more, and document what happened.",
+      "solution": "Decepticon is an open-source AI tool for red teaming, an authorized exercise that imitates an attacker to test an organization’s defenses. It coordinates specialized AI assistants to carry out a multi-step exercise within rules set by a human operator. The operator can follow progress and review saved findings.",
+      "target_users": "Internal security teams, consultants hired to test systems, and security researchers evaluating AI-assisted testing. They would use it to run or study authorized exercises and review the findings.",
+      "launch_channel": "YouTube demo, followed by a LinkedIn launch announcement",
+      "launch_url": "https://www.youtube.com/watch?v=u0xIl4oQl50",
+      "launch_date": "2025-05-02",
+      "how_it_spread": "PurpleAILAB, the security software team behind the project, introduced it with a demo video. Lauren Kim followed with a formal demo announcement and later shared the public code on LinkedIn. Awareness spread through outside recommendations, security press, and developer forums before the December chart run, but the first independent discussion and the contribution of each channel remain unclear.",
+      "timeline": [
+        {
+          "date": "2025-05-05",
+          "event": "Lauren Kim announced PurpleAILAB’s demo on LinkedIn, explaining how the project would divide an authorized security exercise among specialized AI assistants.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_decepticon-ai-cybersecurity-activity-7325180407941918720-YjnG"
+        },
+        {
+          "date": "2025-06-06",
+          "event": "The code repository was created on GitHub, a software hosting platform. It was originally under PurpleAILAB and now sits under BitterSecurity.",
+          "source_url": "https://trendoday.com/github/repo/bittersecurity/decepticon?date=2026-12-05\u0026source=github-trending"
+        },
+        {
+          "date": "2025-06-16",
+          "event": "Kim shared the open-source repository on LinkedIn and invited contributions, giving security practitioners and developers a way to inspect and improve the code.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_github-purpleailabdecepticon-autonomous-activity-7340399491176382464-YL2l"
+        },
+        {
+          "date": "2026-03-25",
+          "event": "Project creator Minseok Choi published version 1.0, a rebuild that let operators see the AI assistants’ activity in real time.",
+          "source_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v1.0.0"
+        },
+        {
+          "date": "2026-10-12",
+          "event": "Cybersecurity News covered the project’s connections to two AI coding assistants, introducing security readers to a way of working with it through familiar software.",
+          "source_url": "https://cybersecuritynews.com/decepticon-ai-red-team-tool/"
+        },
+        {
+          "date": "2026-10-17",
+          "event": "A Reddit post drew roughly 340 votes as readers debated whether they could trust the tool and shared mixed experiences trying it.",
+          "source_url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x877ue/decepticon_autonomous_red_team_agent_62k_stars/"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "The @RoundtableSpace roundup put Decepticon in front of X readers three days before its recorded appearance on GitHub’s sitewide daily chart.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Decepticon reached No. 7 on GitHub’s sitewide daily Trending list, making it visible to developers browsing popular projects across programming languages.",
+          "source_url": "https://github-trending.top/en/repo/BitterSecurity/Decepticon"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/sponsors/PurpleCHOIms/",
+        "https://githubtrending.today/repo/BitterSecurity/Decepticon/",
+        "https://www.linkedin.com/posts/samuel-villaneda-forero_remember-that-at-agentshield-weve-been-talking-activity-7450192483247882240-k0Jh",
+        "https://offmedian.com/kol/roundtablespace"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "unslothai",
+        "name": "unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": 83056,
+        "forks": 7990,
+        "stars_in_period": 344,
+        "period": "daily",
+        "built_by": [
+          "danielhanchen",
+          "pre-commit-ci",
+          "shimmyshimmer",
+          "NilayYadav",
+          "rolandtannous"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "unslothai/unsloth",
+      "analyzed_at": "2026-12-09T12:36:49.871595384Z",
+      "why_popular": [
+        "Unsloth initially gave developers a way to adapt AI models on hardware they already had. The founders advertised about twice the training speed and half the memory use for the free edition. The launch post’s 30× headline referred to a separate offering. Daniel Han’s same-day demonstration in Reddit’s LocalLLaMA forum, a community for people who run AI on their own machines, showed a working example and drew a displayed score of more than 700.",
+        "Hugging Face, a platform for sharing AI models and training tools, showed developers how to use Unsloth in their existing training workflow. Its January 2024 walkthrough measured one training run at 1.87× the baseline speed with 39.3% lower memory use. Developers could reproduce a concrete example without replacing their training tools.",
+        "DeepSeek R1 brought Unsloth to people who wanted to run models as well as train them. When Chinese AI developer DeepSeek’s reasoning model was making headlines in January 2025, Unsloth published compressed versions, the smallest at 131 GB. That was still a large download, but it made the model practical on more hardware. A thread on Hacker News, a technology discussion site, drew 767 points and 332 comments, and Unsloth reported reaching No. 1 on GitHub Trending in February.",
+        "The move from a programming library to graphical apps gave people who do not write training code a way to try the project. NVIDIA, a maker of chips widely used for AI, published a video showing users how to prepare example data, adapt a model, and export it through Unsloth Studio. The video registered more than 63,000 views, a measure of how widely the demonstration was seen.",
+        "The strongest explanation for renewed attention on 2026-12-09 is the rollout of Qwen4, a downloadable AI model from Alibaba’s Qwen team. Unsloth made compressed editions available and shipped updates that made the model faster to run and possible to customize directly from those files. Hugging Face displayed about 19.7 million downloads over its rolling month for one Unsloth Qwen4 listing. That measures model-file activity, which can include repeat downloads and use through other apps. Daniel Han also used the model’s download-page discussion to ask readers to star the code repository, a direct route from model interest to GitHub.",
+        "The supplied 2026-12-09 snapshot recorded 82,689 stars, 344 for the day, and 7,959 forks. GitHub’s daily Trending page showed 465 stars for the day alongside a slightly lower total, so the two snapshots give different daily counts. Stars are bookmarks or signs of interest, and forks are copies of the code. The figures confirm substantial attention, but the available evidence cannot establish how many of the day’s stars came from Qwen4 or any individual update."
+      ],
+      "problem": "Adapting a pre-trained AI model to your own examples can take hours and demand more graphics-card memory than you have. Even running a downloaded model on your own computer can mean sorting through large files, hardware requirements, and separate tools.",
+      "solution": "Unsloth is open-source software for running and adapting AI models on your own hardware. It offers smaller model files and cuts the computing work and memory needed for fine-tuning, which means adapting an existing model with new examples. Users can run models, prepare training data, and export customized models through a graphical app or from code.",
+      "target_users": "Developers, researchers, small teams, and hobbyists who want to run downloadable AI models on their own hardware or adapt them for tasks such as answering questions about their documents.",
+      "launch_channel": "Unsloth’s website, with a same-day post in Reddit’s LocalLLaMA forum",
+      "launch_url": "https://www.unsloth.ai/introducing",
+      "launch_date": "2023-12-01",
+      "how_it_spread": "The Han brothers shared working examples in forums where people compared what their own computers could run. As Unsloth published downloadable editions of new models, people could encounter its work through other local AI apps, while startup programs and hardware tutorials introduced it to developers through separate channels. Public sources leave the relative contribution of each channel to star growth unresolved.",
+      "timeline": [
+        {
+          "date": "2023-12-01",
+          "event": "Brothers Daniel and Michael Han launched Unsloth. Daniel shared a runnable example on Reddit, giving early readers a way to test the memory savings.",
+          "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/188197j/80_faster_50_less_memory_0_accuracy_loss_llama/"
+        },
+        {
+          "date": "2024-01-10",
+          "event": "Hugging Face published benchmarks and a walkthrough showing how developers could use Unsloth with training tools they already knew.",
+          "source_url": "https://huggingface.co/blog/unsloth-trl"
+        },
+        {
+          "date": "2024-10-29",
+          "event": "GitHub showcased Unsloth at its developer conference after selecting it for its accelerator. Y Combinator, a startup investment and mentorship program, also backed it.",
+          "source_url": "https://github.blog/open-source/10-projects-in-the-open-source-zone-at-github-universe-2024/"
+        },
+        {
+          "date": "2025-01-27",
+          "event": "Unsloth released compressed DeepSeek R1 files, letting people with less memory try the reasoning model on their own machines.",
+          "source_url": "https://www.unsloth.ai/blog/deepseekr1-dynamic"
+        },
+        {
+          "date": "2025-02-10",
+          "event": "The founders reported reaching No. 1 on GitHub Trending after releases that helped users run and customize reasoning models.",
+          "source_url": "https://www.unsloth.ai/blog/reintroducing"
+        },
+        {
+          "date": "2026-03-17",
+          "event": "The team launched Unsloth Studio, giving users a browser interface for training, running, and exporting models on their own machines without writing code.",
+          "source_url": "https://unslothai.substack.com/p/introducing-unsloth-studio"
+        },
+        {
+          "date": "2026-08-11",
+          "event": "Unsloth launched an installable desktop app for Windows, macOS, and Linux, making local AI accessible through a familiar app.",
+          "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1vlj87v/introducing_unsloth_desktop_app/"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Independent release tracker Local Model Watch recorded 76,273 stars, showing substantial repository interest months before the December Qwen4 updates.",
+          "source_url": "https://localmodelwatch.tsuchitsuchi.com/en/engine-unsloth-en/"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Unsloth announced Qwen4 support and downloadable compressed files, giving readers of its Reddit announcement an immediate way to try the model.",
+          "source_url": "https://www.reddit.com/r/unsloth/comments/1ycc29q/qwen4_is_out_now/"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Unsloth added training directly from compact model files, giving people with limited graphics memory another way to customize Qwen4.",
+          "source_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Unsloth refreshed its Qwen4 downloads and updated the app to generate replies faster on supported graphics cards.",
+          "source_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Unsloth appeared on GitHub’s daily Trending list, recording hundreds of stars for the day.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/unslothai/unsloth",
+        "https://www.ycombinator.com/companies/unsloth-ai",
+        "https://news.ycombinator.com/item?id=42850222",
+        "https://www.youtube.com/watch?v=mmbkP8NARH4",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/51"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "hindsightai",
+        "name": "hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "stars": 68921,
+        "forks": 8283,
+        "stars_in_period": 1573,
+        "period": "daily",
+        "built_by": [
+          "nicoloboschi",
+          "benfrank241",
+          "cdbartholomew",
+          "claude",
+          "r266-tech"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "hindsightai/hindsight",
+      "analyzed_at": "2026-12-09T12:31:39.82720777Z",
+      "why_popular": [
+        "At launch, Hindsight gave developers a concrete result to evaluate. Its authors reported 91.4% accuracy on LongMemEval, a test of whether an AI assistant can answer questions using information from earlier conversations. VentureBeat, a technology news outlet, covered the result on launch day, and developers shared it in several Reddit forums.",
+        "Add-ons for OpenClaw, an AI assistant that can carry out tasks, and Claude Code, an AI tool for writing software, made it possible to try Hindsight with tools people already used. By 2026-06-11, the project reported one million downloads of its Python package, including 763,365 in the previous 30 days. That measures how often the package was downloaded. Automated and repeat downloads can count too.",
+        "The project gave teams more ways to adopt it as it matured. Version 1.0 promised a stable interface for software built on top of it, and the company reported more than 30,000 users of its hosted service in October, with no active-user breakdown. A team at Thoughtworks, a software consultancy, also tried it in a prototype and described the experience in its guide to emerging tools.",
+        "The December surge is measurable, but its trigger is unclear. The supplied 2026-12-09 snapshot shows 1,563 stars that day, 66,954 total stars and 7,886 forks. Stars are bookmarks or signs of interest, while forks are copies of the repository. A separate tracker counted 1,476 new stars between its December 8 and 9 snapshots, up from 130 in the preceding interval. The company rename and repository move renewed publicity a week earlier, but the available evidence does not tie them to the surge. The GitHub Trending snapshot checked for this report did not show Hindsight, so its exact daily placement remains unverified."
+      ],
+      "problem": "AI assistants that work across multiple sessions can forget a user's preferences, earlier decisions, or fixes they already tried. People have to repeat themselves, and the assistant can make the same mistakes again.",
+      "solution": "Hindsight gives AI assistants a memory they can use across sessions. It extracts useful facts and experiences from past interactions, updates its summaries as new evidence arrives, and retrieves relevant details when the assistant needs them. A coding assistant can use it to remember a project convention or an earlier fix when a developer starts a new session.",
+      "target_users": "Developers building AI assistants for recurring work, such as customer support, and software teams that want coding tools to remember project decisions across sessions.",
+      "launch_channel": "Vectorize company blog",
+      "launch_url": "https://hindsight.ai/blog/introducing-hindsight-agent-memory-that-works-like-human-memory",
+      "launch_date": "2025-12-16",
+      "how_it_spread": "The launch reached technology readers through press coverage and developers through programming and AI forums. A short demo broadened that exposure, and later add-ons gave communities such as OpenClaw a reason to discuss Hindsight in their own forums. No single referral source could be verified as the main driver of star growth.",
+      "timeline": [
+        {
+          "date": "2025-10-30",
+          "event": "Vectorize's Hindsight repository was created, establishing the software's development history before the public announcement.",
+          "source_url": "https://agentdataco.com/repo/hindsightai/hindsight"
+        },
+        {
+          "date": "2025-12-04",
+          "event": "GitHub records an early software release, version 0.0.16, before the company announced the project.",
+          "source_url": "https://github.com/hindsightai/hindsight/releases/tag/v0.0.16"
+        },
+        {
+          "date": "2025-12-14",
+          "event": "Vectorize's research team and collaborators from Virginia Tech and The Washington Post submitted a paper detailing the design and how they tested it.",
+          "source_url": "https://arxiv.org/abs/2512.12818"
+        },
+        {
+          "date": "2025-12-16",
+          "event": "Chris Latimer announced Hindsight for Vectorize, the AI software company behind it. VentureBeat covered the release the same day.",
+          "source_url": "https://venturebeat.com/ai/with-91-accuracy-open-source-hindsight-agentic-memory-provides-20-20-vision"
+        },
+        {
+          "date": "2026-01-29",
+          "event": "Vectorize posted a one-minute YouTube demo that drew about 291,000 views, showing substantial exposure beyond the code repository.",
+          "source_url": "https://www.youtube.com/watch?v=yLYv7rPDINg"
+        },
+        {
+          "date": "2026-03-06",
+          "event": "Vectorize published an OpenClaw guide showing users how to have past conversations recalled automatically.",
+          "source_url": "https://hindsight.ai/oss/blog/2026/03/06/adding-memory-to-openclaw-with-hindsight"
+        },
+        {
+          "date": "2026-10-15",
+          "event": "Hindsight reported 50,000 GitHub stars and 288 contributors, showing both broad interest and participation in building the project.",
+          "source_url": "https://hindsight.ai/oss/blog/2026/10/15/hindsight-50k-stars"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks published its assessment, giving engineering teams an outside account of using Hindsight to remember individual users across sessions.",
+          "source_url": "https://www.thoughtworks.com/en-au/radar/languages-and-frameworks/hindsight"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Vectorize renamed itself Hindsight AI and moved the repository, carrying over its existing stars and redirecting old links.",
+          "source_url": "https://hindsight.ai/blog/vectorize-is-now-hindsight-ai"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Daily tracking showed a sharp jump in stars after several days of slower growth, confirming a fresh burst of attention.",
+          "source_url": "https://makerrelay.com/trending/topic/memory?rank=movers\u0026window=today"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/hindsightai/hindsight",
+        "https://github.com/trending",
+        "https://www.reddit.com/r/Python/comments/1po3kev/hindsight_python_oss_memory_for_ai_agents_sota/",
+        "https://www.reddit.com/r/openclaw/comments/1s607qe/what_do_you_use_for_memory/",
+        "https://hindsight.ai/oss/blog/2026/06/11/one-million-downloads",
+        "https://hindsight.ai/oss/blog/2026/10/13/memlake"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "ruvnet",
+        "name": "ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "stars": 83963,
+        "forks": 9894,
+        "stars_in_period": 465,
+        "period": "daily",
+        "built_by": [
+          "ruvnet",
+          "claude",
+          "rudycelekli",
+          "proffesor-for-testing"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "ruvnet/ruflo",
+      "analyzed_at": "2026-12-09T12:32:50.168528502Z",
+      "why_popular": [
+        "Claude Flow gave developers a concrete way to try a more ambitious use of Claude Code, an AI coding assistant. Instead of asking one assistant to handle an entire coding job, they could assign roles to several assistants and coordinate their work. Early posts from creator Reuven Cohen and questions from developers focused on how that division of labor worked in practice.",
+        "GitHub Trending gave the project repeated exposure to developers browsing for software. An archive recorded about 16,500 stars the day after the first major stable release, and a separate tracker counted 11,751 stars from 2026-05-01 through 2026-05-07, when Ruflo reached the top of the daily list. Those records show a burst of attention, though they leave its initial trigger unclear.",
+        "Support for both Claude Code and Codex, another AI coding assistant, gave developers more ways to try the same workflow. A 2026-12-08 independent audit reported 61,500 weekly downloads of the Ruflo package through npm, a software distribution service. That measures package downloads, which can include repeat and automated requests. The number of active users is unknown.",
+        "The supplied 2026-12-09 snapshot showed 83,628 stars, 470 listed for the day, and 9,876 forks. Stars are bookmarks or signals of interest, and forks are copies of the code repository. GitHub’s directly checked Trending page also listed Ruflo, with 129 stars for the day at that capture. The new Google Antigravity support is a plausible contributor to renewed attention, but no public evidence ties it or another specific event to this appearance."
+      ],
+      "problem": "Long coding jobs often involve planning, editing, testing, and review across several sessions. When developers hand those steps to multiple AI assistants, they have to keep track of who is doing what, pass along context, and check what actually got done.",
+      "solution": "Ruflo is an open-source tool that coordinates AI coding assistants such as Claude Code and Codex. It assigns tasks, preserves context between steps, and lets developers inspect progress and results. For example, one assistant can make a change while another writes tests, and the developer can review what each did.",
+      "target_users": "Software developers and teams already using AI coding assistants who want to coordinate longer jobs such as changes across several files, test writing, or code review.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "The earliest public trail found runs from Cohen’s posts on LinkedIn, a professional networking site, to developers comparing experiences on Reddit, an online discussion platform. Later software guides and independent reviews gave readers practical accounts of what the tool could do. The original launch announcement and the sources of traffic behind the largest bursts remain unverified.",
+      "timeline": [
+        {
+          "date": "2025-06-02",
+          "event": "Reuven Cohen recorded the first code-history entry under the name claude-code-flow, outlining how Claude Code could write, test, and revise in cycles.",
+          "source_url": "https://github.com/ruvnet/ruflo/blob/main/docs/harness-origins.md"
+        },
+        {
+          "date": "2025-06-19",
+          "event": "Cohen shared the project on LinkedIn and explained how he divided coding jobs among AI assistants, giving readers an early public demonstration.",
+          "source_url": "https://www.linkedin.com/posts/reuvencohen_swarms-work-really-well-but-only-for-activity-7341451446590062593-xeIf"
+        },
+        {
+          "date": "2025-07-16",
+          "event": "A Reddit user asked whether others had tried Claude Flow, documenting early interest outside Cohen’s own posts.",
+          "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1m14re7"
+        },
+        {
+          "date": "2026-02-27",
+          "event": "The project announced its first major stable release and formalized the Ruflo name, giving developers an edition marked ready for general use.",
+          "source_url": "https://github.com/ruvnet/ruflo/blob/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-05-04",
+          "event": "A daily archive placed Ruflo first on GitHub Trending, putting it in front of developers browsing for projects during its May star surge.",
+          "source_url": "https://githubtrending.today/archive/2026-05-04/"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Ruflo added setup support for Google Antigravity, Google’s AI coding tool, giving its users a way to try Ruflo in existing projects.",
+          "source_url": "https://github.com/ruvnet/ruflo/releases"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "GitHub’s daily Trending page listed Ruflo again, confirming renewed visibility for a project that had already appeared there multiple times.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/ruvnet/ruflo",
+        "https://github-trending.top/en/repo/ruvnet/ruflo",
+        "https://awesomerepos.com/ruvnet/ruflo",
+        "https://www.solosoft.dev/post/ruflo-doctor-audit-400-tools/",
+        "https://andrew.ooo/posts/ruflo-review-agent-harness-claude-code-codex/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "mksglu",
+        "name": "context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": 35595,
+        "forks": 2448,
+        "stars_in_period": 114,
+        "period": "daily",
+        "built_by": [
+          "mksglu",
+          "claude",
+          "github-actions",
+          "ipedro",
+          "ousamabenyounes"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "mksglu/context-mode",
+      "analyzed_at": "2026-12-09T12:32:50.30789806Z",
+      "why_popular": [
+        "The first breakout came from a concrete demonstration for users of Claude Code, an AI programming assistant. In the creator’s test, the add-on reduced 315 KB of raw tool output to 5.4 KB of text the assistant had to read. The Hacker News discussion drew 570 points and 107 comments, and creator Mert Köseoğlu reported that the project went from 228 to more than 2,600 GitHub stars in six days. He credited the discussion and feedback with motivating the next release.",
+        "Support for more coding assistants gave more developers a way to try the same approach without switching tools. The project began with Claude Code, expanded to five assistants in its first major release, and now documents support for 11. That release also helped assistants recover details such as recent edits and decisions after they shortened a long conversation.",
+        "By 2026-12-09, the supplied GitHub snapshot showed 35,220 stars and 2,429 forks. Stars are bookmarks or signals of interest, and forks are copies of the repository. The project also reported about 1.1 million downloads from npm, a software package registry. That measures package fetching, including repeat downloads, so the number of active users remains unknown.",
+        "GitNova, an independent tracker, recorded Context Mode at No. 4 on GitHub’s daily JavaScript Trending list on 2026-12-09, with 117 stars displayed. It counted 534 new stars over the seven completed days through 2026-12-08, more than double the preceding week. The project was already on the list on 2026-12-05, before its 2026-12-08 bug-fix release. The renewed rise in stars is measurable, but the evidence does not establish what triggered it."
+      ],
+      "problem": "An AI coding assistant can only work with a limited amount of text at once. Long test logs, file contents and web pages can crowd out earlier instructions and decisions, leaving the assistant with less information to finish the job.",
+      "solution": "Context Mode is a free add-on that processes bulky tool results on your computer and keeps the full output in a searchable local database. The coding assistant gets the relevant excerpts, such as the failures in a long test log, and can look up more detail when needed.",
+      "target_users": "Software developers who use AI coding assistants for long debugging sessions, large codebases or tasks that produce lots of command output.",
+      "launch_channel": "Creator’s personal blog",
+      "launch_url": "https://mksg.lu/blog/context-mode",
+      "launch_date": "2026-02-26",
+      "how_it_spread": "Köseoğlu brought his blog announcement to Hacker News, a technology discussion site, where readers debated how to keep coding assistants from losing track of long tasks. Recommendations later appeared in Reddit discussions about Claude’s usage limits, and repeat appearances on GitHub Trending gave developers more chances to discover it. The available evidence does not identify a single driver of the later autumn surge.",
+      "timeline": [
+        {
+          "date": "2026-02-23",
+          "event": "Mert Köseoğlu made the first commit, starting the project as an add-on for his own Claude Code sessions.",
+          "source_url": "https://www.linkedin.com/posts/mksglu_first-commit-of-context-mode-went-out-on-activity-7467730146855358465-BS71"
+        },
+        {
+          "date": "2026-02-25",
+          "event": "Köseoğlu published the earliest GitHub release found, giving developers a version they could try.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v0.6.0"
+        },
+        {
+          "date": "2026-02-28",
+          "event": "Köseoğlu’s write-up reached the Hacker News front page, bringing the project its first documented wave of public attention.",
+          "source_url": "https://news.ycombinator.com/item?id=47193064"
+        },
+        {
+          "date": "2026-03-07",
+          "event": "Version 1.0 announced support for five assistants, including OpenAI’s Codex, widening the audience beyond Claude Code users.",
+          "source_url": "https://mksg.lu/blog/context-mode-v1-release"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "CopoHub’s archive first recorded the project on GitHub Trending. By 2026-10-13 it had reached No. 3, with 978 stars displayed for that day.",
+          "source_url": "https://github-trending.top/en/repo/mksglu/context-mode"
+        },
+        {
+          "date": "2026-06-06",
+          "event": "A Reddit guide recommended Context Mode to readers hitting Claude’s usage limits, showing how users introduced it to peers with the same problem.",
+          "source_url": "https://www.reddit.com/r/promptingmagic/comments/1tyrh1q/you_are_wasting_most_of_your_claude_context/"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Version 2.0 shipped after the October surge and published fresh tests showing how much text it kept out of the assistant’s working memory.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.0"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Version 2.2.11 fixed how scripts received tool output. The release arrived several days into the latest run on Trending.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.11"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "GitNova recorded a fifth consecutive day on the daily JavaScript Trending list, confirming that the renewed attention had lasted several days.",
+          "source_url": "https://gitnova.dev/en/r/mksglu/context-mode"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/mksglu/context-mode",
+        "https://contextmode.ai/open-source/stats"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "PurpleDoubleD",
+        "name": "locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "stars": 6749,
+        "forks": 977,
+        "stars_in_period": 504,
+        "period": "daily",
+        "built_by": [
+          "claude",
+          "PurpleDoubleD",
+          "Kizerfluid",
+          "dependabot",
+          "dorengstearns"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "analyzed_at": "2026-12-09T12:35:22.603278356Z",
+      "why_popular": [
+        "David’s launch pitch addressed a practical frustration for people running AI on their own computers. Chat, image generation, and video generation each had their own tools and setup. One window and a Windows installer made the same workflow easier to try, while local processing kept prompts and files on the user’s machine.",
+        "The project gave people who wanted fewer content refusals a choice of AI models, including versions modified to decline fewer requests. David made that choice part of the original pitch and returned to it in a later post on Reddit, an online discussion platform. The project’s public discussion about refusals shows that this mattered to users and that results varied by model and task.",
+        "The November integration with Hugging Face, a website where people share downloadable AI models, gave users a direct route from finding a compatible model to opening it in the app. It reduced the work of trying another model. Public figures showing how many users came through that route were unavailable.",
+        "Attention was already building before the latest release. GitChart, a repository tracker, recorded 4,980 stars on 2026-12-06, and GitHot, another tracker, recorded 5,549 on 2026-12-07. Version 3.1.6 arrived on 2026-12-08 with support for the Qwen 4 family of AI models and a fix for installing image models on Macs. It gave users a fresh reason to look, but the earlier rise leaves the trigger for the current surge unverified.",
+        "The supplied 2026-12-09 snapshot shows 463 stars gained that day, bringing the total to 5,773, alongside 906 forks. A star is a bookmark or signal of interest on GitHub, a site for sharing and developing software. A fork is a copy of the project’s code. These figures measure attention and copying activity, while the number of active users remains unknown."
+      ],
+      "problem": "People who want to run AI on their own computers can end up installing separate tools for chat, image creation, video, and coding. Switching among them and figuring out which AI models will run on their hardware makes it harder to get started.",
+      "solution": "Locally Uncensored is a free desktop app that brings AI chat, image and video generation, and a coding assistant into one window. It manages the software and downloadable AI models behind those features, so users can work on their own computers and keep their prompts and files there in local mode.",
+      "target_users": "Hobbyists trying AI on their own computers, creators making images and clips, and developers who want coding help while keeping project files on their machines.",
+      "launch_channel": "GitHub",
+      "launch_url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v1.0.0",
+      "launch_date": "2026-03-25",
+      "how_it_spread": "David, who publishes as PurpleDoubleD, followed the first release with a post on DEV Community, a blogging site for software developers, and invited feedback on GitHub. By October, independent write-ups and short videos were introducing the app to people looking for AI they could run themselves. The available record leaves the first major wave of referrals and the role of individual recommendations unclear.",
+      "timeline": [
+        {
+          "date": "2026-03-24",
+          "event": "David created the GitHub repository under the name PurpleDoubleD, a day before publishing the first downloadable version.",
+          "source_url": "https://kipfound.com/p/locally-uncensored/"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "David explained on DEV Community how juggling separate chat, image, and video tools led him to build one interface.",
+          "source_url": "https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda"
+        },
+        {
+          "date": "2026-03-30",
+          "event": "David opened a feature-request thread on GitHub, giving early users a public place to ask for changes.",
+          "source_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions/4"
+        },
+        {
+          "date": "2026-04-11",
+          "event": "Version 2.3.1 let users install the software that runs chat models from inside the app, removing a separate setup step.",
+          "source_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions/21"
+        },
+        {
+          "date": "2026-10-12",
+          "event": "Next Horizon, a YouTube channel covering open-source software, featured the app in a short video that drew 223 views in the indexed snapshot.",
+          "source_url": "https://www.youtube.com/watch?v=VPqBHw0ryL4"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Early Signal, a technology newsletter that tracks software projects, recorded about 2,700 stars, showing substantial repository interest by late October.",
+          "source_url": "https://earlysignal.news/s/purpledoubled-locally-uncensored"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "Version 3.0.9 let users open compatible models in the app directly from Hugging Face, reducing the steps between discovery and download.",
+          "source_url": "https://locallyuncensored.com/blog/locally-uncensored-v3-0-9-release.html"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "PurpleDoubleD released version 3.1.6, adding Qwen 4 support and fixing an installation failure for image models on Macs.",
+          "source_url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v3.1.6"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/PurpleDoubleD/locally-uncensored",
+        "https://locallyuncensored.com/guide/",
+        "https://www.promptquorum.com/power-local-llm/locally-uncensored-review",
+        "https://www.reddit.com/r/generativeAI/comments/1wxk557/i_got_tired_of_paying_for_uncensored_ai_that/",
+        "https://opencode.terrychan.org/PurpleDoubleD/locally-uncensored/discussions/231",
+        "https://gitchart.drooling.dev/en/repo/PurpleDoubleD/locally-uncensored",
+        "https://githot.net/projects/PurpleDoubleD/locally-uncensored",
+        "https://bestofgithub.dev/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "langbot-app",
+        "name": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": 21016,
+        "forks": 1977,
+        "stars_in_period": 265,
+        "period": "daily",
+        "built_by": [
+          "RockChinQ",
+          "huanghuoguoguo",
+          "multica-agent",
+          "claude",
+          "dadachann"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "langbot-app/LangBot",
+      "analyzed_at": "2026-12-09T12:34:12.982421384Z",
+      "why_popular": [
+        "QChatGPT gave people an early way to try ChatGPT inside QQ, a Chinese messaging app, including in group chats. Public troubleshooting appeared within days of the repository’s creation, and an April 2023 setup video on Bilibili, a Chinese video-sharing site, drew about 40,000 views. That shows people were seeking help getting the bot running.",
+        "Support for DeepSeek, a Chinese AI model developer, gave people another reason to discover the project. DeepSeek listed LangBot in its official directory of compatible tools, giving developers looking for a way to use its models in chat apps a direct route to LangBot. A developer-community roundup reported 3,545 new stars in February 2025, when the integration was already being noticed. The figures show growth during that period, but how many stars the listing brought in is unknown.",
+        "LangBot stayed useful as teams moved from experimenting with chatbots to deploying them. A team that has already built an assistant in Dify, a tool for creating AI apps, can keep its existing logic and make it available in several messaging apps. A browser dashboard also gives operators one place to manage bots, review activity, and spot failures.",
+        "The December 4 release is the strongest candidate for renewed interest. Its visual editor and scheduling features let people build automations such as welcome messages and reminders without writing a software extension. GitNova counted 168 new stars on December 6, up from 12 to 26 per day over the preceding six days. The increase was already visible before the December 8 patch, the team’s blog announcement, and a small Reddit discussion. The available evidence does not establish what prompted the first wave of stars.",
+        "On December 9, the supplied GitHub Trending snapshot showed 282 stars gained in the daily listing, 20,288 total stars, and 1,924 forks. A star is a bookmark or signal of interest, and a fork is a copy of the code repository. These figures measure attention and copying activity. Reliable public counts of active users or live deployments were not established."
+      ],
+      "problem": "Teams want AI assistants to answer questions and perform routine tasks in the chat apps people already use. Each app handles messages differently, so teams can end up rebuilding the same connections and managing each bot separately.",
+      "solution": "LangBot connects AI models and existing assistants to messaging apps such as Slack and WeChat through one dashboard. Teams can reuse the same bot behavior across apps, so an assistant can answer from shared documents or carry out a routine task wherever people message it.",
+      "target_users": "Developers, support teams, and community administrators who want to run AI assistants for customer questions, internal help, or group moderation across messaging apps.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Early users shared setup notes on Chinese developer blogs and helped each other in GitHub discussions. The project later reached people browsing AI tools through DeepSeek’s compatibility directory and Product Hunt, a site for discovering new products. The original launch announcement remains unverified, and the public record does not show how much traffic came from each channel.",
+      "timeline": [
+        {
+          "date": "2022-12-07",
+          "event": "Developer RockChinQ began the GitHub project as QChatGPT, bringing ChatGPT replies into private and group conversations on QQ.",
+          "source_url": "https://www.youtube.com/watch?v=JdmMIVacJEU"
+        },
+        {
+          "date": "2022-12-12",
+          "event": "A user reported trouble with the QChatGPT installer, documenting an early attempt to run the bot.",
+          "source_url": "https://github.com/RockChinQ/qcg-installer/issues/2"
+        },
+        {
+          "date": "2023-04-26",
+          "event": "A Bilibili creator published a QChatGPT setup video, giving viewers a practical way to try the bot in their own chats.",
+          "source_url": "https://www.bilibili.com/video/BV1uT411H7BS/"
+        },
+        {
+          "date": "2024-11-17",
+          "event": "RockChinQ renamed QChatGPT to LangBot as its scope broadened and introduced a browser dashboard for managing settings and extensions.",
+          "source_url": "https://github.com/langbot-app/LangBot/discussions/922"
+        },
+        {
+          "date": "2025-06-17",
+          "event": "LangBot appeared on Product Hunt, introducing the renamed project to people browsing new software.",
+          "source_url": "https://www.producthunt.com/products/langbot/launches/langbot"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "The LangBot team released a visual editor for arranging automated steps and added scheduled tasks, making more bot behavior configurable without code.",
+          "source_url": "https://langbot.app/en/changelog/v4.12.0"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "GitNova recorded 168 new stars, the highest daily count in its 30-day history at the time.",
+          "source_url": "https://gitnova.dev/en/r/langbot-app/LangBot"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "LangBot reached ninth on GitHub’s daily list for Python projects, giving it a prominent spot for developers browsing trending code.",
+          "source_url": "https://wangcansunking.github.io/ai-daily/2026-12-09/github-langbot-2026-12-09/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/langbot-app/LangBot",
+        "https://langbot.app/docs/en/insight/features/",
+        "https://www.cnblogs.com/stanmao",
+        "https://github.com/langbot-app/LangBot/discussions/320",
+        "https://github.com/deepseek-ai/awesome-deepseek-integration",
+        "https://open.itc.cn/github/collection/detail?collectionId=01JNJ1XGZR2NFX9PZGF08KV1FT",
+        "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1",
+        "https://langbot.app/zh/blog/langbot-v412-workflows",
+        "https://www.reddit.com/r/BestGitHubRepos/comments/1yfug4k/langbot_productiongrade_platform_for_building/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "ethanplusai",
+        "name": "sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "stars": 10130,
+        "forks": 2036,
+        "stars_in_period": 264,
+        "period": "daily",
+        "built_by": [
+          "ethanplusai",
+          "claude",
+          "gabrielaoimevbore-beep",
+          "thekasyap",
+          "xiaoheiai4719-collab"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "ethanplusai/sellbird",
+      "analyzed_at": "2026-12-09T12:31:20.267886625Z",
+      "why_popular": [
+        "The first documented surge came in October. Creator Ethan+, who goes by ethanplusai, said Harvey went from about 100 to 2,200 GitHub stars in two weeks. He credited Google search for the first wave and videos by other creators for most of the jump. An October 1 video confirms that independent coverage had already begun, although the traffic breakdown comes from Ethan’s account.",
+        "The pitch gave those creators something concrete to show. A small team could turn company research into personalized first emails and follow-ups, with outgoing mail held for approval by default. October’s addition of Codex, an AI coding assistant available on ChatGPT plans, broadened that pitch beyond Claude subscribers. Users could put an existing AI subscription to work without a separate bill for each model request.",
+        "November’s update gave existing users a reason to revisit the project. They could check campaign progress and see which drafts needed approval from inside the AI assistants they already used. Interest had already surged before that update, and the available data cannot isolate its effect on later growth.",
+        "The December 9 appearance follows a measurable acceleration. GitNova, a repository tracker, counted 1,497 new stars over the seven completed days through December 8, about 2.8 times the previous week’s total. The December 9 snapshot supplied for this report showed 9,371 total stars, 241 reported for the day, and 1,970 forks. Stars are bookmarks or signs of interest, and forks are copies of the code. Active use remains unmeasured, and no specific release, post, or partnership could be tied to the December surge."
+      ],
+      "problem": "Small sales teams can spend hours finding businesses that might buy, identifying who makes the decision, and checking contact details. Writing a relevant first email and keeping track of replies adds more work for every person they contact.",
+      "solution": "Sellbird is an open-source sales outreach tool that runs on your computer. It finds businesses that fit what you sell, identifies decision-makers, checks email addresses, and uses its research to draft personalized emails. It waits for approval before sending by default and helps you keep track of replies and draft responses.",
+      "target_users": "Solo founders, agencies, and small business-to-business sales teams that want to find prospective customers and manage email outreach from research through replies.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Harvey was publicly visible before its creator posted about it on Reddit, an online discussion platform. After the rename, mentions on X and walkthroughs on YouTube gave people more ways to discover it, while old links still reached the same repository. The original launch announcement and the reach of individual referrals remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-03-12",
+          "event": "Ethan+ created the Harvey repository on GitHub, a site for sharing code, establishing the earliest confirmed project record.",
+          "source_url": "https://ghe.derekchia.com/repo/ethanplusai/harvey"
+        },
+        {
+          "date": "2026-10-01",
+          "event": "Video creator Julian Goldie showed Harvey to his audience, the earliest independent demonstration found in this research.",
+          "source_url": "https://mattcullerton.com/tokdocs/harvey-claude-code-sales-agent-the-75-word-email-rule-is-only-a-prompt/"
+        },
+        {
+          "date": "2026-10-23",
+          "event": "Ethan+ posted in Reddit’s SideProject community, giving people who build their own software a direct look at Harvey and its early growth.",
+          "source_url": "https://www.reddit.com/r/SideProject/comments/1xdj7ru/my_opensource_sales_agent_went_from_500_to_10k/"
+        },
+        {
+          "date": "2026-11-06",
+          "event": "Ethan+ renamed Harvey to Sellbird because another AI company used the name. GitHub redirects preserved access from earlier coverage.",
+          "source_url": "https://github.com/ethanplusai/sellbird/discussions/197"
+        },
+        {
+          "date": "2026-11-16",
+          "event": "Video creator Alex Hitt published a YouTube walkthrough, showing prospective users what running Sellbird on their own computer involved.",
+          "source_url": "https://www.youtube.com/watch?v=0IFhMxI0T2Y"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Ethan+ published version 0.5.0 on GitHub, letting users see campaign progress and pending decisions within Claude and Codex.",
+          "source_url": "https://github.com/ethanplusai/sellbird/releases"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Sellbird reached seventh on GitHub’s daily Trending list for Python projects, showing renewed visibility among developers before the December 9 snapshot.",
+          "source_url": "https://trendoday.com/github/language/python/2026/12/08?entry=%2FZhuLinsen%2Fdaily_stock_analysis"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/ethanplusai/sellbird",
+        "https://gitnova.dev/en/r/ethanplusai/sellbird",
+        "https://trendshift.io/repositories/303676"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "rancher",
+        "name": "rancher",
+        "url": "https://github.com/rancher/rancher",
+        "description": "Complete container management platform",
+        "language": "Go",
+        "topics": [
+          "cattle",
+          "containers",
+          "docker",
+          "kubernetes",
+          "orchestration",
+          "rancher"
+        ],
+        "homepage": "http://rancher.com",
+        "license": "Apache-2.0",
+        "stars": 26425,
+        "forks": 3281,
+        "stars_in_period": 169,
+        "period": "daily",
+        "built_by": [
+          "ibuildthecloud",
+          "kinarashah",
+          "dramich",
+          "jakefhyde",
+          "jiaqiluo"
+        ],
+        "created_at": "2014-11-07T20:49:31Z",
+        "pushed_at": "2026-12-10T09:33:29Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "RancherOS: An OS for Docker Containers",
+          "url": "http://rancher.com/rancher-os/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9104831",
+          "points": 197,
+          "comments": 64,
+          "posted_at": "2015-02-25T01:43:13Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.0 GA",
+          "url": "https://rancher.com/blog/2018/2018-05-01-rancher-ga-announcement-sheng-liang/",
+          "discussion_url": "https://news.ycombinator.com/item?id=16976934",
+          "points": 154,
+          "comments": 25,
+          "posted_at": "2018-05-02T14:02:20Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher Lab Acquired by SUSE",
+          "url": "https://rancher.com/blog/2020/suse-day1",
+          "discussion_url": "https://news.ycombinator.com/item?id=25265856",
+          "points": 126,
+          "comments": 20,
+          "posted_at": "2020-12-01T15:14:46Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.0 container management platform",
+          "url": "http://rancher.com/announcing-rancher-2-0/?utm_campaign=Rancher%202.0%20Launch\u0026utm_source=hs_email\u0026utm_medium=email\u0026utm_content=56723586\u0026_hsenc=p2ANqtz-_wahRd4Ki9agL8G2kJFmsvDUsyfFU7mdHHY5fHFk7qArQO890aOBJ3RCKdG5uGxogCYsYxHD_5n4mOHeoLi7FDj60I7Q\u0026_hsmi=56723586",
+          "discussion_url": "https://news.ycombinator.com/item?id=15339438",
+          "points": 84,
+          "comments": 39,
+          "posted_at": "2017-09-26T15:22:50Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Announcing k3s: The Lightweight Kubernetes Distribution Built for the Edge",
+          "url": "https://rancher.com/press/2019-02-26-press-release-rancher-labs-introduces-lightweight-distribution-kubernetes-simplify/?campaign-queries=hacker-news",
+          "discussion_url": "https://news.ycombinator.com/item?id=19257675",
+          "points": 63,
+          "comments": 9,
+          "posted_at": "2019-02-26T19:47:30Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Remembering Paul Hudak",
+          "url": "http://rancher.com/remembering-paul-hudak/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9475891",
+          "points": 55,
+          "comments": 0,
+          "posted_at": "2015-05-02T04:41:01Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Portable AWS-style infrastructure service for Docker",
+          "url": "https://github.com/rancherio/rancher",
+          "discussion_url": "https://news.ycombinator.com/item?id=8589826",
+          "points": 46,
+          "comments": 13,
+          "posted_at": "2014-11-11T14:11:41Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fleet Management for Kubernetes Is Here",
+          "url": "https://rancher.com/blog/2020/fleet-management-kubernetes/",
+          "discussion_url": "https://news.ycombinator.com/item?id=22761140",
+          "points": 21,
+          "comments": 2,
+          "posted_at": "2020-04-02T17:06:27Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Comparing Five Monitoring Options for Docker",
+          "url": "http://rancher.com/comparing-monitoring-options-for-docker-deployments/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9400372",
+          "points": 13,
+          "comments": 0,
+          "posted_at": "2015-04-18T17:58:39Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher now supports Kubernetes clusters",
+          "url": "http://rancher.com/rancher-now-supports-kubernetes/",
+          "discussion_url": "https://news.ycombinator.com/item?id=11305110",
+          "points": 13,
+          "comments": 0,
+          "posted_at": "2016-03-17T15:50:57Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher Desktop v1.11.0 with Snapshots, Container Dashboard and More",
+          "url": "https://github.com/rancher-sandbox/rancher-desktop/releases/tag/v1.11.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=38135927",
+          "points": 12,
+          "comments": 2,
+          "posted_at": "2023-11-03T22:32:00Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Container load balancing meets service discovery",
+          "url": "http://rancher.com/the-magical-moment-when-container-load-balancing-meets-service-discovery/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9701706",
+          "points": 11,
+          "comments": 0,
+          "posted_at": "2015-06-11T19:18:14Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "RancherOS 0.2 introduces support for upgrades",
+          "url": "http://rancher.com/rancheros-0-2-introduces-support-for-upgrades/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9258242",
+          "points": 11,
+          "comments": 0,
+          "posted_at": "2015-03-24T17:55:19Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "K3s: The Lightweight Kubernetes Distribution Built for the Edge",
+          "url": "https://rancher.com/blog/2019/2019-02-26-introducing-k3s-the-lightweight-kubernetes-distribution-built-for-the-edge/",
+          "discussion_url": "https://news.ycombinator.com/item?id=19259084",
+          "points": 9,
+          "comments": 0,
+          "posted_at": "2019-02-26T22:47:19Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rio – A MicroPaaS Using Kubernetes",
+          "url": "https://rancher.com/blog/2019/introducing-rio",
+          "discussion_url": "https://news.ycombinator.com/item?id=19980364",
+          "points": 8,
+          "comments": 1,
+          "posted_at": "2019-05-22T12:24:37Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Show HN: Rancher 2.0 Tech Preview",
+          "url": "https://rancher.com/rancher2-0/",
+          "discussion_url": "https://news.ycombinator.com/item?id=16224849",
+          "points": 8,
+          "comments": 0,
+          "posted_at": "2018-01-24T18:10:37Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Announcing Submariner: Multi-Cluster Network Connectivity for Kubernetes",
+          "url": "https://rancher.com/blog/2019/announcing-submariner-multi-cluster-kubernetes-networking/",
+          "discussion_url": "https://news.ycombinator.com/item?id=19371380",
+          "points": 8,
+          "comments": 0,
+          "posted_at": "2019-03-12T18:27:21Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher Announces Rancher 2.0 for Any Kubernetes Cluster",
+          "url": "http://rancher.com/rancher2-0/",
+          "discussion_url": "https://news.ycombinator.com/item?id=15339624",
+          "points": 7,
+          "comments": 0,
+          "posted_at": "2017-09-26T15:41:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "RancherVM: Package and Run KVM Machines as Docker Containers",
+          "url": "http://rancher.com/introducing-ranchervm-package-and-run-virtual-machines-as-docker-containers/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9393985",
+          "points": 7,
+          "comments": 3,
+          "posted_at": "2015-04-17T12:59:29Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Announcing K3OS: A Kubernetes Operating System",
+          "url": "https://rancher.com/blog/2019/announcing-k3os-kubernetes-operating-system/",
+          "discussion_url": "https://news.ycombinator.com/item?id=19751992",
+          "points": 6,
+          "comments": 0,
+          "posted_at": "2019-04-25T20:04:49Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Announcing Rancher 1.0 GA",
+          "url": "http://rancher.com/announcing-rancher-1-0-ga/",
+          "discussion_url": "https://news.ycombinator.com/item?id=11381125",
+          "points": 6,
+          "comments": 0,
+          "posted_at": "2016-03-29T13:05:59Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "RancherOS secures $10M Series A for managing Docker container infrastructure",
+          "url": "http://rancher.com/press-release-rancher-labs-secures-10m-in-series-a-funding-for-managing-container-infrastructure/",
+          "discussion_url": "https://news.ycombinator.com/item?id=9684855",
+          "points": 5,
+          "comments": 0,
+          "posted_at": "2015-06-09T09:45:03Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.2 Released",
+          "url": "https://github.com/rancher/rancher/releases/tag/v2.2.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=19490926",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2019-03-26T12:03:31Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.4 released – Supports up to 2k Kubernetes clusters",
+          "url": "https://github.com/rancher/rancher/releases/tag/v2.4.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=22742720",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2020-03-31T21:19:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Release of Rancher Desktop (desktop Kubernetes) 1.0.0",
+          "url": "https://github.com/rancher-sandbox/rancher-desktop/releases/tag/v1.0.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=30097429",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2022-01-27T07:36:19Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "SAML Authentication Replay in Rancher",
+          "url": "https://github.com/rancher/rancher/security/advisories/GHSA-c5jm-xcmq-9j95",
+          "discussion_url": "https://news.ycombinator.com/item?id=49076152",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-07-27T22:14:21Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher reach v1.0.0",
+          "url": "https://github.com/rancher/rancher/releases/tag/v1.0.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=11380016",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2016-03-29T07:24:26Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Ollama and Open WebUI Setup Simplified with Rancher Desktop Open WebUI Extension",
+          "url": "https://github.com/rancher-sandbox/rancher-desktop/releases/tag/v1.17.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=42637183",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2025-01-08T18:46:50Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.6 – Deploy Secure SeLinux K8s Clusters in Tech Preview",
+          "url": "https://github.com/rancher/rancher/releases/tag/v2.6.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=28365805",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2021-08-31T09:47:01Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Rancher 2.5 Released",
+          "url": "https://github.com/rancher/rancher/releases/tag/v2.5.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=24702535",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2020-10-06T21:31:11Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "rancher/rancher",
+      "analyzed_at": "2026-12-10T09:54:18.112101032Z",
+      "why_popular": [
+        "Rancher arrived as Docker was making it easier to package software into containers, which bundle an application with what it needs to run. The early project tackled what teams still had to build around those packages, including networking and storage that worked across hosting providers. By the 2016 release, Rancher Labs reported more than one million downloads and more than 2,500 participants in its test program. Downloads count retrievals and can include repeat downloads. Test participation is a separate sign that teams were trying the software.",
+        "Rancher 2.0 made the project useful to teams that already ran Kubernetes on different providers. It could bring existing clusters from Amazon Web Services, Google Cloud, and Microsoft Azure into one interface, so teams could standardize access and day-to-day operations without moving their applications. The release drew 154 points and 25 comments on Hacker News, a technology discussion site, in the supplied snapshot. Those figures show reader engagement with the release.",
+        "SUSE, an enterprise Linux and open-source software vendor, gave Rancher an established support and distribution channel when it acquired the startup. SUSE reported more than 53,000 active Rancher users in its 2021 annual report, using its own measure of activity. Its later managed offering in Amazon’s cloud software marketplace gave Amazon customers a way to buy Rancher with SUSE handling its operation.",
+        "On 2026-12-10, GitHub Trending showed 169 stars for the day, about 26,400 total stars, and 3,281 forks. Stars are bookmarks or expressions of interest, while forks are copies of the code repository. Neither metric measures production use. Trendshift, an independent repository tracker, recorded 58 new stars on 2026-12-08 after five the previous day, showing a sharp increase in attention.",
+        "The strongest recent candidate for renewed interest is Rancher 2.16.0, which added support for a newer Kubernetes version eight days before the first December Trending appearance recorded by trackers. The release gave existing operators a reason to revisit the project, but the available evidence does not establish what prompted the star spike or how much the release contributed."
+      ],
+      "problem": "Kubernetes runs applications packaged into containers across groups of machines called clusters. When an organization operates clusters in several clouds and its own data centers, keeping track of them, governing who has access, and applying consistent rules becomes harder.",
+      "solution": "Rancher is an open-source platform that lets teams set up or connect Kubernetes clusters and manage them from one dashboard. Administrators can give teams access to the clusters they need, apply common rules across locations, and see which clusters need attention.",
+      "target_users": "Infrastructure and operations teams that run Kubernetes across multiple environments, and administrators who need to give developers controlled access to those environments.",
+      "launch_channel": "AWS re:Invent, Amazon Web Services’ cloud computing conference",
+      "launch_url": "https://www.rancher.cn/announcing-rancher-io-portable-infrastructure-services-for-docker",
+      "launch_date": "Unknown",
+      "how_it_spread": "Early awareness moved from booth demonstrations at Amazon’s conference to Hacker News and Twitter, where people discussed trying the software on their own machines. Rancher Labs then used online demonstrations to show teams how to run real applications, and Kubernetes’ own blog introduced Rancher to its readers. The conference preview ran during 2014-11-11 through 2014-11-14, but the exact unveiling day remains unverified.",
+      "timeline": [
+        {
+          "date": "2014-11-05",
+          "event": "Rancher Labs announced a preview at Amazon’s cloud conference, giving prospective users a place to try the software and meet its developers.",
+          "source_url": "https://www.rancher.cn/blog/2014/2014-11-05-meet-the-rancher-team-at-aws-re-invent/"
+        },
+        {
+          "date": "2014-11-14",
+          "event": "Co-founder Darren Shepherd published the launch write-up, explaining how his Stampede experiment became Rancher and would provide portable networking and storage.",
+          "source_url": "https://www.rancher.cn/blog/page/13/?paged=12"
+        },
+        {
+          "date": "2015-06-09",
+          "event": "Rancher Labs announced $10 million from startup investors Mayfield and Nexus Venture Partners to expand its engineering team and develop the product.",
+          "source_url": "https://www.rancher.cn/press-release-rancher-labs-secures-10m-in-series-a-funding-for-managing-container-infrastructure"
+        },
+        {
+          "date": "2016-03-29",
+          "event": "Rancher Labs released Rancher 1.0, giving organizations a version the team considered ready for live applications after months of public testing.",
+          "source_url": "https://www.rancher.cn/announcing-rancher-1-0-ga"
+        },
+        {
+          "date": "2016-04-08",
+          "event": "Shepherd explained Rancher’s Kubernetes integration on the Kubernetes project blog, reaching readers already looking for ways to run containers.",
+          "source_url": "https://kubernetes.io/blog/2016/04/adding-support-for-kubernetes-in-rancher/"
+        },
+        {
+          "date": "2018-05-01",
+          "event": "Co-founder Sheng Liang announced Rancher 2.0, making management of Kubernetes clusters across several hosting providers central to the product.",
+          "source_url": "https://www.suse.com/c/rancher_blog/announcing-rancher-2-0-ga/"
+        },
+        {
+          "date": "2020-12-01",
+          "event": "SUSE announced that it had completed its acquisition of Rancher Labs, bringing Rancher into its enterprise software business.",
+          "source_url": "https://www.suse.com/news/suse-completes-rancher-acquisition/"
+        },
+        {
+          "date": "2026-09-09",
+          "event": "SUSE’s announcement detailed a hosted version distributed through Amazon’s software marketplace, where teams could get Rancher without operating it themselves.",
+          "source_url": "https://www.suse.com/c/suse-rancher-for-aws/"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "The Rancher team released 2.16.0, adding support for Kubernetes 1.37 and changing how Rancher is packaged for live deployments.",
+          "source_url": "https://github.com/rancher/rancher/releases/tag/v2.16.0"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "RepoRadar, a repository tracker, recorded Rancher at number 14 on GitHub’s daily Trending list as star activity picked up.",
+          "source_url": "https://reporadar.spreix.com/repos/rancher/rancher"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/rancher/rancher",
+        "https://www.rancher.cn/reinvent-was-awesome",
+        "https://news.ycombinator.com/item?id=8589826",
+        "https://virtualizationreview.com/articles/2016/03/30/new-container-management-product-hits-the-streets.aspx",
+        "https://news.ycombinator.com/item?id=16976934",
+        "https://links.imagerelay.com/cdn/3404/ql/20d85aad12f4481a96d76a46d8986cee/SUSE-FY21-Annual-Report.pdf#page=7",
+        "https://trendshift.io/repositories/1534",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
