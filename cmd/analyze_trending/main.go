@@ -27,7 +27,7 @@ import (
 
 func main() {
 	since := flag.String("since", github.SinceDaily, "date range: daily, weekly or monthly")
-	limit := flag.Int("limit", 10, "analyze at most this many repos (0 = all)")
+	limit := flag.Int("limit", 0, "analyze at most this many repos (0 = all)")
 	concurrency := flag.Int("concurrency", 2, "repos analyzed in parallel")
 	maxAge := flag.Duration("max-age", 72*time.Hour, "reuse cached analyses younger than this (0 = always re-analyze, ignoring past reports too)")
 	starSamples := flag.Int("star-samples", 10, "stargazer pages to sample per repo (needs GITHUB_TOKEN; 0 = skip)")

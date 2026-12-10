@@ -50,7 +50,7 @@ go run ./cmd/analyze_trending -provider codex
 # options
 go run ./cmd/analyze_trending -since weekly -limit 5
 #   -since         daily, weekly or monthly (default daily)
-#   -limit         max repos to analyze (default 10, 0 = all)
+#   -limit         max repos to analyze (default 0, all repos GitHub returns)
 #   -concurrency   repos analyzed in parallel (default 2)
 #   -max-age       reuse cached analyses younger than this (default 72h, 0 = re-analyze everything)
 #   -provider      claude or codex (default ANALYSIS_PROVIDER or claude)
