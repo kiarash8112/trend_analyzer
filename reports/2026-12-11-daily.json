@@ -1,0 +1,1466 @@
+[
+  {
+    "evidence": {
+      "repo": {
+        "owner": "mksglu",
+        "name": "context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": 36156,
+        "forks": 2462,
+        "stars_in_period": 469,
+        "period": "daily",
+        "built_by": [
+          "mksglu",
+          "claude",
+          "github-actions",
+          "ipedro",
+          "ousamabenyounes"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "mksglu/context-mode",
+      "analyzed_at": "2026-12-09T12:32:50.30789806Z",
+      "why_popular": [
+        "The first breakout came from a concrete demonstration for users of Claude Code, an AI programming assistant. In the creator’s test, the add-on reduced 315 KB of raw tool output to 5.4 KB of text the assistant had to read. The Hacker News discussion drew 570 points and 107 comments, and creator Mert Köseoğlu reported that the project went from 228 to more than 2,600 GitHub stars in six days. He credited the discussion and feedback with motivating the next release.",
+        "Support for more coding assistants gave more developers a way to try the same approach without switching tools. The project began with Claude Code, expanded to five assistants in its first major release, and now documents support for 11. That release also helped assistants recover details such as recent edits and decisions after they shortened a long conversation.",
+        "By 2026-12-09, the supplied GitHub snapshot showed 35,220 stars and 2,429 forks. Stars are bookmarks or signals of interest, and forks are copies of the repository. The project also reported about 1.1 million downloads from npm, a software package registry. That measures package fetching, including repeat downloads, so the number of active users remains unknown.",
+        "GitNova, an independent tracker, recorded Context Mode at No. 4 on GitHub’s daily JavaScript Trending list on 2026-12-09, with 117 stars displayed. It counted 534 new stars over the seven completed days through 2026-12-08, more than double the preceding week. The project was already on the list on 2026-12-05, before its 2026-12-08 bug-fix release. The renewed rise in stars is measurable, but the evidence does not establish what triggered it."
+      ],
+      "problem": "An AI coding assistant can only work with a limited amount of text at once. Long test logs, file contents and web pages can crowd out earlier instructions and decisions, leaving the assistant with less information to finish the job.",
+      "solution": "Context Mode is a free add-on that processes bulky tool results on your computer and keeps the full output in a searchable local database. The coding assistant gets the relevant excerpts, such as the failures in a long test log, and can look up more detail when needed.",
+      "target_users": "Software developers who use AI coding assistants for long debugging sessions, large codebases or tasks that produce lots of command output.",
+      "launch_channel": "Creator’s personal blog",
+      "launch_url": "https://mksg.lu/blog/context-mode",
+      "launch_date": "2026-02-26",
+      "how_it_spread": "Köseoğlu brought his blog announcement to Hacker News, a technology discussion site, where readers debated how to keep coding assistants from losing track of long tasks. Recommendations later appeared in Reddit discussions about Claude’s usage limits, and repeat appearances on GitHub Trending gave developers more chances to discover it. The available evidence does not identify a single driver of the later autumn surge.",
+      "timeline": [
+        {
+          "date": "2026-02-23",
+          "event": "Mert Köseoğlu made the first commit, starting the project as an add-on for his own Claude Code sessions.",
+          "source_url": "https://www.linkedin.com/posts/mksglu_first-commit-of-context-mode-went-out-on-activity-7467730146855358465-BS71"
+        },
+        {
+          "date": "2026-02-25",
+          "event": "Köseoğlu published the earliest GitHub release found, giving developers a version they could try.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v0.6.0"
+        },
+        {
+          "date": "2026-02-28",
+          "event": "Köseoğlu’s write-up reached the Hacker News front page, bringing the project its first documented wave of public attention.",
+          "source_url": "https://news.ycombinator.com/item?id=47193064"
+        },
+        {
+          "date": "2026-03-07",
+          "event": "Version 1.0 announced support for five assistants, including OpenAI’s Codex, widening the audience beyond Claude Code users.",
+          "source_url": "https://mksg.lu/blog/context-mode-v1-release"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "CopoHub’s archive first recorded the project on GitHub Trending. By 2026-10-13 it had reached No. 3, with 978 stars displayed for that day.",
+          "source_url": "https://github-trending.top/en/repo/mksglu/context-mode"
+        },
+        {
+          "date": "2026-06-06",
+          "event": "A Reddit guide recommended Context Mode to readers hitting Claude’s usage limits, showing how users introduced it to peers with the same problem.",
+          "source_url": "https://www.reddit.com/r/promptingmagic/comments/1tyrh1q/you_are_wasting_most_of_your_claude_context/"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Version 2.0 shipped after the October surge and published fresh tests showing how much text it kept out of the assistant’s working memory.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.0"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Version 2.2.11 fixed how scripts received tool output. The release arrived several days into the latest run on Trending.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.11"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "GitNova recorded a fifth consecutive day on the daily JavaScript Trending list, confirming that the renewed attention had lasted several days.",
+          "source_url": "https://gitnova.dev/en/r/mksglu/context-mode"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/mksglu/context-mode",
+        "https://contextmode.ai/open-source/stats"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "cloudflare",
+        "name": "security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "license": "MIT",
+        "stars": 84462,
+        "forks": 5795,
+        "stars_in_period": 453,
+        "period": "daily",
+        "built_by": [
+          "literally-dan",
+          "CooperSheroy",
+          "kennysarnoski-jarvis"
+        ],
+        "created_at": "2026-06-18T14:08:44Z",
+        "pushed_at": "2026-12-09T20:51:48Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fcloudflare%2Fsecurity-audit-skill\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "cloudflare/security-audit-skill",
+      "analyzed_at": "2026-12-11T12:33:51.337164225Z",
+      "why_popular": [
+        "Cloudflare, a company that helps keep websites fast and secure, gave the project credibility by publishing something it had used internally. The company said the skill started as a way to find security bugs in one project and became the basis for a system that checks many projects.",
+        "The skill gives teams a reason to try an AI security review with the coding assistant they already use. It asks a separate reviewer to check each potential issue against the source code and gives developers evidence and suggested fixes, which helps them decide what to investigate.",
+        "Interest kept growing after the September discussion. An independent review recorded 17,270 GitHub stars on 2026-09-20 and 68,678 on 2026-11-10, with no new code in the main version during that period. Later coverage gave developers more ways to discover it, though the evidence cannot identify which mentions drove that growth.",
+        "Cloudflare’s 2026-12-09 update is the clearest recent reason for renewed attention. It added automated checks for individual code changes and made repeat audits focus on files that had changed, making regular use more practical. A tracking archive shows the project had already appeared on GitHub Trending on 25 of the 30 days through 2026-12-08, so the release arrived amid sustained attention. Its effect on the daily ranking cannot be isolated.",
+        "On 2026-12-11, GitHub Trending showed 453 stars that day. The supplied snapshot recorded 84,462 total stars and 5,795 forks, slightly above the Trending page’s 84,414 stars and 5,787 forks. Stars measure bookmarks or expressions of interest, and forks count copies made on GitHub. Public active-use figures could not be verified."
+      ],
+      "problem": "Reviewing an entire software project for security flaws takes time, and each new code change can introduce more. AI coding assistants can help read the code, but an unsupported finding can send developers chasing a problem that does not exist.",
+      "solution": "security-audit-skill gives an AI coding assistant a repeatable way to review a whole software project or check a proposed change. A separate reviewer checks each suspected flaw against the code, and the tool produces a report for developers and a file other software can read, with likely impact, suggested fixes, and findings that still need confirmation.",
+      "target_users": "Software developers and application security teams reviewing code they maintain, investigating suspected weaknesses, or checking proposed changes before they are accepted.",
+      "launch_channel": "Cloudflare company blog",
+      "launch_url": "https://blog.cloudflare.com/build-your-own-vulnerability-harness/",
+      "launch_date": "2026-06-18",
+      "how_it_spread": "The earliest substantial public discussion I found was on Hacker News, a technology discussion site, where readers traded experiences about cost and the size of reviews. Independent write-ups and later Reddit posts carried it to people looking for developer tools. The public record leaves a gap between the June announcement and the first recorded September Trending appearance.",
+      "timeline": [
+        {
+          "date": "2026-06-18",
+          "event": "Cloudflare released the skill publicly. Dan Jones, Alexandra Godoi, and Grant Bourzikas described how it grew from an internal tool for reviewing one project.",
+          "source_url": "https://blog.cloudflare.com/build-your-own-vulnerability-harness/"
+        },
+        {
+          "date": "2026-09-16",
+          "event": "A tracking archive first recorded the project on GitHub’s Trending list, putting it in front of developers browsing popular code projects.",
+          "source_url": "https://trend.ondo.sh/github/r/cloudflare--security-audit-skill/en.html"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "A Hacker News link drew 213 points and 38 comments, with readers discussing review costs and sharing experiences from their own code.",
+          "source_url": "https://news.ycombinator.com/item?id=49736466"
+        },
+        {
+          "date": "2026-09-18",
+          "event": "The project reached first place on GitHub’s daily Trending list in the tracking archive, giving it prominent placement.",
+          "source_url": "https://trend.ondo.sh/github/r/cloudflare--security-audit-skill/en.html"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Dan Jones announced an overhaul that made repeat audits and checks on individual code changes practical for routine use.",
+          "source_url": "https://blog.cloudflare.com/new-security-audit-skill/"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "Rig Labs, an independent developer tools blog, covered the update and explained who could use it and what an audit might cost.",
+          "source_url": "https://riglabs.ai/blog/cloudflare-security-audit-skill/"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "The repository appeared near the top of GitHub’s daily Trending list, confirming fresh attention after the update.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/cloudflare/security-audit-skill",
+        "https://andrew.ooo/posts/cloudflare-security-audit-skill-review-agent-vulnerability-hunting/",
+        "https://www.reddit.com/r/BestGitHubRepos/comments/1x0l8x4/securityaudit_a_codingagent_skill_that_turns_your/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "langbot-app",
+        "name": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": 22618,
+        "forks": 2149,
+        "stars_in_period": 1555,
+        "period": "daily",
+        "built_by": [
+          "RockChinQ",
+          "huanghuoguoguo",
+          "multica-agent",
+          "claude",
+          "dadachann"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "langbot-app/LangBot",
+      "analyzed_at": "2026-12-09T12:34:12.982421384Z",
+      "why_popular": [
+        "QChatGPT gave people an early way to try ChatGPT inside QQ, a Chinese messaging app, including in group chats. Public troubleshooting appeared within days of the repository’s creation, and an April 2023 setup video on Bilibili, a Chinese video-sharing site, drew about 40,000 views. That shows people were seeking help getting the bot running.",
+        "Support for DeepSeek, a Chinese AI model developer, gave people another reason to discover the project. DeepSeek listed LangBot in its official directory of compatible tools, giving developers looking for a way to use its models in chat apps a direct route to LangBot. A developer-community roundup reported 3,545 new stars in February 2025, when the integration was already being noticed. The figures show growth during that period, but how many stars the listing brought in is unknown.",
+        "LangBot stayed useful as teams moved from experimenting with chatbots to deploying them. A team that has already built an assistant in Dify, a tool for creating AI apps, can keep its existing logic and make it available in several messaging apps. A browser dashboard also gives operators one place to manage bots, review activity, and spot failures.",
+        "The December 4 release is the strongest candidate for renewed interest. Its visual editor and scheduling features let people build automations such as welcome messages and reminders without writing a software extension. GitNova counted 168 new stars on December 6, up from 12 to 26 per day over the preceding six days. The increase was already visible before the December 8 patch, the team’s blog announcement, and a small Reddit discussion. The available evidence does not establish what prompted the first wave of stars.",
+        "On December 9, the supplied GitHub Trending snapshot showed 282 stars gained in the daily listing, 20,288 total stars, and 1,924 forks. A star is a bookmark or signal of interest, and a fork is a copy of the code repository. These figures measure attention and copying activity. Reliable public counts of active users or live deployments were not established."
+      ],
+      "problem": "Teams want AI assistants to answer questions and perform routine tasks in the chat apps people already use. Each app handles messages differently, so teams can end up rebuilding the same connections and managing each bot separately.",
+      "solution": "LangBot connects AI models and existing assistants to messaging apps such as Slack and WeChat through one dashboard. Teams can reuse the same bot behavior across apps, so an assistant can answer from shared documents or carry out a routine task wherever people message it.",
+      "target_users": "Developers, support teams, and community administrators who want to run AI assistants for customer questions, internal help, or group moderation across messaging apps.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Early users shared setup notes on Chinese developer blogs and helped each other in GitHub discussions. The project later reached people browsing AI tools through DeepSeek’s compatibility directory and Product Hunt, a site for discovering new products. The original launch announcement remains unverified, and the public record does not show how much traffic came from each channel.",
+      "timeline": [
+        {
+          "date": "2022-12-07",
+          "event": "Developer RockChinQ began the GitHub project as QChatGPT, bringing ChatGPT replies into private and group conversations on QQ.",
+          "source_url": "https://www.youtube.com/watch?v=JdmMIVacJEU"
+        },
+        {
+          "date": "2022-12-12",
+          "event": "A user reported trouble with the QChatGPT installer, documenting an early attempt to run the bot.",
+          "source_url": "https://github.com/RockChinQ/qcg-installer/issues/2"
+        },
+        {
+          "date": "2023-04-26",
+          "event": "A Bilibili creator published a QChatGPT setup video, giving viewers a practical way to try the bot in their own chats.",
+          "source_url": "https://www.bilibili.com/video/BV1uT411H7BS/"
+        },
+        {
+          "date": "2024-11-17",
+          "event": "RockChinQ renamed QChatGPT to LangBot as its scope broadened and introduced a browser dashboard for managing settings and extensions.",
+          "source_url": "https://github.com/langbot-app/LangBot/discussions/922"
+        },
+        {
+          "date": "2025-06-17",
+          "event": "LangBot appeared on Product Hunt, introducing the renamed project to people browsing new software.",
+          "source_url": "https://www.producthunt.com/products/langbot/launches/langbot"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "The LangBot team released a visual editor for arranging automated steps and added scheduled tasks, making more bot behavior configurable without code.",
+          "source_url": "https://langbot.app/en/changelog/v4.12.0"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "GitNova recorded 168 new stars, the highest daily count in its 30-day history at the time.",
+          "source_url": "https://gitnova.dev/en/r/langbot-app/LangBot"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "LangBot reached ninth on GitHub’s daily list for Python projects, giving it a prominent spot for developers browsing trending code.",
+          "source_url": "https://wangcansunking.github.io/ai-daily/2026-12-09/github-langbot-2026-12-09/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/langbot-app/LangBot",
+        "https://langbot.app/docs/en/insight/features/",
+        "https://www.cnblogs.com/stanmao",
+        "https://github.com/langbot-app/LangBot/discussions/320",
+        "https://github.com/deepseek-ai/awesome-deepseek-integration",
+        "https://open.itc.cn/github/collection/detail?collectionId=01JNJ1XGZR2NFX9PZGF08KV1FT",
+        "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1",
+        "https://langbot.app/zh/blog/langbot-v412-workflows",
+        "https://www.reddit.com/r/BestGitHubRepos/comments/1yfug4k/langbot_productiongrade_platform_for_building/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "koala73",
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "homepage": "https://www.worldmonitor.app",
+        "license": "AGPL-3.0",
+        "stars": 92645,
+        "forks": 14518,
+        "stars_in_period": 673,
+        "period": "daily",
+        "built_by": [
+          "koala73",
+          "devin-ai-integration",
+          "claude",
+          "cursoragent",
+          "SebastienMelki"
+        ],
+        "created_at": "2026-01-08T17:26:06Z",
+        "pushed_at": "2026-12-11T12:13:53Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fkoala73%2Fworldmonitor\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "koala73/worldmonitor",
+      "analyzed_at": "2026-12-11T12:35:25.795970426Z",
+      "why_popular": [
+        "Elie Habib, a software engineer and co-founder of the music streaming service Anghami, built World Monitor because he was juggling dozens of browser tabs to make sense of world events. His launch post showed readers how to see news and live data together, then gave them a link to try it. The LinkedIn post drew 110 comments, although its share of early site traffic is unknown.",
+        "The February 28 escalation around Iran gave people an immediate reason to use the dashboard. Habib told Entrepreneur Middle East, a business publication, that the site drew 490,000 visitors on a single day during the strikes. He also said he added airport cancellation reports and embassy advisories during the escalation, giving readers practical information alongside the headlines. The visitor figure is Habib’s account of website traffic.",
+        "Publishing the source code gave developers something they could adapt. The Atlantic, a general-interest magazine, reported in March that contributors had translated the project into more than 20 languages, widening access. The December 11 snapshot recorded 14,518 forks, which are copies of the code repository and show how often people chose to copy it. How many of those copies are actively used is unknown.",
+        "The project has found uses beyond the original browser dashboard. Developers can pull its data directly into their own software, and AI assistants can request live information through a standard connection. These options give developers more reasons to return to the project, though their contribution to star growth is unmeasured.",
+        "GitHub’s daily Trending page listed World Monitor fourth on December 11 and displayed 673 stars for the day. The supplied snapshot recorded 92,645 total stars. A star is a bookmark or signal of interest on GitHub, so these figures measure attention to the code repository. The December 7 release is a plausible contributor, but its notes mainly describe fixes, and the available evidence does not establish a release, viral post, or news event as the trigger for the current rise."
+      ],
+      "problem": "When a crisis unfolds, people have to jump between news sites, maps, market screens, and specialist trackers. It takes time to work out what changed and whether developments reported by separate sources might be connected.",
+      "solution": "World Monitor brings public news and live data about conflicts, shipping, markets, and other global events into an interactive map and dashboard. Readers can focus on a region, turn different categories of information on and off, and scan AI-generated news briefs to see what is happening and what else is changing nearby.",
+      "target_users": "News readers, journalists, and geopolitical or market researchers can use it to follow fast-moving events and their wider effects. Developers can also bring the underlying data into their own tools.",
+      "launch_channel": "LinkedIn, with a same-day post on X reported by Habib",
+      "launch_url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7416115762291101697/",
+      "launch_date": "2026-01-11",
+      "how_it_spread": "Early readers reshared Habib’s demonstration on LinkedIn, and he recalls also posting on X, the public social network formerly called Twitter. Coverage of the Iran war brought the dashboard to a wider audience, while repeated appearances on GitHub Trending kept it visible to developers. The public record leaves the first large referral source and the prompt for the July surge unclear.",
+      "timeline": [
+        {
+          "date": "2026-01-08",
+          "event": "Habib created the repository on GitHub, the site where developers share and collaborate on software. His public announcement followed three days later.",
+          "source_url": "https://repodispatch.online/en/dispatches/043-koala73-worldmonitor/"
+        },
+        {
+          "date": "2026-01-12",
+          "event": "Telecomhall, a telecommunications community, reshared Habib’s launch demonstration on LinkedIn, an early example of the dashboard reaching readers through someone else’s post.",
+          "source_url": "https://www.linkedin.com/posts/telecomhall_dataviz-world-monitor-one-dashboard-20-activity-7416464991727550465-pveL"
+        },
+        {
+          "date": "2026-02-23",
+          "event": "Habib reported passing 10,000 GitHub stars and invited readers to contribute, showing substantial developer interest before the escalation around Iran.",
+          "source_url": "https://www.linkedin.com/posts/eliashabib_worldmonitor-activity-7431644947482693632-HPNk"
+        },
+        {
+          "date": "2026-02-28",
+          "event": "U.S. and Israeli strikes on Iran drove demand for live updates. Habib reported a traffic spike and expanded the dashboard’s regional coverage.",
+          "source_url": "https://mena.entrepreneur.com/business-news/how-elie-habib-built-world-monitor-to-track-global-events-in-real-time"
+        },
+        {
+          "date": "2026-03-05",
+          "event": "Wired, a technology magazine, profiled Habib and the dashboard, bringing the project to readers outside the communities where it first circulated.",
+          "source_url": "https://www.wired.com/story/world-monitor-elie-habib/"
+        },
+        {
+          "date": "2026-07-26",
+          "event": "World Monitor ended its strongest recorded week with 12,819 additional stars, seven months after launch.",
+          "source_url": "https://awesomerepos.com/koala73/worldmonitor"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Version 2.11.11 shipped fixes to the map and AI answers, showing active maintenance four days before the daily Trending snapshot.",
+          "source_url": "https://github.com/koala73/worldmonitor/releases"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "World Monitor appeared fourth on GitHub’s daily Trending list, returning to a prominent spot after earlier appearances.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/koala73/worldmonitor",
+        "https://www.worldmonitor.app/docs/mcp-overview",
+        "https://www.theatlantic.com/technology/2026/03/world-monitor-situation-meme/686389/?utm_source=apple_news",
+        "https://www.star-history.com/koala73/worldmonitor/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "KKKKhazix",
+        "name": "khazix-skills",
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex \u0026 40+ agents",
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "llm",
+          "skills",
+          "vibe-coding"
+        ],
+        "license": "MIT",
+        "stars": 23335,
+        "forks": 2446,
+        "stars_in_period": 175,
+        "period": "daily",
+        "built_by": [
+          "KKKKhazix",
+          "claude",
+          "0xbillw",
+          "TZPlus",
+          "GGjobs"
+        ],
+        "created_at": "2026-04-06T07:37:02Z",
+        "pushed_at": "2026-12-09T21:52:01Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FKKKKhazix%2Fkhazix-skills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "KKKKhazix/khazix-skills",
+      "analyzed_at": "2026-12-11T12:34:03.722299672Z",
+      "why_popular": [
+        "Khazix shared workflows he says he already used in his own projects. That gave early readers concrete reasons to try the collection. One independent tutorial showed how its Neat Freak skill updates project documentation and saved instructions after a coding session so the next session has current information.",
+        "The collection uses Agent Skills, a shared format for packaging instructions and supporting files. People can install individual skills in tools they already use, including Claude Code and Codex, two AI programming assistants. Third-party catalogs gave the collection another way to reach people looking for add-ons.",
+        "The strongest candidate for the current bump is the December 9 release of Agent Cast and Khazix’s December 10 write-up. The feature lets someone ask their usual AI assistant to bring in another tool for a second opinion or code review without switching windows and copying the work over. Chinese AI news roundups picked up the write-up, though the available data cannot show how many stars it drove.",
+        "The December 11 GitHub Trending snapshot shows 175 stars gained and 23,335 total. A tracker recorded a gain of 15 on December 6, so the latest snapshot shows a marked pickup on top of months of accumulated interest. Stars are bookmarks or signals of interest. The 2,446 forks count copies made on GitHub. Neither measures active use."
+      ],
+      "problem": "People who use AI assistants for recurring work often have to explain the same process each time. Getting a second AI assistant to weigh in can also mean switching tools and copying project context by hand.",
+      "solution": "Khazix Skills is a collection of reusable instructions and scripts that AI assistants can load to carry out recurring tasks. Its seven skills cover work such as turning a rough idea into a task with clear completion criteria, keeping project documentation up to date, and asking a second assistant to review a change.",
+      "target_users": "Developers who use AI programming assistants and researchers or writers who use AI tools that can read files, run scripts, or browse the web.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Khazix, a Chinese-language AI writer, shared individual workflows with readers of his WeChat publishing channel. Independent video tutorials and directories for AI add-ons later gave people other ways to discover the collection. The original launch announcement and the source of the first wave of attention remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-04-06",
+          "event": "Khazix’s GitHub repository was created, the earliest verified project milestone. The date of the first public announcement remains unknown.",
+          "source_url": "https://www.star-history.com/kkkkhazix/khazix-skills/"
+        },
+        {
+          "date": "2026-07-21",
+          "event": "Independent creator Alex Hitt posted a YouTube walkthrough showing how Neat Freak keeps documentation and saved instructions current between coding sessions.",
+          "source_url": "https://www.youtube.com/watch?v=hYZ58duAa6g"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "The CorpusIQ catalog documented about 15,100 reported installations across nine indexed skills.sh listings, an early measure of distribution through an add-on directory.",
+          "source_url": "https://docs.corpusiq.io/docs/hermes/skills/catalog/khazix-skills-setup"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Khazix added Agent Cast to the collection and shipped Windows compatibility fixes the same day, widening access to collaboration between AI assistants.",
+          "source_url": "https://github.com/KKKKhazix/khazix-skills/releases"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "Khazix demonstrated Agent Cast on WeChat, a Chinese messaging and publishing platform, giving readers a concrete example of one assistant delegating to another.",
+          "source_url": "https://jbksy.cn/ai/h0vjq2ogi3wrfrya4jbqn58gp"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/KKKKhazix/khazix-skills",
+        "https://www.repocharts.com/clash/khazix-skills-vs-cinematic-skill/",
+        "https://aipick.news/topics/open-source",
+        "https://ppaiagent.com/resources/khazix-skills"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "hindsightai",
+        "name": "hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "stars": 70250,
+        "forks": 8563,
+        "stars_in_period": 1288,
+        "period": "daily",
+        "built_by": [
+          "nicoloboschi",
+          "benfrank241",
+          "cdbartholomew",
+          "claude",
+          "r266-tech"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "hindsightai/hindsight",
+      "analyzed_at": "2026-12-09T12:31:39.82720777Z",
+      "why_popular": [
+        "At launch, Hindsight gave developers a concrete result to evaluate. Its authors reported 91.4% accuracy on LongMemEval, a test of whether an AI assistant can answer questions using information from earlier conversations. VentureBeat, a technology news outlet, covered the result on launch day, and developers shared it in several Reddit forums.",
+        "Add-ons for OpenClaw, an AI assistant that can carry out tasks, and Claude Code, an AI tool for writing software, made it possible to try Hindsight with tools people already used. By 2026-06-11, the project reported one million downloads of its Python package, including 763,365 in the previous 30 days. That measures how often the package was downloaded. Automated and repeat downloads can count too.",
+        "The project gave teams more ways to adopt it as it matured. Version 1.0 promised a stable interface for software built on top of it, and the company reported more than 30,000 users of its hosted service in October, with no active-user breakdown. A team at Thoughtworks, a software consultancy, also tried it in a prototype and described the experience in its guide to emerging tools.",
+        "The December surge is measurable, but its trigger is unclear. The supplied 2026-12-09 snapshot shows 1,563 stars that day, 66,954 total stars and 7,886 forks. Stars are bookmarks or signs of interest, while forks are copies of the repository. A separate tracker counted 1,476 new stars between its December 8 and 9 snapshots, up from 130 in the preceding interval. The company rename and repository move renewed publicity a week earlier, but the available evidence does not tie them to the surge. The GitHub Trending snapshot checked for this report did not show Hindsight, so its exact daily placement remains unverified."
+      ],
+      "problem": "AI assistants that work across multiple sessions can forget a user's preferences, earlier decisions, or fixes they already tried. People have to repeat themselves, and the assistant can make the same mistakes again.",
+      "solution": "Hindsight gives AI assistants a memory they can use across sessions. It extracts useful facts and experiences from past interactions, updates its summaries as new evidence arrives, and retrieves relevant details when the assistant needs them. A coding assistant can use it to remember a project convention or an earlier fix when a developer starts a new session.",
+      "target_users": "Developers building AI assistants for recurring work, such as customer support, and software teams that want coding tools to remember project decisions across sessions.",
+      "launch_channel": "Vectorize company blog",
+      "launch_url": "https://hindsight.ai/blog/introducing-hindsight-agent-memory-that-works-like-human-memory",
+      "launch_date": "2025-12-16",
+      "how_it_spread": "The launch reached technology readers through press coverage and developers through programming and AI forums. A short demo broadened that exposure, and later add-ons gave communities such as OpenClaw a reason to discuss Hindsight in their own forums. No single referral source could be verified as the main driver of star growth.",
+      "timeline": [
+        {
+          "date": "2025-10-30",
+          "event": "Vectorize's Hindsight repository was created, establishing the software's development history before the public announcement.",
+          "source_url": "https://agentdataco.com/repo/hindsightai/hindsight"
+        },
+        {
+          "date": "2025-12-04",
+          "event": "GitHub records an early software release, version 0.0.16, before the company announced the project.",
+          "source_url": "https://github.com/hindsightai/hindsight/releases/tag/v0.0.16"
+        },
+        {
+          "date": "2025-12-14",
+          "event": "Vectorize's research team and collaborators from Virginia Tech and The Washington Post submitted a paper detailing the design and how they tested it.",
+          "source_url": "https://arxiv.org/abs/2512.12818"
+        },
+        {
+          "date": "2025-12-16",
+          "event": "Chris Latimer announced Hindsight for Vectorize, the AI software company behind it. VentureBeat covered the release the same day.",
+          "source_url": "https://venturebeat.com/ai/with-91-accuracy-open-source-hindsight-agentic-memory-provides-20-20-vision"
+        },
+        {
+          "date": "2026-01-29",
+          "event": "Vectorize posted a one-minute YouTube demo that drew about 291,000 views, showing substantial exposure beyond the code repository.",
+          "source_url": "https://www.youtube.com/watch?v=yLYv7rPDINg"
+        },
+        {
+          "date": "2026-03-06",
+          "event": "Vectorize published an OpenClaw guide showing users how to have past conversations recalled automatically.",
+          "source_url": "https://hindsight.ai/oss/blog/2026/03/06/adding-memory-to-openclaw-with-hindsight"
+        },
+        {
+          "date": "2026-10-15",
+          "event": "Hindsight reported 50,000 GitHub stars and 288 contributors, showing both broad interest and participation in building the project.",
+          "source_url": "https://hindsight.ai/oss/blog/2026/10/15/hindsight-50k-stars"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks published its assessment, giving engineering teams an outside account of using Hindsight to remember individual users across sessions.",
+          "source_url": "https://www.thoughtworks.com/en-au/radar/languages-and-frameworks/hindsight"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Vectorize renamed itself Hindsight AI and moved the repository, carrying over its existing stars and redirecting old links.",
+          "source_url": "https://hindsight.ai/blog/vectorize-is-now-hindsight-ai"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Daily tracking showed a sharp jump in stars after several days of slower growth, confirming a fresh burst of attention.",
+          "source_url": "https://makerrelay.com/trending/topic/memory?rank=movers\u0026window=today"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/hindsightai/hindsight",
+        "https://github.com/trending",
+        "https://www.reddit.com/r/Python/comments/1po3kev/hindsight_python_oss_memory_for_ai_agents_sota/",
+        "https://www.reddit.com/r/openclaw/comments/1s607qe/what_do_you_use_for_memory/",
+        "https://hindsight.ai/oss/blog/2026/06/11/one-million-downloads",
+        "https://hindsight.ai/oss/blog/2026/10/13/memlake"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "forcedotcom",
+        "name": "sf-skills",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "stars": 1441,
+        "forks": 497,
+        "stars_in_period": 213,
+        "period": "daily",
+        "built_by": [
+          "svc-idee-bot",
+          "actions-user",
+          "hsinghbisht-sfdc",
+          "k-j-kim",
+          "gbockus-sf"
+        ],
+        "created_at": "2025-11-07T17:10:54Z",
+        "pushed_at": "2026-12-11T09:25:39Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fforcedotcom%2Fsf-skills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "forcedotcom/sf-skills",
+      "analyzed_at": "2026-12-11T12:29:24.542986997Z",
+      "why_popular": [
+        "Salesforce, which makes the business software these developers build on, gave the library a built-in audience. Its own AI coding assistant, Agentforce Vibes, installs and updates the skills automatically, so developers can encounter them without searching GitHub.",
+        "The library reaches developers who already use other AI coding assistants. Its standalone skills follow a shared format supported by tools such as Claude Code, Codex, and Cursor, so teams can add Salesforce-specific guidance without switching editors or assistants.",
+        "Salesforce kept giving developers new reasons to revisit the library. It demonstrated how the skills could build a mobile app that syncs inventory with Salesforce, and later releases expanded the workflows for building, testing, and publishing apps.",
+        "The December 11 snapshot recorded 1,441 GitHub stars, including 213 reported for the day, and 497 forks. Stars are bookmarks or signs of interest, while forks are copies of the repository. Neither measures active use. An independent tracker recorded a December 9 release just before the repository reached fourth on December 10, but the available evidence does not establish what drove the spike."
+      ],
+      "problem": "Developers building apps or automating work on Salesforce have to follow rules specific to how the platform stores data, runs code, and publishes changes. A general-purpose AI coding assistant can produce plausible code and still miss those rules, leaving the developer to supply context and fix the result.",
+      "solution": "sf-skills gives AI coding assistants reusable Salesforce instructions, reference material, and scripts. For example, when a developer describes a business process they want to automate, the assistant can follow Salesforce-specific steps to build it. Optional add-ons bundle those instructions with tools for testing and publishing changes.",
+      "target_users": "Salesforce developers and administrators who use AI coding assistants to build apps, automate business processes, or test and publish changes to their organization’s Salesforce environment.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Salesforce maintained the library under its forcedotcom GitHub account. The separate community project maintained by Jag Valaiyapathy directed contributors to Salesforce’s earlier afv-library address, and a Reddit commenter later pointed readers to sf-skills. The first public announcement, individual founder, and earliest discussion could not be established.",
+      "timeline": [
+        {
+          "date": "2025-11-07",
+          "event": "Salesforce’s repository was created on GitHub, a site for sharing code. Its first public introduction remains unverified.",
+          "source_url": "https://github.com/forcedotcom/sf-skills"
+        },
+        {
+          "date": "2026-06-20",
+          "event": "The Cloud Developer YouTube channel posted a hands-on demo, giving developers outside Salesforce’s own channels a way to see the skills in action.",
+          "source_url": "https://www.youtube.com/watch?v=H0svTDOtNL8"
+        },
+        {
+          "date": "2026-10-23",
+          "event": "Salesforce shipped version 2.5.0 of its development add-ons, packaging more of the app-building workflow for supported AI coding assistants.",
+          "source_url": "https://github.com/forcedotcom/sf-skills/releases"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Version 1.74.0 appeared two days before a GitHub discovery community on Reddit featured the repository. The post records attention during the spike.",
+          "source_url": "https://www.reddit.com/r/BestGitHubRepos/comments/1yi8p7v/sfskills_salesforces_curated_collection_of_agent/"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "An independent tracker recorded fourth place on GitHub’s daily Trending list, the repository’s first appearance since the tracker began recording in June.",
+          "source_url": "https://trend.ondo.sh/github/r/forcedotcom--sf-skills/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://help.salesforce.com/s/articleView?id=release-notes.rn_skills.htm\u0026language=en_US\u0026release=264\u0026type=5",
+        "https://developer.salesforce.com/blogs/2026/07/build-native-mobile-apps-within-minutes-using-agent-skills",
+        "https://github.com/Jaganpro/sf-skills/blob/main/CONTRIBUTING.md",
+        "https://www.reddit.com/r/salesforce/comments/1s984p3/claude_skills_for_apex/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "MiniMax-AI",
+        "name": "minimax-code",
+        "url": "https://github.com/MiniMax-AI/minimax-code",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "topics": [
+          "coding-agents",
+          "harness",
+          "minimax"
+        ],
+        "homepage": "https://code.minimax.cn/about",
+        "license": "MIT",
+        "stars": 3205,
+        "forks": 440,
+        "stars_in_period": 413,
+        "period": "daily",
+        "built_by": [
+          "hetaoBackend",
+          "SaladDay",
+          "yujiachen-y",
+          "1anZhang",
+          "zephyr-fallow"
+        ],
+        "created_at": "2026-06-01T12:39:40Z",
+        "pushed_at": "2026-12-11T12:24:00Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FMiniMax-AI%2Fminimax-code\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "MiniMax-AI/minimax-code",
+      "analyzed_at": "2026-12-11T12:31:34.799380038Z",
+      "why_popular": [
+        "MiniMax, an AI company that builds models and software around them, gave developers a concrete reason to pay attention when it opened the terminal tool’s source code. Developers could inspect how it decides which commands to run and when to ask permission, and the MIT license lets them reuse and modify that code.",
+        "The tool’s support for models from several providers and for automated code checks made it relevant beyond MiniMax’s own customers. Early discussion on Reddit, an online forum, highlighted that flexibility and carried the announcement into a community interested in running AI models on their own machines.",
+        "The December report gave developers a fresh reason to look at the project. Across 230 coding tasks using the same MiniMax model, the team reported similar scores to Claude Code, another AI coding assistant, while using 57% fewer tokens, the chunks of text a model processes and providers often use to calculate charges. A reader asked about the report’s methods on GitHub the following day, providing a direct example of the paper generating attention. The result comes from MiniMax’s own tests.",
+        "The report and a public update that made it easier to try Bunny, a feature for coordinating several tasks from one session, arrived within days of the daily Trending appearance. GitHub Trending showed 413 stars that day, 3,195 total stars and 430 forks. The supplied snapshot also showed 413 daily stars, with slightly higher totals of 3,205 stars and 440 forks. Stars are bookmarks or signs of interest, and forks are copies of the repository. The figures establish a burst of attention, while its precise trigger and the number of active users remain unverified."
+      ],
+      "problem": "A coding task often means reading several project files, making changes, and running tests to see what broke. Developers using an AI assistant for longer jobs can spend time supervising each step while the model repeatedly processes earlier work, adding cost.",
+      "solution": "MiniMax Code is an open-source AI coding assistant that works from a developer’s terminal, the window where they type commands. It turns a request into actions such as reading project files, editing code, and running tests. Developers can review the resulting changes or use the same assistant to run automated checks.",
+      "target_users": "Software developers who want help fixing bugs, implementing changes, or reviewing code in existing projects, and engineering teams that want to add AI-assisted review to their automated checks.",
+      "launch_channel": "Reddit (r/MiniMax_AI), for the public open-source release",
+      "launch_url": "https://www.reddit.com/r/MiniMax_AI/comments/1wjrt98/we_just_open_sourced_the_minimax_code_cli_harness/",
+      "launch_date": "2026-09-18",
+      "how_it_spread": "The terminal tool belonged to a broader MiniMax product that was already available on desktop. After the source release, a separate Reddit community discussed it, and MiniMax’s product page gave visitors a direct route to the repository. The public record leaves gaps in the intervening star history and does not establish a viral referral or a partnership that drove growth.",
+      "timeline": [
+        {
+          "date": "2026-06-01",
+          "event": "MiniMax created the GitHub repository. The timestamp establishes when the repository existed, while the public source release has its own announcement.",
+          "source_url": "https://api.github.com/repos/MiniMax-AI/minimax-code"
+        },
+        {
+          "date": "2026-09-18",
+          "event": "MiniMax announced the open-source terminal release on Reddit, giving developers access to inspect and reuse the code.",
+          "source_url": "https://www.reddit.com/comments/1wjrt98.json"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "MiniMax posted a research report with a repository link, drawing attention to how the software around an AI model affects running costs.",
+          "source_url": "https://arxiv.org/abs/2612.13801"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "MiniMax made the Bunny preview directly accessible in public builds, making it easier to try coordinating multiple tasks from one terminal session.",
+          "source_url": "https://code.minimax.io/docs/changelog"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "GitHub featured the repository on its daily Trending page, confirming a concentrated burst of interest.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/MiniMax-AI/minimax-code",
+        "https://code.minimax.io/about",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1wjujri/minimax_code_is_now_open_source_maybe_m31_is_the/",
+        "https://github.com/MiniMax-AI/minimax-code/discussions/663"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "MervinPraison",
+        "name": "PraisonAI",
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agent-framework",
+          "ai-agent-sdk",
+          "ai-agents",
+          "ai-agents-sdk",
+          "aiagents",
+          "air-gapped",
+          "framework",
+          "llm",
+          "multi-agent",
+          "multi-agent-system",
+          "multi-agents",
+          "on-premise",
+          "openclaw",
+          "private-ai",
+          "python",
+          "regulated-industries",
+          "self-hosted"
+        ],
+        "homepage": "https://praison.ai",
+        "license": "MIT",
+        "stars": 9935,
+        "forks": 1696,
+        "stars_in_period": 24,
+        "period": "daily",
+        "built_by": [
+          "MervinPraison",
+          "praisonai-triage-agent",
+          "claude",
+          "github-actions",
+          "claude"
+        ],
+        "created_at": "2024-03-19T16:45:25Z",
+        "pushed_at": "2026-12-11T12:29:29Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FMervinPraison%2FPraisonAI\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "MervinPraison/PraisonAI",
+      "analyzed_at": "2026-12-11T12:31:41.94726015Z",
+      "why_popular": [
+        "The early draw was a short configuration file that described what several AI assistants should do together. Mervin Praison’s March 2024 video showed how that one file could work with AutoGen and CrewAI, two existing tools for coordinating AI assistants. The video had more than 25,000 views when indexed, giving the project a measurable audience without revealing how many viewers tried it.",
+        "Running AI on your own hardware gave people a reason to consider the project beyond its original setup shortcut. Support for Ollama, an app that runs AI models locally, lets developers run an assistant offline after downloading what it needs. That makes it practical to try on work involving sensitive data that must stay on the organization’s own computers.",
+        "Interest built before this appearance. Trendshift, a repository tracker, recorded 289 additional stars and 106 additional forks from 2026-09-15 through 2026-11-14. The 2026-12-11 snapshot showed 9,935 stars and 1,696 forks. Stars are bookmarks or signals of interest, and forks are copies of the code. The project also reports more than 2 million package downloads, a distribution count that can include repeat downloads and automated installs. These figures do not establish active use.",
+        "GitHub’s daily Trending snapshot on 2026-12-11 showed 24 stars gained that day. Three Python package releases on 2026-12-08 gave developers something new to try, but the available evidence does not tie those releases or any other specific event to the daily gain. The documented pattern is months of accumulating interest followed by a day of stronger activity."
+      ],
+      "problem": "When developers want AI assistants to share a job, they have to write code to assign tasks, pass results between steps, and connect external tools. Teams handling sensitive records also need a way to run those workflows without sending data to an outside service.",
+      "solution": "PraisonAI gives developers reusable Python components for building AI agents, assistants that can use tools and carry out tasks. An agent can work alone or hand results to another agent in a workflow. Developers can use a cloud AI service or run the workflow on their own machines, including offline once the required software and model are available.",
+      "target_users": "Python developers building assistants for tasks such as document review or internal support, and engineering teams that need to run those workflows on their own hardware because of privacy or data-handling rules.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "The earliest documented route was creator-led demos alongside a package that Python developers could download. The repository later pointed readers to Elon Musk’s social-media quote of a tutorial that used the Grok 3 AI model for customer support, giving that example a route beyond Praison’s own channels. The first independent discussion and the effect of the quote on adoption remain unverified.",
+      "timeline": [
+        {
+          "date": "2024-03-19",
+          "event": "Mervin Praison’s GitHub repository was created, the earliest dated project record found.",
+          "source_url": "https://githubrepo.cloud/repo/MervinPraison/PraisonAI"
+        },
+        {
+          "date": "2024-03-23",
+          "event": "The first recorded package release gave Python developers a way to download and try Praison’s software.",
+          "source_url": "https://pythie.dev/packages/praisonai"
+        },
+        {
+          "date": "2024-03-26",
+          "event": "Praison published a YouTube walkthrough showing how developers could describe a team of assistants in one file and run it.",
+          "source_url": "https://www.youtube.com/watch?v=Fn1lQjC0GO0"
+        },
+        {
+          "date": "2026-11-14",
+          "event": "Trendshift’s 61-day tracking window closed with gains in both stars and forks, documenting growth before the December Trending appearance.",
+          "source_url": "https://trendshift.io/repositories/9130"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Three versions reached the Python Package Index, the main download catalog for Python software, showing continued maintenance days before the Trending snapshot.",
+          "source_url": "https://pypi.org/project/PraisonAI/"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "The supplied daily GitHub Trending snapshot recorded PraisonAI’s appearance and a gain of 24 stars that day.",
+          "source_url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/MervinPraison/PraisonAI",
+        "https://gitpodium.com/repo/MervinPraison/PraisonAI/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "DietrichGebert",
+        "name": "ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "homepage": "https://ponytail.dev",
+        "license": "MIT",
+        "stars": 208862,
+        "forks": 12137,
+        "stars_in_period": 645,
+        "period": "daily",
+        "built_by": [
+          "DietrichGebert",
+          "claude",
+          "ousamabenyounes",
+          "Lakshya77089",
+          "dhedhialy"
+        ],
+        "created_at": "2026-06-12T00:52:37Z",
+        "pushed_at": "2026-12-11T01:04:04Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FDietrichGebert%2Fponytail\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "DietrichGebert/ponytail",
+      "analyzed_at": "2026-12-11T12:32:39.861937636Z",
+      "why_popular": [
+        "Dietrich Gebert gave developers a concrete example of what it means for an AI coding assistant to overbuild. In a project test, the assistant produced a 335-line date picker on its own. With Ponytail, it reused an existing input component and the browser’s built-in calendar in 10 lines. The example made the appeal easy to grasp and share.",
+        "Outside contributors added support for other AI coding assistants within days, including Codex and OpenCode. Developers could try the same rules in tools they already used, giving the project more ways to spread beyond its original audience.",
+        "The project kept giving developers reasons to revisit it. In the maintainers’ own 39-task comparison, version 5 generated 53% less code and cost 26% less to run. Version 5.3 also let users of Claude Code, an AI coding assistant, see task costs and test results as they worked. The comparison shows how the rules performed on the maintainers’ tasks.",
+        "GitHub’s daily Trending page showed 645 stars that day on 2026-12-11, alongside 208,827 total stars and 12,135 forks. Stars are bookmarks or signals of interest, while forks count copies of the repository. Active use remains unmeasured. An earlier tracker recorded 4,495 stars gained in the week through 2026-11-28, so December fits a pattern of sustained attention. The latest published release was on 2026-10-29, and the evidence leaves the immediate trigger for this appearance unclear."
+      ],
+      "problem": "An AI coding assistant can turn a small request into hundreds of lines of code or add a software library when the project already has what it needs. Developers then have more code to review, test, and maintain.",
+      "solution": "Ponytail gives AI coding assistants reusable instructions to inspect a project and look for existing code or built-in features before writing anything new. It tells the assistant to make the smallest change that meets the request while keeping safeguards and adding tests for risky logic.",
+      "target_users": "Software developers and teams that use AI assistants to edit code and want smaller, easier-to-review changes in projects they maintain.",
+      "launch_channel": "LinkedIn, a professional networking site",
+      "launch_url": "https://www.linkedin.com/posts/dietrich-gebert-b3a314a9_ever-met-a-senior-dev-whose-entire-personality-activity-7471201837359022080-EN0i",
+      "launch_date": "2026-06-12",
+      "how_it_spread": "Gebert’s earliest verified announcement paired the lazy senior developer joke with side-by-side test results. Developers shared the project on Hacker News, a technology discussion site, and GreenPT later offered the rules directly through its hosted AI service. The reach of the original announcement and the share of growth attributable to each channel remain unknown.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "Gebert created the GitHub repository, and contributors added support for more coding assistants the same day, widening who could try it.",
+          "source_url": "https://upd.dev/skills/DietrichGebert-ponytail/commits/branch/docs/caveman-faq/README.md"
+        },
+        {
+          "date": "2026-06-14",
+          "event": "An early Hacker News submission drew 98 points and 17 comments, documenting interest outside Gebert’s launch post.",
+          "source_url": "https://news.ycombinator.com/item?id=48527946"
+        },
+        {
+          "date": "2026-08-04",
+          "event": "GreenPT, a hosted AI provider and Ponytail’s first listed sponsor, built the rules into its service so customers could use them without installing the add-on.",
+          "source_url": "https://www.greenpt.com/blog/caveman-and-ponytail-on-the-greenpt-api"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "A developer published a hands-on write-up on DEV Community, a site for programmers, examining whether smaller generated code made their app better.",
+          "source_url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "GitHub featured Ponytail on its daily Trending list, exposing it to people browsing for projects gaining attention.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/DietrichGebert/ponytail",
+        "https://github.com/DietrichGebert/ponytail/releases",
+        "https://midorreal.com/project/dietrichgebert-ponytail"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "weave-os",
+        "name": "router",
+        "url": "https://github.com/weave-os/router",
+        "description": "Model router for agentic systems. Routes every prompt to the right model in \u003c50ms. Cut costs 40-70% with just an endpoint change.",
+        "language": "Go",
+        "topics": [
+          "agentic-coding",
+          "ai-gateway",
+          "anthropic",
+          "claude-code",
+          "codex",
+          "model-router",
+          "openai-compatible"
+        ],
+        "homepage": "https://weaveos.com/products/router",
+        "license": "Apache-2.0",
+        "stars": 5856,
+        "forks": 298,
+        "stars_in_period": 65,
+        "period": "daily",
+        "built_by": [
+          "steventohme",
+          "devin-ai-integration",
+          "aminsamir45",
+          "claude",
+          "weave-router"
+        ],
+        "created_at": "2026-04-27T17:56:27Z",
+        "pushed_at": "2026-12-11T07:55:36Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fweave-os%2Frouter\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "weave-os/router",
+      "analyzed_at": "2026-12-11T12:30:39.893607873Z",
+      "why_popular": [
+        "Weave’s launch pitch addressed a cost problem familiar to developers using AI coding assistants. Reading a file and diagnosing a stubborn bug can happen in the same session, yet both can incur premium model rates. Weave offered a way to send routine requests to cheaper models while keeping more capable models available for difficult work. The first source of broad attention remains unclear.",
+        "The 2.0 release gave developers numbers they could scrutinize. In two standardized coding tests run by Weave, routing cut the cost per attempt by 48% and 54% against OpenAI’s GPT-6 Astra model. With up to two attempts per task, it solved one more task on one test and five fewer on the other. Those results made the cost and performance trade-off concrete, though actual savings depend on the workload.",
+        "Weave made the router easier to try by providing an installer for existing coding assistants, including Claude Code and Codex. Developers can keep using the coding tool they already know and choose whether Weave runs the router for them or they run it themselves. That lowers the barrier to trying it, though public usage figures were unavailable.",
+        "The December 11 snapshot records 65 stars for the day, 5,856 total stars and 298 forks. Stars are bookmarks or expressions of interest, and forks are copies of the code. Neither measures active use. The project had already returned to a daily Trending list on December 4, and coverage on December 9 gave readers another chance to discover it. The available evidence does not establish what drove the December 11 gain."
+      ],
+      "problem": "An AI coding assistant may read files, make routine edits and diagnose tricky bugs in a single session. Sending every request to an expensive model raises the bill, while choosing a cheaper model for the whole session can leave it struggling with harder work.",
+      "solution": "Weave Router sits between an AI coding assistant or application and the AI models it can use. It estimates how difficult each request is and sends it to a suitable model, so routine work can cost less while harder requests can still reach a more capable model.",
+      "target_users": "Software developers and engineering teams that use AI coding assistants frequently, as well as application developers who want to manage AI costs across requests of varying difficulty.",
+      "launch_channel": "Weave company blog",
+      "launch_url": "https://weaveos.com/blog/introducing-weave-router-right-sizing-inference-for-production-agentic-workloads",
+      "launch_date": "2026-05-20",
+      "how_it_spread": "Weave, a company that helps software teams measure engineering work and AI spending, introduced the router on its blog. GitHub’s Trending list was already surfacing it by late August, before the 2.0 campaign brought it to product discovery and developer discussion sites. The records leave the source of the August surge unresolved and do not tie it to funding or a partnership.",
+      "timeline": [
+        {
+          "date": "2026-04-27",
+          "event": "Weave’s GitHub repository was created, the earliest dated record in the supplied metadata.",
+          "source_url": "https://github.com/weave-os/router"
+        },
+        {
+          "date": "2026-05-20",
+          "event": "Weave co-founder and technical chief Andrew Churchill announced that the router was live and its code was available.",
+          "source_url": "https://weaveos.com/blog/introducing-weave-router-right-sizing-inference-for-production-agentic-workloads"
+        },
+        {
+          "date": "2026-07-28",
+          "event": "Weave announced $13.5 million in company funding led by investment firm Standard Capital and presented the router as part of its AI spending strategy.",
+          "source_url": "https://weaveos.com/blog/weave-raises-13.5m-series-a-to-build-engineering-and-token-intelligence"
+        },
+        {
+          "date": "2026-08-28",
+          "event": "Trendshift, a GitHub activity tracker, recorded the router reaching third on GitHub Trending, documenting visibility ahead of the September release.",
+          "source_url": "https://trendshift.io/repositories/34732"
+        },
+        {
+          "date": "2026-09-09",
+          "event": "Churchill announced version 2.0, which could switch back to a stronger model when cheaper ones struggled, and published cost and performance tests.",
+          "source_url": "https://weaveos.com/blog/introducing-weave-router-2-0"
+        },
+        {
+          "date": "2026-09-16",
+          "event": "Version 2.0 reportedly topped the daily leaderboard on Product Hunt, a site where people discover and vote on new tech products.",
+          "source_url": "https://occcy.com/weave-router-launch-december-2026/"
+        },
+        {
+          "date": "2026-09-30",
+          "event": "A GitHub Trending archive records 5,311 stars by month-end, up 2,025 in September after a gain of 2,375 in August.",
+          "source_url": "https://githubtrending.today/repo/weave-os/router/"
+        },
+        {
+          "date": "2026-10-01",
+          "event": "A version 2.0 showcase on Hacker News, a technology discussion site, drew at least 115 voting points according to a tracker.",
+          "source_url": "https://ageshio.dev/repo/weave-os/router/"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "The project reached second on the daily Trending list for Go, the programming language it is written in.",
+          "source_url": "https://githubtrending.today/repo/weave-os/router/"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Technology publication occcy revisited September’s 2.0 release, bringing the project fresh coverage two days before the supplied Trending snapshot.",
+          "source_url": "https://occcy.com/weave-router-launch-december-2026/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://weaveos.com/products/router",
+        "https://github.com/weave-os/router/blob/main/install/README.md",
+        "https://www.hnshowcase.com/post/49911500/open-source-model-routing-for-coding-agents-at-astra-level-p"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "PathOfBuildingCommunity",
+        "name": "PathOfBuilding-PoE2",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "description": "",
+        "language": "Lua",
+        "stars": 2033,
+        "forks": 566,
+        "stars_in_period": 12,
+        "period": "daily",
+        "built_by": [
+          "Wires77",
+          "LocalIdentity",
+          "ppoelzl",
+          "Blitz54",
+          "github-actions"
+        ],
+        "created_at": "2024-12-02T13:05:35Z",
+        "pushed_at": "2026-12-11T12:29:47Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FPathOfBuildingCommunity%2FPathOfBuilding-PoE2\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "analyzed_at": "2026-12-11T12:32:46.61560806Z",
+      "why_popular": [
+        "The sequel inherited an audience from the original Path of Building. LocalIdentity had helped maintain the community edition of that planner and led the sequel’s public release. Players who already used it to work out how their characters would perform had a familiar tool to look for as soon as they moved to the new game.",
+        "Players quickly showed each other what the planner could do. In one launch-week Reddit thread, a player reported finding a way to increase estimated damage just by changing which permanent bonuses they selected. Share codes gave guide writers a way to pass along those choices so readers could load the whole character plan and test changes themselves.",
+        "The community kept the planner useful as the game changed. The release history records updates to skills, equipment and calculations. The December 8 release also added a way to export builds to the game’s own planner, giving players a reason to revisit the desktop tool before the full game launch.",
+        "The strongest explanation for today’s attention is the game’s December 11 full, free-to-play launch. Grinding Gear Games, the studio behind Path of Exile 2, is adding two character classes and changing how players choose permanent bonuses, giving players fresh reasons to plan their builds. The timing and discussions about planner readiness support that explanation, but the available evidence cannot establish what drove individual stars or the Trending placement.",
+        "The December 11 snapshot records 2,033 GitHub stars, including 12 added that day, and 566 forks. Stars are bookmarks or signs of interest, while forks are copies of the code repository. These figures show attention to the project, while active player usage and the size of any spike relative to a typical day remain unverified."
+      ],
+      "problem": "In the action role-playing game Path of Exile 2, a character’s abilities, equipment and permanent bonuses interact in ways that make upgrades hard to judge. Players want to know whether a change will help them deal more damage or survive longer before they spend in-game resources on it.",
+      "solution": "Path of Building 2 is an offline planner that lets players assemble a character and estimate how its choices affect damage and defenses. They can test a different weapon or skill, see how the numbers change and share the full character plan with a code.",
+      "target_users": "Path of Exile 2 players comparing upgrades or planning new characters, and guide writers who want to share a character plan readers can edit and test.",
+      "launch_channel": "Reddit for the maintainer’s announcement, with downloads on GitHub",
+      "launch_url": "https://www.reddit.com/r/pathofexile/comments/1i3rbin/path_of_building_community_poe_2_initial_release/",
+      "launch_date": "2025-01-17",
+      "how_it_spread": "Players posted the download in several Reddit communities dedicated to the game and its character builds. Beginner walkthroughs and coverage from gaming publication PCGamesN then showed newcomers how to use it. The available evidence does not quantify how much adoption came from those channels.",
+      "timeline": [
+        {
+          "date": "2024-12-02",
+          "event": "The Path of Building Community team created the sequel’s code repository, ahead of the planner’s public release.",
+          "source_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+        },
+        {
+          "date": "2025-01-13",
+          "event": "Players relayed maintainer LocalIdentity’s delay announcement from X to Reddit, showing that the game’s community was already following the upcoming release.",
+          "source_url": "https://www.reddit.com/r/PathOfExile2/comments/1i0aaa1"
+        },
+        {
+          "date": "2025-01-17",
+          "event": "LocalIdentity announced the first public version. A separate player post in the sequel’s Reddit community showed more than 3,300 net votes.",
+          "source_url": "https://www.reddit.com/r/PathOfExile2/comments/1i3q9fq"
+        },
+        {
+          "date": "2025-01-20",
+          "event": "A player posted a beginner walkthrough on Reddit, helping newcomers learn how to use the planner with their own characters.",
+          "source_url": "https://www.reddit.com/r/PathOfExile2/comments/1i5fzsw/noobs_guide_to_path_of_building/"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "The community released version 0.24.0, adding an export that lets players take character plans into the game’s built-in planner.",
+          "source_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/changelog.txt"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "The game’s full free-to-play launch coincided with the repository’s daily GitHub Trending appearance, as new classes and balance changes renewed interest in character planning.",
+          "source_url": "https://www.youtube.com/watch?v=BwYNNQJO-AE"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.youtube.com/watch?v=xxQ5GAiVNMk",
+        "https://www.reddit.com/r/PathOfExile2/comments/1i55ma4",
+        "https://www.pcgamesn.com/path-of-exile-2/path-of-building",
+        "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases",
+        "https://kami-labs.fr/path-of-exile-2/path-of-building-filtre-outils-poe2-lancement/",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "XiaomingX",
+        "name": "ai-money-maker-handbook",
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
+        "stars": 11806,
+        "forks": 1085,
+        "stars_in_period": 1312,
+        "period": "daily",
+        "built_by": [
+          "github-actions",
+          "XiaomingX"
+        ]
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "analyzed_at": "2026-12-10T10:12:15.749922789Z",
+      "why_popular": [
+        "The handbook makes a broad question easy to share: what could I make or sell with AI? Its examples range from producing illustrated stories to automating business reports, giving readers with different skills a starting point. Early recommendations highlighted that range, though what first drew readers remains unclear.",
+        "A July recommendation on X, a social platform, gave the handbook exposure beyond GitHub. The directory github.day recorded 2,925 likes on the post. Those likes measure engagement with the recommendation, and the available records cannot show how many readers went on to star the handbook.",
+        "Readers have continued to suggest resources through the project's public submission threads, including a collection of short-video case studies in November. Those submissions give readers a way to surface new material and show some participation beyond bookmarking the guide.",
+        "The December ranking followed weeks of growth and a sharper jump. A tracker recorded 7,100 GitHub stars on November 11, 9,183 early on December 9, and 9,679 at the same time the next day. The 496-star rise compares two fixed-time counts, while the December 9 Trending archive displayed 217 new stars in its own snapshot. No verified announcement or referral explains what drove the jump.",
+        "The supplied snapshot shows 10,413 stars and 951 forks, while GitHub's page showed about 10,400 stars and 949 forks when checked. A star is a bookmark or signal of interest, and a fork is a copy of the project on GitHub. The counts measure attention and copying. How many readers tried an idea or earned money remains unknown."
+      ],
+      "problem": "People looking to earn extra income with AI often have to piece together ideas from scattered posts, tool directories, and tutorials. It can be hard to tell what they could realistically offer with the skills and time they have.",
+      "solution": "AI Money Maker Handbook is a public reading guide on GitHub, a site for hosting and sharing project files. It groups AI side-project ideas with tools, examples, and articles so readers can explore what they might sell, from photo restoration services to automated business reports.",
+      "target_users": "Primarily Chinese-speaking content creators, freelancers, and independent software developers exploring a side business. The collection also has English, Japanese, and Korean versions.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "The earliest public trace found was a GitHub discussion thread in 2025. By 2026, readers were recommending the collection on social media, and project directories carried it to people browsing for resources. The original launch announcement and the sources of most new visitors remain unknown, and the public record does not establish a role for funding or partnerships.",
+      "timeline": [
+        {
+          "date": "2024-11-12",
+          "event": "The XiaomingX account created the GitHub project, the earliest confirmed milestone in the handbook’s history.",
+          "source_url": "https://api.github.com/repos/XiaomingX/ai-money-maker-handbook"
+        },
+        {
+          "date": "2025-10-21",
+          "event": "A GitHub user opened a critical discussion thread after seeing the account in their feed, an early trace of outside attention.",
+          "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook/issues/1"
+        },
+        {
+          "date": "2026-05-03",
+          "event": "A reader proposed adding another guide to earning money with AI, showing that people were using the public submission process.",
+          "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook/issues/2"
+        },
+        {
+          "date": "2026-07-24",
+          "event": "An X user recommended the handbook for its coverage of international markets, content creation, and software projects, widening its reach beyond GitHub.",
+          "source_url": "https://github.day/resources/ai-money-maker-handbook"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "The handbook reached No. 12 on GitHub’s daily Trending list, giving it a prominent spot on the site where it was hosted.",
+          "source_url": "https://gitnova.dev/en/r/XiaomingX/ai-money-maker-handbook"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "https://www.goodfirstissue.org/XiaomingX/ai-money-maker-handbook",
+        "https://www.gitgenius.co/repos/XiaomingX/ai-money-maker-handbook",
+        "https://github.com/XiaomingX/ai-money-maker-handbook/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": true
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "zed-industries",
+        "name": "gpui",
+        "url": "https://github.com/zed-industries/gpui",
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "topics": [
+          "cross-platform",
+          "desktop",
+          "framework",
+          "gpu",
+          "gpu-acceleration",
+          "gpui",
+          "gui",
+          "mobile",
+          "rust",
+          "web"
+        ],
+        "homepage": "https://gpui.rs/",
+        "stars": 5080,
+        "forks": 197,
+        "stars_in_period": 1078,
+        "period": "daily",
+        "built_by": [
+          "Veykril",
+          "Anthony-Eid",
+          "reflectronic",
+          "SomeoneToIgnore",
+          "ConradIrwin"
+        ],
+        "created_at": "2022-06-20T19:43:39Z",
+        "pushed_at": "2026-12-11T12:25:58Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fzed-industries%2Fgpui\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "zed-industries/gpui",
+      "analyzed_at": "2026-12-11T12:35:15.888667703Z",
+      "why_popular": [
+        "GPUI first drew attention through Zed, a code editor whose entire interface it draws. Developers could try the editor and see how scrolling, typing, and screen updates felt in a working application. When Zed Industries published the source code, developers could see how it worked and reuse GPUI in their own software, including commercial apps.",
+        "Delta, Zed Industries’ app for collaborating on software changes, gave developers another reason to follow GPUI. The team adapted the framework so Delta could run in a web browser using the same Rust interface code. Zed’s video explaining the work had more than 70,000 views in the research snapshot, a measure of interest in the demonstration.",
+        "The strongest explanation for the 2026-12-11 trend is the standalone release two days earlier. Zed Industries gave GPUI its own code repository, published version 0.3.0 through Rust’s package registry, and introduced dedicated documentation. Developers had a reason to revisit the framework and a direct place to find it. The timing and public discussion support that explanation, though the available data cannot show what brought individual users to the repository.",
+        "The supplied 2026-12-11 GitHub snapshot records 5,080 total stars, with 1,078 shown as gained that day, and 197 forks. Stars are bookmarks or signals of interest. Forks are copies of the repository that people can inspect or modify. The figures show a concentrated burst of attention, with active usage still unmeasured."
+      ],
+      "problem": "Developers building apps in Rust need to draw text and controls, respond to clicks and keystrokes, and keep the interface responsive. Supporting several operating systems and browsers adds graphics and input work that teams would otherwise have to handle themselves.",
+      "solution": "GPUI is a free, open-source toolkit for building graphical apps in Rust. Developers describe what should appear on screen and how it responds to input, and GPUI uses the device’s graphics processor to draw it. The framework supports macOS, Windows, Linux, and web browsers, with experimental iOS support.",
+      "target_users": "Rust developers building interactive desktop apps or bringing an existing Rust app to the browser. It is especially relevant to teams building editors and other tools where responsive text, scrolling, and input matter.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "GPUI began inside Zed Industries’ editor, where co-founders Nathan Sobo and Antonio Scandurra built it to keep the interface responsive. Outside developers later shared apps built with it on Reddit, an online discussion platform. The standalone announcement reached the front page of Hacker News, a technology discussion site, and drew coverage from Phoronix, a publication that covers open-source software.",
+      "timeline": [
+        {
+          "date": "2024-01-03",
+          "event": "Zed Industries announced that its rewritten GPUI was running in the editor, documenting the framework publicly before opening its source code.",
+          "source_url": "https://zed.dev/blog"
+        },
+        {
+          "date": "2024-01-24",
+          "event": "Zed Industries published GPUI’s source code alongside the editor, allowing other developers to use the framework in their own apps.",
+          "source_url": "https://zed.dev/blog/zed-is-now-open-source"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Zed Industries demonstrated how it brought Delta to the browser, showing developers that GPUI could support a full web app.",
+          "source_url": "https://www.youtube.com/watch?v=4fj9CynHK64"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Zed Industries announced GPUI’s standalone repository, giving outside developers a dedicated home for the code, releases, and contributions.",
+          "source_url": "https://zed.dev/blog/gpui-own-repository"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "The announcement reached the Hacker News front page, where an archived snapshot shows 271 points from community voting and 88 comments.",
+          "source_url": "https://news.ycombinator.com/front?birth=stephc_int13\u0026day="
+        },
+        {
+          "date": "2026-12-11",
+          "event": "The supplied daily GitHub Trending snapshot recorded more than a thousand stars in a day, two days after the standalone announcement.",
+          "source_url": "https://github.com/zed-industries/gpui"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.phoronix.com/news/Zed-Splits-Out-GPUI",
+        "https://www.reddit.com/r/ZedEditor/comments/1xv4zb4/zed_took_my_vs_code_setup_from_4_gb_to_204_mb/",
+        "https://docs.rs/crate/gpui/latest/source/README.md"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "evidence": {
+      "repo": {
+        "owner": "xtool-org",
+        "name": "xtool",
+        "url": "https://github.com/xtool-org/xtool",
+        "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "language": "Swift",
+        "topics": [
+          "ios",
+          "linux",
+          "swift",
+          "swift-package-manager",
+          "windows",
+          "xcode"
+        ],
+        "homepage": "https://xtool.sh",
+        "license": "MIT",
+        "stars": 17195,
+        "forks": 1127,
+        "stars_in_period": 531,
+        "period": "daily",
+        "built_by": [
+          "kabiroberai",
+          "claude",
+          "ap-1",
+          "reklis",
+          "mvanhorn"
+        ],
+        "created_at": "2024-11-17T08:18:44Z",
+        "pushed_at": "2026-12-08T13:45:15Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fxtool-org%2Fxtool\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "xtool-org/xtool",
+      "analyzed_at": "2026-12-11T12:29:37.860717851Z",
+      "why_popular": [
+        "The launch showed that a Linux or Windows computer could turn Swift code into an app and install it on a real iPhone. The first large Hacker News thread drew 195 points and 66 comments. Readers asked about using it with other app frameworks, and creator Kabir Oberai clarified that the tool still uses Apple’s iPhone development files.",
+        "In October 2026, developer Joshua Warren showed how he used xtool in a kit for building, debugging, and testing iPhone apps on Omarchy, a version of Linux. His Reddit post showed a score of 334, a measure of reader voting. It gave developers a workflow they could try just before an independent tracker recorded more than 1,000 new stars per day for three days. The timing makes the demo a plausible contributor, but the tracker cannot identify where those stars came from.",
+        "The 2.0 test release addressed an early request by letting developers build existing Xcode projects, with some features still missing on Linux and Windows. On a Mac, it also lets developers see saved edits in a running app without restarting it. That gave people with existing apps a reason to revisit the project.",
+        "The 2026-12-11 snapshot reports 531 stars that day, bringing the project to 17,195 stars and 1,127 forks. Stars are bookmarks or signals of interest, and forks are copies of the code. Active usage remains unverified. The November test release and a popular December Reddit thread about running Xcode on Windows gave people fresh reasons to discuss xtool, but the evidence does not establish what triggered this day’s surge."
+      ],
+      "problem": "Building and testing an iPhone app usually means using Xcode, Apple’s Mac-only development environment. Developers who work on Linux or Windows need another way to turn their source code into an app that an iPhone will accept and run.",
+      "solution": "xtool is an open-source command-line tool that builds, signs, and installs iPhone apps from a Mac, Linux, or Windows computer running a Linux environment. It uses Apple’s development files and turns a project written in Swift into an app you can test on an iPhone.",
+      "target_users": "Swift developers who want to build and test iPhone apps from a Linux or Windows PC, and Mac developers who want to automate those steps from a terminal.",
+      "launch_channel": "Swift Forums, a discussion site for developers who use the Swift programming language",
+      "launch_url": "https://forums.swift.org/t/xtool-cross-platform-xcode-replacement-build-ios-apps-on-linux-and-more/79803",
+      "launch_date": "2025-05-08",
+      "how_it_spread": "Oberai shared his Swift Forums announcement on X, a social network, and readers brought it to Hacker News, a technology discussion site. Later, developers used xtool in their own Linux app-building kits and shared their results on Reddit. The available evidence does not connect the growth to funding or an official Apple partnership.",
+      "timeline": [
+        {
+          "date": "2023-07-18",
+          "event": "Oberai shared experimental tools for compiling Apple apps on Linux, laying the groundwork for the later build-and-install workflow.",
+          "source_url": "https://forums.swift.org/t/introducing-an-sdk-for-building-ios-macos-apps-on-linux-experimental/66233"
+        },
+        {
+          "date": "2025-05-17",
+          "event": "A Hacker News discussion brought the project to a wider developer audience and prompted Oberai to explain which Apple files it still needed.",
+          "source_url": "https://news.ycombinator.com/item?id=44011515"
+        },
+        {
+          "date": "2026-10-10",
+          "event": "Joshua Warren shared his xtool-based kit on Reddit, showing how he built and tested iPhone apps from a Linux PC.",
+          "source_url": "https://www.reddit.com/r/omarchy/comments/1x2sq1n/i_can_now_build_debug_and_hotreload_iphone_apps/"
+        },
+        {
+          "date": "2026-10-14",
+          "event": "Trendshift, a GitHub activity tracker, recorded 1,453 new stars and a third-place daily ranking across programming languages.",
+          "source_url": "https://trendshift.io/repositories/33512"
+        },
+        {
+          "date": "2026-11-16",
+          "event": "The first 2.0 test release added support for existing Xcode projects, broadening the tool’s appeal beyond projects organized with Swift’s package manager.",
+          "source_url": "https://github.com/xtool-org/xtool/releases"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "A widely voted Reddit thread about running Xcode on Windows brought xtool into a fresh discussion about developing iPhone apps from a PC.",
+          "source_url": "https://www.reddit.com/r/SideProject/comments/1yduth6/xcode_now_runs_on_windows/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/xtool-org/xtool",
+        "https://www.nitter.gq/kabiroberai",
+        "https://awesomerepos.com/xtool-org/xtool"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
