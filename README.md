@@ -31,7 +31,9 @@ See [`reports/`](reports/) for real examples.
 1. Reads [github.com/trending](https://github.com/trending).
 2. Collects evidence for each repo: GitHub repo data, star history and Hacker News posts.
 3. Uses the local Claude Code or Codex CLI to research the repo and answer the questions.
-4. Writes the report. A repo already in a report from the last month isn't researched again: its earlier analysis is reused.
+4. Researches current attention on every run. Only launch details and sourced historical milestones from the local cache or the past month of reports are supplied as leads.
+5. Checks that each popularity claim has a corresponding HTTP or HTTPS source and retries once for missing links or low confidence. If the retry fails, a valid low-confidence result is kept. A link alone cannot establish causation.
+6. Saves per-attempt duration and confidence in the JSON report under `attempts`. Codex also reports input, cached input, output and reasoning tokens when available. Cached input and reasoning are included in the input and output totals respectively.
 
 
 ## Usage
@@ -52,7 +54,7 @@ go run ./cmd/analyze_trending -since weekly -limit 5
 #   -since         daily, weekly or monthly (default daily)
 #   -limit         max repos to analyze (default 0, all repos GitHub returns)
 #   -concurrency   repos analyzed in parallel (default 2)
-#   -max-age       reuse cached analyses younger than this (default 72h, 0 = re-analyze everything)
+#   -max-age       local history age limit (default 72h, 0 disables all historical context)
 #   -provider      claude or codex (default ANALYSIS_PROVIDER or claude)
 #   -model         model override for the selected provider
 
@@ -60,7 +62,7 @@ go run ./cmd/analyze_trending -since weekly -limit 5
 go run ./cmd/github_trending
 ```
 
-Set `ANALYSIS_PROVIDER=codex` in `.env` to use Codex for future runs. Set `CODEX_MODEL` or `CLAUDE_MODEL` to choose that provider's model. Analyses are reused across providers. Use `-max-age 0` to regenerate the report with the selected provider.
+Set `ANALYSIS_PROVIDER=codex` in `.env` to use Codex for future runs. Set `CODEX_MODEL` or `CLAUDE_MODEL` to choose that provider's model. Historical leads can come from either provider. Use `-max-age 0` to research every repository from scratch.
 
 ### Hosted daily reports
 

@@ -2,6 +2,7 @@ package adapters
 
 // analysisOutput is the structured answer the CLI returns for one repository.
 type analysisOutput struct {
+	ReasonSources []string        `json:"reason_sources"`
 	WhyPopular    []string        `json:"why_popular"`
 	Problem       string          `json:"problem"`
 	Solution      string          `json:"solution"`
@@ -26,9 +27,10 @@ type timelineEntry struct {
 const analysisSchema = `{
   "type": "object",
   "additionalProperties": false,
-  "required": ["why_popular", "problem", "solution", "target_users", "launch_channel", "launch_url",
+  "required": ["why_popular", "reason_sources", "problem", "solution", "target_users", "launch_channel", "launch_url",
                "launch_date", "how_it_spread", "timeline", "confidence", "sources"],
   "properties": {
+    "reason_sources": {"type":"array","items":{"type":"string"},"description":"Exactly one direct supporting URL per why_popular item in matching order."},
     "why_popular":    {"type": "array", "items": {"type": "string"},
                        "description": "Concrete reasons it got popular now, one reason per item, in plain prose without numbering, Markdown, or bold lead-in titles"},
     "problem":        {"type": "string", "description": "The problem people have, in one or two sentences, without naming the project"},

@@ -1,5 +1,4 @@
-// Package cache stores analyses on disk so a repo that stays on
-// trending for several days isn't re-analyzed every run.
+// Package cache stores launch details and historical milestones on disk.
 package cache
 
 import (
@@ -22,7 +21,7 @@ func New(dir string) *Store {
 	return &Store{dir: dir}
 }
 
-// Get returns the cached insight for repo ("owner/name") if it is younger than maxAge.
+// Get returns historical context for repo ("owner/name") if it is younger than maxAge.
 func (s *Store) Get(repo string, maxAge time.Duration) (*models.TrendInsight, bool) {
 	b, err := os.ReadFile(s.path(repo))
 	if err != nil {
@@ -35,12 +34,12 @@ func (s *Store) Get(repo string, maxAge time.Duration) (*models.TrendInsight, bo
 	return &in, true
 }
 
-// Put saves an insight, replacing any previous one for the same repo.
+// Put saves historical context, replacing the previous entry for the same repo.
 func (s *Store) Put(in models.TrendInsight) error {
 	if err := os.MkdirAll(s.dir, 0o755); err != nil {
 		return err
 	}
-	b, err := json.MarshalIndent(in, "", "  ")
+	b, err := json.MarshalIndent(in.History(), "", "  ")
 	if err != nil {
 		return err
 	}

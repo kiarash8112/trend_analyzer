@@ -18,6 +18,7 @@ import (
 	"trend_analyzer/src/adapters"
 	"trend_analyzer/src/cache"
 	"trend_analyzer/src/config"
+	"trend_analyzer/src/models"
 	"trend_analyzer/src/providers/claude"
 	"trend_analyzer/src/providers/codex"
 	"trend_analyzer/src/providers/github"
@@ -29,7 +30,7 @@ func main() {
 	since := flag.String("since", github.SinceDaily, "date range: daily, weekly or monthly")
 	limit := flag.Int("limit", 0, "analyze at most this many repos (0 = all)")
 	concurrency := flag.Int("concurrency", 2, "repos analyzed in parallel")
-	maxAge := flag.Duration("max-age", 72*time.Hour, "reuse cached analyses younger than this (0 = always re-analyze, ignoring past reports too)")
+	maxAge := flag.Duration("max-age", 72*time.Hour, "maximum age of local history (0 ignores local history and previous reports)")
 	starSamples := flag.Int("star-samples", 10, "stargazer pages to sample per repo (needs GITHUB_TOKEN; 0 = skip)")
 	provider := flag.String("provider", "", "analysis provider: claude or codex (default: ANALYSIS_PROVIDER or claude)")
 	model := flag.String("model", "", "model alias or id (default: CLAUDE_MODEL, CODEX_MODEL or the selected CLI's default)")
@@ -88,6 +89,7 @@ func main() {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer stop()
 
+	started := time.Now()
 	results, err := analyzer.AnalyzeTrending(ctx, *since, *limit)
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "error:", err)
@@ -101,13 +103,28 @@ func main() {
 		os.Exit(1)
 	}
 
-	failed := 0
+	failed, attempts, measured := 0, 0, 0
+	var tokens models.TokenUsage
 	for _, r := range results {
+		for _, attempt := range r.Attempts {
+			attempts++
+			if u := attempt.Usage; u != nil {
+				measured++
+				tokens.Input += u.Input
+				tokens.Cached += u.Cached
+				tokens.Output += u.Output
+				tokens.Reasoning += u.Reasoning
+			}
+		}
 		if r.Insight == nil {
 			failed++
 		}
 	}
 	fmt.Printf("Analyzed %d repos (%d failed).\nReport: %s.md\nData:   %s.json\n", len(results), failed, base, base)
+	fmt.Printf("%d research attempts in %s.\n", attempts, time.Since(started).Round(time.Second))
+	if measured > 0 {
+		fmt.Printf("Codex usage (%d/%d attempts) — %d input (%d cached), %d output (%d reasoning)\n", measured, attempts, tokens.Input, tokens.Cached, tokens.Output, tokens.Reasoning)
+	}
 	if failed > 0 {
 		os.Exit(1)
 	}

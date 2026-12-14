@@ -23,6 +23,7 @@ export function collectReportSources(insight: Insight): Insight {
       addSource(source);
     }
   }
+  for (const source of insight.reason_sources ?? []) addSource(source);
   addSource(insight.launch_url);
   for (const event of insight.timeline) addSource(event.source_url);
 

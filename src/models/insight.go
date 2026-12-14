@@ -6,6 +6,8 @@ import "time"
 type TrendInsight struct {
 	Repo          string          `json:"repo"`
 	AnalyzedAt    time.Time       `json:"analyzed_at"`
+	Usage         *TokenUsage     `json:"-"`
+	ReasonSources []string        `json:"reason_sources,omitempty"`
 	WhyPopular    []string        `json:"why_popular"`
 	Problem       string          `json:"problem"`
 	Solution      string          `json:"solution"`
@@ -26,4 +28,13 @@ type TimelineEvent struct {
 	Date      string `json:"date"`
 	Event     string `json:"event"`
 	SourceURL string `json:"source_url"`
+}
+
+// TokenUsage contains the counts returned by Codex. Cached input and reasoning
+// output are subsets of the corresponding totals.
+type TokenUsage struct {
+	Input     int64 `json:"input_tokens"`
+	Cached    int64 `json:"cached_input_tokens"`
+	Output    int64 `json:"output_tokens"`
+	Reasoning int64 `json:"reasoning_output_tokens"`
 }

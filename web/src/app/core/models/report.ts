@@ -33,6 +33,7 @@ export interface TimelineEvent {
 export interface Insight {
   repo: string;
   analyzed_at: string;
+  reason_sources?: string[];
   why_popular: string[] | string; // a single string in reports written before it became a list
   problem?: string;
   solution?: string;

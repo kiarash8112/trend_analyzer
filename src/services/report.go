@@ -39,7 +39,10 @@ func RenderMarkdown(results []Result, since string, now time.Time) string {
 		}
 
 		b.WriteString("\n**Why it got popular:**\n")
-		for _, reason := range in.WhyPopular {
+		for j, reason := range in.WhyPopular {
+			if j < len(in.ReasonSources) {
+				reason += fmt.Sprintf(" ([source](%s))", in.ReasonSources[j])
+			}
 			fmt.Fprintf(&b, "- %s\n", reason)
 		}
 		if in.Problem != "" {

@@ -20,13 +20,14 @@ func NewCodex(p *codex.Provider) *Codex {
 
 // Analyze runs the prompt and returns Codex's structured answer.
 func (a *Codex) Analyze(ctx context.Context, prompt string) (models.TrendInsight, error) {
-	raw, err := a.p.Run(ctx, prompt, analysisSchema)
+	raw, usage, err := a.p.Run(ctx, prompt, analysisSchema)
 	if err != nil {
 		return models.TrendInsight{}, err
 	}
 	in, err := decodeAnalysis(raw)
 	if err != nil {
-		return models.TrendInsight{}, fmt.Errorf("decode codex analysis: %w", err)
+		return models.TrendInsight{Usage: usage}, fmt.Errorf("decode codex analysis: %w", err)
 	}
+	in.Usage = usage
 	return in, nil
 }

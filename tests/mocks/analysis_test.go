@@ -73,6 +73,7 @@ shift
 while [ "$#" -gt 1 ]; do
   case "$1" in
     --output-schema) grep -q '"why_popular"' "$2"; grep -q 'at most 65 words' "$2"; schema_found=1; shift ;;
+    --json) json_found=1 ;;
     --model) test "$2" = test-model; model_found=1; shift ;;
     --sandbox|-c|--disable) shift ;;
   esac
@@ -81,8 +82,12 @@ done
 test "$1" = -
 test "${schema_found:-}" = 1
 test "${model_found:-}" = 1
+test "${json_found:-}" = 1
 test "$(cat)" = "research prompt"
-printf '%s\n' '{"why_popular":["Launch attention"],"problem":"Slow builds","solution":"Rocket speeds up builds","target_users":"Developers","launch_channel":"Hacker News","launch_url":"https://news.ycombinator.com/item?id=1","launch_date":"2026-10-10","how_it_spread":"Through a launch post","timeline":[{"date":"2026-10-10","event":"Launch","source_url":"https://news.ycombinator.com/item?id=1"}],"confidence":"high","sources":["https://news.ycombinator.com/item?id=1"]}'
+cat <<'EOF'
+{"type": "item.completed", "item": {"type": "agent_message", "text": "{\"why_popular\": [\"Launch attention\"], \"problem\": \"Slow builds\", \"solution\": \"Rocket speeds up builds\", \"target_users\": \"Developers\", \"launch_channel\": \"Hacker News\", \"launch_url\": \"https://news.ycombinator.com/item?id=1\", \"launch_date\": \"2026-10-10\", \"how_it_spread\": \"Through a launch post\", \"timeline\": [{\"date\": \"2026-10-10\", \"event\": \"Launch\", \"source_url\": \"https://news.ycombinator.com/item?id=1\"}], \"confidence\": \"high\", \"sources\": [\"https://news.ycombinator.com/item?id=1\"], \"reason_sources\": [\"https://news.ycombinator.com/item?id=1\"]}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 500, "cached_input_tokens": 200, "output_tokens": 100, "reasoning_output_tokens": 20}}
+EOF
 `
 	if err := os.WriteFile(filepath.Join(dir, "codex"), []byte(script), 0o700); err != nil {
 		t.Fatal(err)
@@ -92,7 +97,7 @@ printf '%s\n' '{"why_popular":["Launch attention"],"problem":"Slow builds","solu
 	if err != nil {
 		t.Fatal(err)
 	}
-	if in.Problem != "Slow builds" || len(in.WhyPopular) != 1 || len(in.Timeline) != 1 ||
+	if in.Usage == nil || in.Usage.Input != 500 || in.Usage.Cached != 200 || in.Usage.Output != 100 || in.Usage.Reasoning != 20 || len(in.ReasonSources) != 1 || in.Problem != "Slow builds" || len(in.WhyPopular) != 1 || len(in.Timeline) != 1 ||
 		in.Timeline[0].SourceURL == "" || len(in.Sources) != 1 {
 		t.Errorf("unexpected insight: %+v", in)
 	}
@@ -149,19 +154,5 @@ func TestRecentInsights(t *testing.T) {
 	}
 	if len(got) != 2 || got["acme/rocket"].Problem != "newer" || got["acme/kept"] == nil {
 		t.Errorf("unexpected insights: %v", got)
-	}
-}
-
-func TestAnalyzeReusesReportedRepo(t *testing.T) {
-	reported := &models.TrendInsight{Repo: "acme/rocket"}
-	// No GitHub client or analysis backend: reaching them would panic.
-	a := &services.Analyzer{Reported: map[string]*models.TrendInsight{"acme/rocket": reported}}
-
-	res := a.Analyze(context.Background(), models.Repo{Owner: "acme", Name: "rocket", StarsInPeriod: 900})
-	if res.Insight != reported || !res.Cached {
-		t.Errorf("expected the reported analysis to be reused, got %+v", res)
-	}
-	if res.Evidence.Repo.StarsInPeriod != 900 {
-		t.Errorf("expected today's repo stats, got %+v", res.Evidence.Repo)
 	}
 }

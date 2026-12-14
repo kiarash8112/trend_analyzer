@@ -60,6 +60,7 @@ func decodeAnalysis(raw []byte) (models.TrendInsight, error) {
 		timeline = append(timeline, models.TimelineEvent{Date: t.Date, Event: t.Event, SourceURL: t.SourceURL})
 	}
 	return models.TrendInsight{
+		ReasonSources: out.ReasonSources,
 		WhyPopular:    out.WhyPopular,
 		Problem:       out.Problem,
 		Solution:      out.Solution,
