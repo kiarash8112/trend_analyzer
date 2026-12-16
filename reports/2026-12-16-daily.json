@@ -1,0 +1,1544 @@
+[
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 127135,
+        "usage": {
+          "input_tokens": 236152,
+          "cached_input_tokens": 210632,
+          "output_tokens": 2902,
+          "reasoning_output_tokens": 11
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "homepage": "https://decepticon.red",
+        "license": "Apache-2.0",
+        "stars": 16857,
+        "forks": 2974,
+        "stars_in_period": 1685,
+        "period": "daily",
+        "built_by": [
+          "PurpleCHOIms",
+          "NetVar1337",
+          "claude",
+          "ChazyTheBest",
+          "dependabot"
+        ],
+        "created_at": "2025-06-06T12:55:02Z",
+        "pushed_at": "2026-12-16T08:22:05Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FBitterSecurity%2FDecepticon\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "BitterSecurity/Decepticon",
+      "analyzed_at": "2026-12-16T08:24:39.88793251Z",
+      "reason_sources": [
+        "https://www.linkedin.com/posts/laurenminkim_decepticon-ai-cybersecurity-activity-7325180407941918720-YjnG",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://cybersecuritynews.com/decepticon-ai-red-team-tool/",
+        "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html",
+        "https://trendoday.com/github/repo/bittersecurity/decepticon?date=2026-12-12\u0026source=github-trending-weekly",
+        "https://reporadar.spreix.com/reports/daily/2026-12-16"
+      ],
+      "why_popular": [
+        "The original demonstration showed several specialized AI assistants dividing up security testing work. This gave viewers a concrete example of AI coordinating a complex professional task with limited human intervention.",
+        "The developers published their code and reported completing 102 of 104 standardized security challenges. They also shared individual results for inspection. This gave researchers something measurable to evaluate, although the developers’ own results do not establish reliability in real-world environments.",
+        "In October, Cybersecurity News, a publication for security professionals, highlighted compatibility with Claude Code and Codex, two widely available AI programming assistants. This introduced the project to developers who could evaluate it through familiar software.",
+        "On December 2, the social media account @RoundtableSpace included Decepticon in a roundup of five security projects that received 1,905 likes. The independent publication Stringers recorded 101 new stars the following day. The roundup is a plausible early catalyst, although its individual contribution cannot be measured.",
+        "Repeated appearances on GitHub’s discovery charts likely amplified the initial exposure. The ranking tracker Trendoday recorded the project on 12 different days beginning December 5, with a rise to first place on December 15. This gave it repeated opportunities to reach developers outside cybersecurity.",
+        "On December 16, 2026, Decepticon ranked first on GitHub’s daily chart with 1,685 new stars. The supplied snapshot recorded 16,857 total stars, while RepoRadar captured 16,122. Both agree on the daily gain. Stars represent bookmarks or expressions of interest, and the precise trigger for that day’s surge remains unverified."
+      ],
+      "problem": "Security teams spend considerable time coordinating complex, authorized exercises that simulate how attackers might compromise their systems. Evaluating several connected weaknesses often requires specialists to manually combine findings from different tools.",
+      "solution": "Decepticon coordinates specialized AI assistants to carry out authorized security assessments under human supervision. The assistants share findings, adjust their plans as the assessment progresses and record their activity, giving security professionals a reviewable account of potential weaknesses and how they relate to one another.",
+      "target_users": "Professional security testers, internal security teams and researchers evaluating whether AI can automate authorized security assessments and help organizations identify weaknesses.",
+      "launch_channel": "YouTube demonstration by PurpleAILAB",
+      "launch_url": "https://www.youtube.com/watch?v=u0xIl4oQl50",
+      "launch_date": "2025-05-02",
+      "how_it_spread": "Minseok Choi’s AI research group, PurpleAILAB, introduced the project through a video demonstration and professional networking posts before publishing the code. Independent security publications and developer communities subsequently covered it. December’s social media roundup and repeated GitHub chart appearances provide the clearest documented path to wider discovery. No major investment, corporate partnership or single viral endorsement could be verified as the cause.",
+      "timeline": [
+        {
+          "date": "2025-05-05",
+          "event": "Lauren Kim promoted PurpleAILAB’s demonstration on LinkedIn, a professional networking platform, introducing the project to security and AI practitioners.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_decepticon-ai-cybersecurity-activity-7325180407941918720-YjnG"
+        },
+        {
+          "date": "2025-06-06",
+          "event": "PurpleAILAB created the GitHub repository, which later moved under the BitterSecurity name. This established a public home for development.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2025-06-16",
+          "event": "Kim announced the public release of the source code and invited developers and security researchers to participate.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_github-purpleailabdecepticon-autonomous-activity-7340399491176382464-YL2l"
+        },
+        {
+          "date": "2026-10-12",
+          "event": "Cybersecurity News covered Decepticon’s integration with AI programming assistants, bringing it to a specialist readership.",
+          "source_url": "https://cybersecuritynews.com/decepticon-ai-red-team-tool/"
+        },
+        {
+          "date": "2026-10-17",
+          "event": "A Reddit community dedicated to discovering software featured Decepticon at approximately 6,200 stars, documenting substantial interest before December.",
+          "source_url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x877ue/decepticon_autonomous_red_team_agent_62k_stars/"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "The maintainers published version 2.2.2. This latest verified formal release preceded December’s surge by nearly seven weeks.",
+          "source_url": "https://github.com/BitterSecurity/Decepticon/releases"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "@RoundtableSpace featured Decepticon in a widely liked security software roundup, providing a possible starting point for renewed attention.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Trendoday first recorded Decepticon on GitHub’s discovery charts, beginning a sustained period of wider visibility.",
+          "source_url": "https://trendoday.com/github/repo/bittersecurity/decepticon?date=2026-12-12\u0026source=github-trending-weekly"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Decepticon reached first place on GitHub’s daily chart, showing that the acceleration was already underway before the supplied snapshot.",
+          "source_url": "https://trendoday.com/github/repo/bittersecurity/decepticon?date=2026-12-12\u0026source=github-trending-weekly"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "RepoRadar recorded Decepticon leading GitHub’s daily rankings, confirming the largest documented daily gain in this investigation.",
+          "source_url": "https://reporadar.spreix.com/reports/daily/2026-12-16"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/PurpleCHOIms",
+        "https://decepticon.red/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 119545,
+        "usage": {
+          "input_tokens": 216636,
+          "cached_input_tokens": 191064,
+          "output_tokens": 2577,
+          "reasoning_output_tokens": 13
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "heygen-com",
+        "name": "hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "homepage": "https://hyperframes.studio",
+        "license": "Apache-2.0",
+        "stars": 107471,
+        "forks": 10133,
+        "stars_in_period": 3193,
+        "period": "daily",
+        "built_by": [
+          "miguel-heygen",
+          "claude",
+          "jrusso1020",
+          "vanceingalls",
+          "ukimsanov"
+        ],
+        "created_at": "2026-03-10T01:51:06Z",
+        "pushed_at": "2026-12-16T08:20:09Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fheygen-com%2Fhyperframes\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "heygen-com/hyperframes",
+      "analyzed_at": "2026-12-16T08:22:34.272187311Z",
+      "reason_sources": [
+        "https://www.arkmedia.io/directory/heygen-hyperframes",
+        "https://github.com/heygen-com/hyperframes",
+        "https://hyperframes.studio/about",
+        "https://openskills.app/skills/hyperframes",
+        "https://www.nitter.gq/dkundel/article/2131522632688291959",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "HeyGen, an established AI video company, demonstrated HyperFrames by making its own launch video with it. The company encouraged people to share the announcement in exchange for the video's source code. Launch tracker Ark Media recorded 3 million impressions, 1,800 reposts and 13,500 bookmarks. This gave the project substantial initial exposure.",
+        "HyperFrames lets AI coding assistants such as Claude Code and Codex produce videos using the same languages developers already use to build websites. Developers can inspect and change individual scenes, automate repetitive work and run the underlying software on their own computers.",
+        "The project expanded beyond programmers through a visual editor that accepts instructions in ordinary language. HeyGen reported 57,263,299 completed video exports between 2026-03-01 and 2026-11-29. This demonstrates substantial processing activity, although the count includes internal use before launch and repeated exports by individual users.",
+        "Distribution through AI coding tools helped sustain interest. Open Skills, a directory tracking instructions that extend AI assistants, recorded 1,899,568 installations of the HyperFrames skill by 2026-12-13. Installations measure distribution, including possible repeat installations, rather than distinct active users.",
+        "On 2026-12-11, Dominik Kundel described using reusable HyperFrames animations to help produce a launch video for GPT-6.3 Astra, an AI model from OpenAI. This provided a timely professional example of AI-assisted video production. Its contribution to subsequent star growth remains unverified.",
+        "The 2026-12-16 GitHub Trending snapshot recorded 3,193 new stars, bringing the total to 107,471 alongside 10,133 forks. Stars indicate interest or bookmarking, while forks are copies of the project. The surge followed several days of accelerating attention, but no single announcement or release could be established as its cause."
+      ],
+      "problem": "Making a polished video can require hours of manual editing, especially when titles, captions, timing or branding need repeated changes. Teams producing many similar videos also struggle to automate those revisions while keeping control over the finished result.",
+      "solution": "HyperFrames turns web page code into editable video projects and finished MP4 files. Users can describe a video to an AI assistant or supply their own footage, then revise individual elements such as captions, animations and scene timing without rebuilding the entire video.",
+      "target_users": "Developers automating video production, creators editing footage, and marketing or design teams producing product demonstrations, advertisements, explainers and social media videos.",
+      "launch_channel": "X",
+      "launch_url": "https://x.com/HeyGen/status/2044827454460871072",
+      "launch_date": "2026-04-16",
+      "how_it_spread": "Developers could download the software before HeyGen announced it publicly on X. The launch demonstration encouraged sharing, and subsequent technical talks explained how developers could build videos with AI assistants. A desktop editor later brought the project to people who prefer visual editing. December examples of professional use coincided with renewed attention, although the precise referral path remains unclear.",
+      "timeline": [
+        {
+          "date": "2026-03-10",
+          "event": "HeyGen opened the GitHub repository for HyperFrames, a project co-created by its engineering lead James Russo.",
+          "source_url": "https://hyperframes.studio/about"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "HeyGen published version 0.1.0 through npm, a software distribution service, making the framework available before its promotional launch.",
+          "source_url": "https://hyperframes.studio/about"
+        },
+        {
+          "date": "2026-04-16",
+          "event": "HeyGen announced HyperFrames on X with a video created using the project itself and offered viewers its source code.",
+          "source_url": "https://www.arkmedia.io/directory/heygen-hyperframes"
+        },
+        {
+          "date": "2026-10-05",
+          "event": "HyperFrames Studio's desktop editor ranked sixth on Product Hunt, a website where people discover and recommend newly released software.",
+          "source_url": "https://www.producthunt.com/leaderboard/daily/2026/10/5"
+        },
+        {
+          "date": "2026-11-29",
+          "event": "HeyGen recorded 92,497 GitHub stars, showing substantial developer interest was already established before December's surge.",
+          "source_url": "https://hyperframes.studio/about"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "Dominik Kundel explained how reusable HyperFrames animations contributed to OpenAI's new AI model launch video, demonstrating a professional application.",
+          "source_url": "https://www.nitter.gq/dkundel/article/2131522632688291959"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "Open Skills recorded 101,847 GitHub stars, up from 99,082 the preceding day, providing evidence of a sudden acceleration.",
+          "source_url": "https://openskills.app/skills/hyperframes"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "HyperFrames ranked first on GitHub Trending, with 1,514 new stars recorded in that day's snapshot.",
+          "source_url": "https://newsai.whitehuts.com/stories/cmxo049rb00gnf52nzxzh3o4x"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "HeyGen released version 0.10.46 with reliability improvements for complex videos. The star surge had already begun.",
+          "source_url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Repocharts ranked HyperFrames first for daily star growth among tracked AI repositories. Its separate snapshot recorded 2,776 new stars.",
+          "source_url": "https://repocharts.com/repo/github/heygen-com/hyperframes/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/heygen-com/hyperframes",
+        "https://www.heygen.com/author/james-russo",
+        "https://www.reddit.com/r/heygen/comments/1v34qzd/html_is_all_agents_need_james_russo_heygen/",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 125783,
+        "usage": {
+          "input_tokens": 215165,
+          "cached_input_tokens": 188218,
+          "output_tokens": 2882,
+          "reasoning_output_tokens": 17
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "NousResearch",
+        "name": "hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "homepage": "https://hermesagent.com",
+        "stars": 273244,
+        "forks": 62609,
+        "stars_in_period": 672,
+        "period": "daily",
+        "built_by": [
+          "teknium1",
+          "kshitijk4poor",
+          "OutThisLife",
+          "c2h5oh",
+          "BearHuddleston"
+        ],
+        "created_at": "2025-07-22T22:22:28Z",
+        "pushed_at": "2026-12-16T08:20:00Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FNousResearch%2Fhermes-agent\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "NousResearch/hermes-agent",
+      "analyzed_at": "2026-12-16T08:22:40.509983576Z",
+      "reason_sources": [
+        "https://gideonfip.medium.com/hermes-is-easier-than-openclaw-how-i-deployed-mine-on-hetzner-719faf08bc29",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.17",
+        "https://www.reddit.com/r/hermesagent/comments/1s9g26a/anyone_who_has_switched_from_openclaw_to_hermes/",
+        "https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
+        "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The initial appeal was an assistant that could remember how someone works. Developer Gideon Ng specifically cited persistent memory as a reason for trying Hermes, illustrating why people wanted an assistant they could gradually teach.",
+        "Hermes attracted people already using OpenClaw, another personal AI assistant. In March, its developers added a way to transfer existing settings during setup, reducing the work involved in switching.",
+        "People considering a switch could read firsthand accounts on Reddit, an online discussion platform. Users compared reliability, memory and everyday tasks, with some describing successful migrations and others continuing to use both assistants.",
+        "In November, Microsoft and Nous Research brought Hermes into Teams, Microsoft's workplace communication software. This introduced a route for organizations to use Hermes through familiar software, although public figures for workplace adoption remain unavailable.",
+        "The December 8 release of version 1.0 redesigned the desktop and browser applications. Users could organize conversations, projects and assistants across computers in one place, making the software more approachable for people managing several ongoing tasks.",
+        "On December 9, Google included Hermes in a trial allowing subscribers to its premium AI service to use Gemini 4, Google's AI models, inside participating assistants. This gave existing subscribers another reason to try Hermes.",
+        "On 2026-12-16, GitHub Trending recorded 672 new stars that day. The supplied snapshot had 273,244 total stars and 62,609 forks. Stars indicate interest or bookmarking, while forks are copies of the code. Neither measures active users. Recent releases and Google's trial are plausible contributors, but no verified event explains that day's gain specifically."
+      ],
+      "problem": "People repeatedly explain their preferences and working procedures to AI assistants. They also need a way to delegate recurring computer tasks without supervising every step or keeping a conversation open.",
+      "solution": "Hermes Agent is an open-source AI assistant that performs computer tasks, remembers useful information across conversations and saves successful procedures for reuse. It can run independently on a computer or remote server, allowing users to request work through messaging apps and receive scheduled results, such as a daily research report.",
+      "target_users": "Developers, researchers, technically confident individuals and workplace teams that want to automate recurring tasks, maintain long-running projects or build personalized AI assistants.",
+      "launch_channel": "X",
+      "launch_url": "https://x.com/NousResearch/status/2026758996107898954",
+      "launch_date": "2026-02-25",
+      "how_it_spread": "Nous Research, an AI research company, introduced Hermes publicly on X. AI publications explained its memory features, then independent developers published guides and discussed switching from OpenClaw. Coverage expanded into mainstream technology news before Microsoft and Google introduced new ways to access it. The available evidence does not establish which channel generated the most users.",
+      "timeline": [
+        {
+          "date": "2025-07-22",
+          "event": "Nous Research created the GitHub repository, beginning the recorded development history several months before public launch.",
+          "source_url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "date": "2026-02-25",
+          "event": "Nous Research publicly released Hermes Agent, introducing an assistant designed to retain knowledge and reuse what it learned.",
+          "source_url": "https://nousresearch.com/releases"
+        },
+        {
+          "date": "2026-02-26",
+          "event": "MarkTechPost, an AI news publication, explained how Hermes addressed forgetfulness, giving readers an early introduction to its design.",
+          "source_url": "https://www.marktechpost.com/2026/02/26/nous-research-releases-hermes-agent-to-fix-ai-forgetfulness-with-multi-level-memory-and-dedicated-remote-terminal-access-support/"
+        },
+        {
+          "date": "2026-03-17",
+          "event": "Contributor kshitijk4poor added an option to transfer OpenClaw settings, making it easier for existing AI assistant users to try Hermes.",
+          "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.17"
+        },
+        {
+          "date": "2026-03-19",
+          "event": "Developer Gideon Ng published a practical guide describing his experience running Hermes and why its memory interested him.",
+          "source_url": "https://gideonfip.medium.com/hermes-is-easier-than-openclaw-how-i-deployed-mine-on-hetzner-719faf08bc29"
+        },
+        {
+          "date": "2026-04-01",
+          "event": "Reddit users exchanged experiences of switching from OpenClaw, giving prospective users independent accounts of the benefits and limitations.",
+          "source_url": "https://www.reddit.com/r/hermesagent/comments/1s9g26a/anyone_who_has_switched_from_openclaw_to_hermes/"
+        },
+        {
+          "date": "2026-07-13",
+          "event": "Technology publication TechCrunch reported roughly 214,000 GitHub stars and nearly 40,000 forks, documenting substantial interest five months after launch.",
+          "source_url": "https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation/"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Teknium, Nous Research cofounder and Hermes lead engineer, released version 1.0 with redesigned applications for managing assistants across computers.",
+          "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Google included Hermes in a subscription trial, allowing eligible customers to use its Gemini AI models through Hermes.",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Nous Research published an experimental version of Hermes 1.0.4, showing continued development immediately before the trending snapshot.",
+          "source_url": "https://github.com/NousResearch/hermes-agent/releases"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "GitHub listed Hermes Agent on its daily Trending page with 672 new stars, demonstrating continued interest months after launch.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://hermesagent.com/",
+        "https://teknium.io/",
+        "https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
+        "https://news.ycombinator.com/item?id=47341909",
+        "https://b.hatena.ne.jp/misshiki/20260226"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 109503,
+        "usage": {
+          "input_tokens": 208959,
+          "cached_input_tokens": 183645,
+          "output_tokens": 2596,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "horizon-rust",
+        "name": "horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "topics": [
+          "game-engine",
+          "gamedev",
+          "linux",
+          "minecraft",
+          "minecraft-java",
+          "reimplementation",
+          "rust",
+          "voxel",
+          "vulkan",
+          "wgpu"
+        ],
+        "homepage": "https://playhorizon.dev",
+        "stars": 14317,
+        "forks": 2571,
+        "stars_in_period": 1216,
+        "period": "daily",
+        "built_by": [
+          "ludovic111",
+          "claude",
+          "rdbtCVS",
+          "kacpherek",
+          "levzzz5154"
+        ],
+        "created_at": "2026-10-03T17:08:48Z",
+        "pushed_at": "2026-12-16T08:22:13Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fhorizon-rust%2Fhorizon\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "horizon-rust/horizon",
+      "analyzed_at": "2026-12-16T08:24:08.427685707Z",
+      "reason_sources": [
+        "https://www.youtube.com/watch?v=OeQl91EckYI",
+        "https://stringers.io/en/github/gh_horizon-rust__horizon.html",
+        "https://playhorizon.dev/benchmarks",
+        "https://playhorizon.dev",
+        "https://stringers.io/en/news/github-horizon-rust_horizon.html",
+        "https://reporadar.spreix.com/reports/daily/2026-12-16"
+      ],
+      "why_popular": [
+        "Founder Ludovic Marie introduced Horizon as an experiment in rebuilding Minecraft with Claude, an AI coding assistant. The combination of a familiar game, an ambitious engineering challenge and a downloadable result gave both players and programmers a reason to investigate.",
+        "An independent developer's video showing a black hole tearing apart Minecraft terrain reached 330,000 impressions on X, a social network. GitHub stars rose from 259 on October 23 to 2,464 on October 27. The timing strongly suggests that these visual demonstrations helped accelerate discovery.",
+        "The promise of smoother gameplay appealed to people with older computers. On a ThinkPad laptop, the project's own tests recorded 209 frames per second against Minecraft's 126, with 62% less memory use. These results are hardware-specific, and some tasks were slower.",
+        "Players could experiment with Horizon while retaining their existing worlds and multiplayer connections. Its official website reported 1,242,659 launcher downloads by December 16. Downloads demonstrate substantial distribution, although repeat downloads prevent treating this as a player count.",
+        "Horizon returned to GitHub on December 10 after a 16-day interruption. By December 15, it ranked fourth on GitHub's daily Trending page and gained 536 stars. Restored access and prominent placement plausibly exposed it to another wave of developers.",
+        "On 2026-12-16, Horizon gained 1,216 GitHub stars and ranked fourth overall. The supplied snapshot records 14,317 total stars and 2,571 forks, or repository copies. An independent daily report confirms the gain but records 14,023 total stars at its snapshot. Stars indicate interest, not active use. No specific new announcement or viral post was verified as the cause of this spike."
+      ],
+      "problem": "Minecraft's Java Edition can run poorly on older computers, especially when exploring large worlds. Players who want better performance also want to preserve their saved creations and continue playing with friends.",
+      "solution": "Horizon rebuilds Minecraft Java Edition 26.3 using Rust, a programming language designed for efficient software. It uses files from the player's purchased copy of Minecraft to recreate the game, allowing players to open existing worlds, join compatible servers and use new graphics and customization features.",
+      "target_users": "Minecraft Java Edition players seeking smoother gameplay, particularly on older computers, as well as server operators and developers who want to create game modifications or study how Minecraft works.",
+      "launch_channel": "YouTube",
+      "launch_url": "https://www.youtube.com/watch?v=OeQl91EckYI",
+      "launch_date": "2026-10-12",
+      "how_it_spread": "Marie introduced the project through his YouTube channel. Independent developers then demonstrated spectacular game modifications on social media, while gaming creators tested its performance on older hardware. A temporary disappearance from GitHub prompted discussion on Hacker News, a technology forum. Its return put the project back in front of developers browsing GitHub's popularity charts.",
+      "timeline": [
+        {
+          "date": "2026-10-03",
+          "event": "Ludovic Marie created the GitHub repository for his AI-assisted Minecraft rewrite, beginning its recorded development history.",
+          "source_url": "https://stringers.io/en/github/gh_horizon-rust__horizon.html"
+        },
+        {
+          "date": "2026-10-12",
+          "event": "Marie published the earliest verified public launch video, explaining the experiment and inviting viewers to download Horizon.",
+          "source_url": "https://www.youtube.com/watch?v=OeQl91EckYI"
+        },
+        {
+          "date": "2026-10-24",
+          "event": "Developer Stinkysunstep shared a black-hole demonstration on X, beginning a series of widely viewed clips showcasing possible game modifications.",
+          "source_url": "https://stringers.io/en/github/gh_horizon-rust__horizon.html"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Stinkysunstep demonstrated a hurricane moving 4,000 game blocks. The post received 400,000 impressions, extending exposure among gaming audiences.",
+          "source_url": "https://stringers.io/en/github/gh_horizon-rust__horizon.html"
+        },
+        {
+          "date": "2026-11-06",
+          "event": "The independent tracker Stringers recorded 7,178 stars and 1,078 repository copies, documenting substantial developer interest within five weeks.",
+          "source_url": "https://stringers.io/en/github/gh_horizon-rust__horizon.html"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Marie transferred project leadership to a council of contributors, sharing responsibility for maintaining the growing project.",
+          "source_url": "https://lu4ovic.com/fr/"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "GitHub reportedly suspended the project's hosting account through automated checks, interrupting access to its repositories and downloads.",
+          "source_url": "https://stringers.io/en/news/github-horizon-rust_horizon.html"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Contributors moved development to GitLab, another code-sharing platform, where they incorporated 797 code changes through December 10.",
+          "source_url": "https://github.com/horizon-rust/horizon/blob/main/docs/gitlab-period-credits.md"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "Horizon returned to GitHub after 16 days away, restoring access through its original distribution channel.",
+          "source_url": "https://stringers.io/en/news/github-horizon-rust_horizon.html"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "The team released launcher version 0.2.110 with gameplay fixes and performance improvements. Its contribution to subsequent star growth remains unverified.",
+          "source_url": "https://github.com/horizon-rust/horizon/releases"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Horizon reached fourth place on GitHub's overall daily Trending chart, gaining 536 stars and increasing its visibility beyond Minecraft communities.",
+          "source_url": "https://stringers.io/en/news/github-horizon-rust_horizon.html"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Horizon retained fourth place with 1,216 new stars, more than double the preceding day's reported gain.",
+          "source_url": "https://reporadar.spreix.com/reports/daily/2026-12-16"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/horizon-rust/horizon",
+        "https://playhorizon.dev",
+        "https://playhorizon.dev/benchmarks",
+        "https://news.ycombinator.com/item?id=50660522",
+        "https://ageshio.dev/repo/horizon-rust/horizon/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 117221,
+        "usage": {
+          "input_tokens": 213206,
+          "cached_input_tokens": 187129,
+          "output_tokens": 2753,
+          "reasoning_output_tokens": 13
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "twobirdsfly",
+        "name": "Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "stars": 17989,
+        "forks": 2093,
+        "stars_in_period": 2654,
+        "period": "daily",
+        "built_by": [
+          "twobirdsfly",
+          "GdUniverse",
+          "1395490241lhj-code",
+          "claude",
+          "wym572"
+        ],
+        "created_at": "2026-10-11T04:00:54Z",
+        "pushed_at": "2026-12-15T05:46:03Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Ftwobirdsfly%2FHentai-Park\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "twobirdsfly/Hentai-Park",
+      "analyzed_at": "2026-12-16T08:22:31.943560838Z",
+      "reason_sources": [
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html",
+        "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html",
+        "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.1",
+        "https://yidinghuiziyou.com/github/repo/twobirdsfly/Hentai-Park/"
+      ],
+      "why_popular": [
+        "The developer originally built the app because a friend found searching for adult media tedious. Combining searches across websites with reading, playback, downloads and privacy controls gave people a practical reason to try it.",
+        "Software-sharing communities helped distribute the app. According to Stringers, a project-tracking publication, a November 22 Telegram recommendation received 10,500 views and 220 forwards. Version 0.15.4 recorded 21,420 downloads, although downloads do not establish how many people regularly used it.",
+        "The clearest early acceleration followed a November 27 recommendation on X, the social network. Stringers reports that the Chinese account 周览资源 reached 201,000 views. Daily GitHub stars rose from 16–42 previously to 434 that day and 753 the next. Stars are bookmarks or expressions of interest, and the timing suggests the post helped drive discovery.",
+        "The November 18 Windows release expanded the potential audience beyond mobile users. Ready-made installers meant desktop users could try the application without compiling its source code. The contribution of this expansion to star growth remains unmeasured.",
+        "On 2026-12-16, HentaiPark ranked fifth on GitHub Trending and gained 2,654 stars in the daily snapshot. This was its fifth consecutive day on the chart, following a peak of 3,388 daily stars on December 14. The evidence supports a sustained surge that preceded the latest update. No specific new event explaining December 16's gain could be verified."
+      ],
+      "problem": "Adults who follow media across multiple websites have to repeat searches, manage separate bookmarks and remember where they stopped reading or watching. Keeping their activity private adds another inconvenience.",
+      "solution": "HentaiPark brings adult comics, videos, audio, novels and game resources from multiple independent websites into one application. Users can search across sources, read or play supported media, follow updates, save their progress and download items for offline use. The application also offers privacy controls and leaves content hosting to the original websites.",
+      "target_users": "Adults who want to discover and organize media from multiple websites, particularly Android phone users. Other platforms remain experimental according to the developer.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Independent developer twobirdsfly initially built the application for a friend. Early GitHub discussions show users requesting additional ways to access it. Chinese software-sharing channels subsequently distributed downloads, followed by recommendations on X in Chinese and English. GitHub Trending then exposed the project to a broader audience. The original public announcement and the precise trigger for December's acceleration remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-10-11",
+          "event": "Twobirdsfly published version 0.0.1 in the current repository. Its migration instructions confirm an earlier version existed, leaving the original launch uncertain.",
+          "source_url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.0.1"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "A GitHub user requested a version they could run on their own server, showing early demand beyond the mobile application.",
+          "source_url": "https://github.com/twobirdsfly/Hentai-Park/issues/1"
+        },
+        {
+          "date": "2026-11-17",
+          "event": "Twobirdsfly confirmed that a web version was available, while warning that its usability still needed improvement.",
+          "source_url": "https://github.com/twobirdsfly/Hentai-Park/issues/1"
+        },
+        {
+          "date": "2026-11-18",
+          "event": "The project released Windows installers and portable versions, opening access to desktop users.",
+          "source_url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.1"
+        },
+        {
+          "date": "2026-11-22",
+          "event": "LCGFX, a software-sharing channel on the messaging platform Telegram, circulated a download link to its audience, according to Stringers.",
+          "source_url": "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html"
+        },
+        {
+          "date": "2026-11-27",
+          "event": "Chinese recommendation account 周览资源 featured the application on X. Stringers recorded a sharp increase in GitHub stars that day.",
+          "source_url": "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html"
+        },
+        {
+          "date": "2026-11-28",
+          "event": "English-language software recommendation account @the_osps shared the project on X, extending its visibility beyond Chinese-speaking audiences.",
+          "source_url": "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Stringers recorded 1,948 stars and 185 forks. Forks are independent copies of the repository and provide another indication of developer interest.",
+          "source_url": "https://stringers.io/en/github/gh_twobirdsfly__Hentai-Park.html"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "The project entered the overall daily GitHub Trending chart at twelfth place with 9,340 stars, according to the Beijing-time archive.",
+          "source_url": "https://yidinghuiziyou.com/github/repo/twobirdsfly/Hentai-Park/"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "The archive recorded 3,388 new stars, the largest daily gain during the five-day Trending run.",
+          "source_url": "https://yidinghuiziyou.com/github/repo/twobirdsfly/Hentai-Park/"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Experimental version 0.17.1 added Windows notifications and interface improvements across platforms. The major increase in attention was already underway.",
+          "source_url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "The supplied snapshot recorded 17,989 stars and 2,093 forks. The independent archive recorded 17,914 stars but confirmed the same daily gain.",
+          "source_url": "https://yidinghuiziyou.com/github/repo/twobirdsfly/Hentai-Park/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://ageshio.dev/repo/twobirdsfly/Hentai-Park/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 91851,
+        "usage": {
+          "input_tokens": 156222,
+          "cached_input_tokens": 133505,
+          "output_tokens": 2141,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "obra",
+        "name": "superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework \u0026 software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "license": "MIT",
+        "stars": 338809,
+        "forks": 30223,
+        "stars_in_period": 588,
+        "period": "daily",
+        "built_by": [
+          "obra",
+          "arittr",
+          "claude",
+          "clkao",
+          "arimu1"
+        ],
+        "created_at": "2025-10-09T19:45:18Z",
+        "pushed_at": "2026-12-15T23:21:03Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fobra%2Fsuperpowers\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "obra/superpowers",
+      "analyzed_at": "2026-12-16T08:23:52.543138188Z",
+      "reason_sources": [
+        "https://blog.fsck.com/2025/10/09/superpowers/",
+        "https://simonwillison.net/2025/Oct/10/superpowers/",
+        "https://news.ycombinator.com/item?id=45547344",
+        "https://claude.com/marketplace/plugins/superpowers",
+        "https://github.com/obra/superpowers",
+        "https://www.repocharts.com/repo/github/obra/superpowers/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Superpowers arrived just as Anthropic, the company behind the Claude AI assistant, introduced support for add-ons in its coding tool. Jesse Vincent turned his personal development practices into a reusable package that other programmers could immediately try.",
+        "Software developer and AI writer Simon Willison recommended the project the day after launch. He highlighted how it encouraged AI assistants to plan their work and write tests before implementing changes, giving readers concrete reasons to investigate it.",
+        "The launch article reached Hacker News, a discussion forum popular with programmers, where it received 435 points and 231 comments. This brought the project into a wider public discussion about how developers could supervise increasingly autonomous AI tools.",
+        "Distribution through Claude's official add-on marketplace made it easier to discover and install. The marketplace reports 1,009,371 installations, substantial evidence of distribution, although installations do not establish how many people regularly use it.",
+        "Support expanded beyond Claude to other popular AI coding tools, including OpenAI's Codex, Cursor and GitHub Copilot. Developers could adopt the same planning and testing practices across tools they already used.",
+        "Independent tracking service Repocharts recorded 3,136 additional stars over the seven days ending 2026-12-16. Its daily count of 673 differs from the supplied snapshot's 588, potentially because of different collection times. Both indicate continuing attention, although the exact counting intervals are unclear.",
+        "The supplied GitHub Trending snapshot for 2026-12-16 shows 588 new stars that day, bringing the total to 338,809. Stars indicate interest or bookmarking, not active usage. A December 12 update simplified small coding tasks, but no verified evidence connects it to the daily gain. Sustained interest is the best-supported explanation, and the precise trigger remains unknown."
+      ],
+      "problem": "AI coding assistants can start writing software before understanding what the user wants, overlook important requirements and declare work finished without adequately testing it. Developers then spend time correcting mistakes and repeatedly explaining how they want the work done.",
+      "solution": "Superpowers gives AI coding assistants a reusable set of instructions for planning, building and checking software. It guides the assistant to clarify requirements, obtain approval for a design, break the work into manageable tasks and test the results. Developers get a written plan, opportunities to correct misunderstandings and reviewed code.",
+      "target_users": "Individual programmers and software development teams who use AI assistants to build features, investigate bugs or modify existing software and want a more predictable way to supervise their work.",
+      "launch_channel": "Jesse Vincent's personal blog and GitHub",
+      "launch_url": "https://blog.fsck.com/2025/10/09/superpowers/",
+      "launch_date": "2025-10-09",
+      "how_it_spread": "Vincent's launch article circulated through developer blogs and Hacker News, where readers debated his approach to managing AI assistants. Official add-on marketplaces subsequently made the project easier to discover, while independent developers published accounts of using it on real software. Support for additional coding tools extended its potential audience beyond its original Claude users.",
+      "timeline": [
+        {
+          "date": "2025-10-09",
+          "event": "Jesse Vincent published Superpowers alongside the introduction of Claude Code add-ons, making his personal AI development process available to other programmers.",
+          "source_url": "https://blog.fsck.com/2025/10/09/superpowers/"
+        },
+        {
+          "date": "2025-10-10",
+          "event": "Developer and AI writer Simon Willison recommended Superpowers and explained how readers could try Vincent's approach.",
+          "source_url": "https://simonwillison.net/2025/Oct/10/superpowers/"
+        },
+        {
+          "date": "2025-10-11",
+          "event": "The launch article appeared on Hacker News, bringing Vincent's methods to a wider audience of programmers.",
+          "source_url": "https://news.ycombinator.com/item?id=45547344"
+        },
+        {
+          "date": "2026-01-15",
+          "event": "Anthropic accepted Superpowers into its official Claude add-on directory, giving developers another way to discover and install it.",
+          "source_url": "https://github.com/anthropics/claude-plugins-official/pull/148"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Developer Matt Abrams reported 107,000 stars in a hands-on review for software company Builder.io, documenting both the workflow's benefits and its limitations.",
+          "source_url": "https://www.builder.io/blog/claude-code-superpowers-plugin"
+        },
+        {
+          "date": "2026-06-30",
+          "event": "Vincent released version 6.1.0, enabling marketplace installation for Codex, OpenAI's coding assistant.",
+          "source_url": "https://github.com/obra/superpowers/releases/tag/v6.1.0"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "The maintainers released version 7.1.0, allowing small fixes to bypass lengthy planning and reducing unnecessary questions.",
+          "source_url": "https://github.com/obra/superpowers/releases"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Superpowers appeared in the supplied daily GitHub Trending snapshot with 338,809 stars and 30,223 forks, which are copies of the repository.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/obra/superpowers",
+        "https://claude.com/marketplace/plugins/superpowers",
+        "https://www.repocharts.com/repo/github/obra/superpowers/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 102538,
+        "usage": {
+          "input_tokens": 213258,
+          "cached_input_tokens": 187575,
+          "output_tokens": 2449,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "mksglu",
+        "name": "context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "claude",
+          "claude-code",
+          "claude-code-hooks",
+          "claude-code-plugins",
+          "claude-code-skill",
+          "codex",
+          "codex-cli",
+          "context-mode",
+          "copilot",
+          "cursor-plugin",
+          "kiro",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "openclaw",
+          "opencode",
+          "pi-agent",
+          "skills",
+          "zed-extension"
+        ],
+        "homepage": "https://contextmode.ai",
+        "stars": 41449,
+        "forks": 2742,
+        "stars_in_period": 968,
+        "period": "daily",
+        "built_by": [
+          "mksglu",
+          "claude",
+          "github-actions",
+          "ipedro",
+          "ousamabenyounes"
+        ],
+        "created_at": "2026-02-23T05:56:28Z",
+        "pushed_at": "2026-12-16T07:06:36Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmksglu%2Fcontext-mode\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "mksglu/context-mode",
+      "analyzed_at": "2026-12-16T08:24:17.742632728Z",
+      "reason_sources": [
+        "https://news.ycombinator.com/item?id=47148025",
+        "https://news.ycombinator.com/item?id=47193064",
+        "https://github.com/mksglu/context-mode",
+        "https://contextmode.ai/open-source/stats",
+        "https://github-trending.top/en/repo/mksglu/context-mode",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original demonstration made an everyday frustration measurable. Creator Mert Köseoğlu showed how 315 KB of information returned by programming tools could become just 5.4 KB for an AI assistant to read. These were his own test results, but they made the potential benefit easy to understand.",
+        "A detailed explanation reached the front page of Hacker News, a discussion site popular with software developers. It received 570 points and 107 comments, substantially expanding the audience beyond the initial announcement. Developers debated both the approach and its limitations.",
+        "The free plugin expanded beyond Claude Code to support 11 AI coding assistants. Developers could use it with tools they already knew, while keeping searchable records on their own computers. This broadened its potential audience considerably.",
+        "Interest translated into substantial distribution. The project recorded 291,933 downloads through npm, a software distribution service, between 2026-11-14 and 2026-12-13. Downloads include repeat installations and updates, so they cannot establish the number of active users.",
+        "Repeated appearances on GitHub Trending gave the project additional opportunities to reach developers browsing popular software. An independent tracker recorded it in first place from 2026-12-11 through 2026-12-14 and second place on 2026-12-15. That visibility may have reinforced an already growing wave of interest.",
+        "The 2026-12-16 GitHub Trending snapshot shows 968 additional stars and 41,449 total. Stars are bookmarks or expressions of interest, not confirmed users. The gain continues a multi-day surge, but no particular announcement, release or endorsement could be established as its original trigger."
+      ],
+      "problem": "AI coding assistants have limited working memory. When they read large files, inspect websites or run software tests, the resulting information can crowd out earlier instructions and decisions, interrupting long programming sessions.",
+      "solution": "Context Mode processes information on the developer’s computer and keeps the full results in a searchable local database. The AI assistant receives only the relevant portions, such as the errors from a lengthy test report. It can retrieve additional details later without filling its working memory with the entire report.",
+      "target_users": "Software developers who use AI assistants for extended programming, debugging, research or testing sessions, particularly when working with large projects and lengthy tool results.",
+      "launch_channel": "X",
+      "launch_url": "https://x.com/mksglu/status/2025830253235413169",
+      "launch_date": "2026-02-23",
+      "how_it_spread": "Köseoğlu’s initial announcement on X attracted little attention. A demonstration and subsequent technical article on Hacker News introduced the project to a much larger developer audience. Support for additional coding assistants broadened its reach, while recurring GitHub Trending appearances helped people rediscover it. The evidence does not establish a major corporate partnership, funding announcement or single influential endorsement behind the December surge.",
+      "timeline": [
+        {
+          "date": "2026-02-23",
+          "event": "Mert Köseoğlu created the repository and announced it on X. Independent reporting documents just 19 likes on the original post.",
+          "source_url": "https://stringers.io/en/news/github-mksglu_context-mode.html"
+        },
+        {
+          "date": "2026-02-25",
+          "event": "Köseoğlu demonstrated the plugin on Hacker News, earning 84 points and 23 comments from developers evaluating the idea.",
+          "source_url": "https://news.ycombinator.com/item?id=47148025"
+        },
+        {
+          "date": "2026-02-28",
+          "event": "Köseoğlu’s longer technical explanation reached the Hacker News front page, generating a substantially larger discussion about AI working memory.",
+          "source_url": "https://news.ycombinator.com/item?id=47193064"
+        },
+        {
+          "date": "2026-04-23",
+          "event": "Independent tracker CopoHub first recorded Context Mode on GitHub Trending, documenting its visibility beyond the original launch discussions.",
+          "source_url": "https://github-trending.top/en/repo/mksglu/context-mode"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "The project recorded 8,718 new stars during October, more than double September’s 4,242, marking another substantial wave of interest.",
+          "source_url": "https://contextmode.ai/open-source/stats"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Köseoğlu released a rewritten version that automatically handled tool results across ten coding assistants, making the approach accessible to more developers.",
+          "source_url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.0"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "The maintainers released a fix for cleaning up stored project data. The December surge was already underway before this maintenance release.",
+          "source_url": "https://github.com/mksglu/context-mode/releases"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Independent tracker Agent Data Co recorded 40,523 stars, up from 35,061 on December 8, confirming a sustained acceleration in interest.",
+          "source_url": "https://agentdataco.com/repo/mksglu/context-mode"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "The supplied GitHub Trending snapshot recorded 41,449 stars and 2,742 forks. Forks represent repository copies, without establishing active use.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/mksglu/context-mode"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 104768,
+        "usage": {
+          "input_tokens": 155952,
+          "cached_input_tokens": 132659,
+          "output_tokens": 2443,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "shiyu-coder",
+        "name": "Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "license": "MIT",
+        "stars": 49579,
+        "forks": 8288,
+        "stars_in_period": 76,
+        "period": "daily",
+        "built_by": [
+          "shiyu-coder",
+          "Luciferbobo",
+          "CharlesJ-ABu",
+          "AnMakc",
+          "randyy179"
+        ],
+        "created_at": "2025-07-01T02:54:32Z",
+        "pushed_at": "2026-04-13T12:38:49Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fshiyu-coder%2FKronos\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "shiyu-coder/Kronos",
+      "analyzed_at": "2026-12-16T08:22:19.494429995Z",
+      "reason_sources": [
+        "https://arxiv.org/abs/2508.02739",
+        "https://github.com/shiyu-coder/Kronos",
+        "https://eraofminds.com/blog/kronos-ai-trading-model/",
+        "https://github-trending.top/repo/shiyu-coder/Kronos",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The researchers trained Kronos on more than 12 billion trading records from 45 exchanges. They reported a 93% improvement over a leading general-purpose forecasting model on a measure of how well predictions rank assets. That gave financial researchers a concrete reason to investigate it. The figure does not mean it predicts prices correctly 93% of the time.",
+        "The developers released three trained models, forecasting examples and tools for adapting them to new markets. This allowed individual researchers and developers to experiment without collecting billions of trading records or training an AI model from scratch.",
+        "An October 2026 post on X compared reading financial charts with how conversational AI reads English. The publication Era of Minds recorded approximately 128,340 views and 3,942 bookmarks on the post. Its own Bitcoin experiment also exposed the limits of the excitement. Kronos beat a simple unchanged-price forecast in only 13 of 40 tests.",
+        "Attention returned in several waves. A GitHub Trending archive recorded 37,048 stars on 2026-08-13, 43,044 on 2026-10-22 and 46,694 on 2026-11-04. Repeated appearances on the daily rankings gave the project additional opportunities to reach developers browsing popular software.",
+        "The supplied 2026-12-16 snapshot records 76 new stars, bringing the total to 49,579, alongside 8,288 forks. Stars indicate interest or bookmarks, while forks are copies of the code. Neither establishes active trading use. A separate archive recorded 109 daily stars and eighth place that day, suggesting different collection times. No specific December announcement or release could be verified as the trigger."
+      ],
+      "problem": "Financial researchers and traders want to forecast how prices and trading activity might change. Building a model that can learn from the noisy, interconnected movements of different markets requires substantial historical data and computing resources.",
+      "solution": "Kronos is an AI model trained to recognize patterns in historical financial trading data. It reads sequences of price ranges, opening and closing prices, and trading volumes, then generates possible future values for those measurements. Users can examine the forecasts and test them against actual market outcomes.",
+      "target_users": "Financial researchers, developers building market-analysis software, and traders who use statistical models to investigate forecasts and test trading ideas against historical data.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Yu Shi and six fellow researchers published their findings through arXiv, a public research archive. Developers began discussing access to the training data on GitHub within days. Downloadable models, customization tools and later social media coverage brought the work to a broader audience interested in AI-assisted trading. The original public launch announcement could not be established.",
+      "timeline": [
+        {
+          "date": "2025-06-30",
+          "event": "The repository owner uploaded the base model to Hugging Face, a platform for sharing AI models. Its original public availability remains uncertain.",
+          "source_url": "https://huggingface.co/NeoQuasar/Kronos-base/commits/main"
+        },
+        {
+          "date": "2025-07-01",
+          "event": "The developers created the GitHub repository that would host Kronos's code and documentation.",
+          "source_url": "https://osscharts.com/repo/shiyu-coder/kronos/"
+        },
+        {
+          "date": "2025-08-02",
+          "event": "Yu Shi and six coauthors submitted their research to arXiv, documenting the training data, forecasting method and experimental results.",
+          "source_url": "https://arxiv.org/abs/2508.02739"
+        },
+        {
+          "date": "2025-08-08",
+          "event": "An early GitHub discussion prompted the owner to explain that training data would remain private and customization scripts were under consideration.",
+          "source_url": "https://github.com/shiyu-coder/Kronos/issues/1"
+        },
+        {
+          "date": "2025-08-17",
+          "event": "The developers released scripts allowing researchers to adapt Kronos to their own financial datasets.",
+          "source_url": "https://github.com/shiyu-coder/Kronos"
+        },
+        {
+          "date": "2025-11-10",
+          "event": "The team announced acceptance at AAAI 2026, an international artificial intelligence research conference, giving the work recognition through academic peer review.",
+          "source_url": "https://github.com/shiyu-coder/Kronos"
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Kronos reached sixth place on GitHub's daily Trending list with 37,048 stars, demonstrating substantial interest before the October publicity.",
+          "source_url": "https://github-trending.top/repo/shiyu-coder/Kronos"
+        },
+        {
+          "date": "2026-10-18",
+          "event": "The financial research account @quantscience_ introduced Kronos to a large audience on X, attracting thousands of bookmarks within two days.",
+          "source_url": "https://eraofminds.com/blog/kronos-ai-trading-model/"
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Era of Minds published an independent Bitcoin forecasting experiment that challenged optimistic interpretations of the project's research results.",
+          "source_url": "https://eraofminds.com/blog/kronos-ai-trading-model/"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Kronos reached third place on GitHub Trending, with an archive recording 855 new daily stars during another burst of attention.",
+          "source_url": "https://github-trending.top/repo/shiyu-coder/Kronos"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Kronos appeared in the daily top ten for a fourth consecutive day. The available evidence does not establish what triggered this renewed interest.",
+          "source_url": "https://github-trending.top/repo/shiyu-coder/Kronos"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/trending",
+        "https://github.com/shiyu-coder/Kronos/releases",
+        "https://huggingface.co/papers/2508.02739",
+        "https://shiyu-coder.github.io/Kronos-demo/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 102347,
+        "usage": {
+          "input_tokens": 207172,
+          "cached_input_tokens": 181919,
+          "output_tokens": 2396,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "homepage": "https://aihero.dev/skills",
+        "license": "MIT",
+        "stars": 348764,
+        "forks": 29619,
+        "stars_in_period": 953,
+        "period": "daily",
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "gabimoncha"
+        ],
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-12-16T08:07:36Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmattpocock%2Fskills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "mattpocock/skills",
+      "analyzed_at": "2026-12-16T08:22:17.069044306Z",
+      "reason_sources": [
+        "https://www.youtube.com/watch?v=EJyuu6zlQCg",
+        "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+        "https://www.youtube.com/watch?v=M6mYodf0dJM",
+        "https://github.com/mattpocock/skills/issues/21",
+        "https://skills.sh/mattpocock/skills",
+        "https://www.thoughtworks.com/radar/tools/mattpocock-skills",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Matt Pocock already had an audience as a programming educator. His March video demonstrated five techniques he personally used with Claude Code, an AI coding assistant. It accumulated more than 579,000 views, giving the project substantial exposure through practical demonstrations.",
+        "One particularly shareable technique, called grill-me, makes the AI interview its user before beginning work. Pocock published the complete instructions separately in March, making it easy for people to try the idea even outside software development.",
+        "Pocock expanded from demonstrating individual techniques to teaching an entire development process. His July tutorial, which covered planning, implementation and code review, accumulated more than 968,000 views. He reported approximately 170,000 repository stars at publication.",
+        "By August, Anthropic, the company behind Claude Code, had accepted the collection into its official catalog of extensions. This made it easier for existing Claude Code users to discover and install the collection directly.",
+        "The collection reached developers beyond Pocock's own teaching channels. The skills.sh directory recorded 37.1 million individual skill installations, including 1.7 million for grill-me. Multiple skills can be installed together, so these figures measure distribution rather than unique or active users.",
+        "Thoughtworks, a technology consultancy that advises companies on software development, recommended trying the collection in November. Its engineers reported finding it useful for examining assumptions and applying established engineering practices, giving professional teams an independent reason to evaluate it.",
+        "On 2026-12-16, GitHub Trending recorded 953 new stars. The supplied snapshot counted 348,764 total stars and 29,619 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Continued teaching, distribution and professional recommendations plausibly sustain interest, but no specific announcement or release could be established as the cause of that day's gain."
+      ],
+      "problem": "AI coding assistants can misunderstand what developers want, produce unreliable code and gradually make software harder to maintain. Developers repeatedly have to explain how they want the assistant to plan, test and review its work.",
+      "solution": "Matt Pocock's Skills gives AI coding assistants reusable, editable instructions for common software development tasks. Developers can choose individual instructions that make the assistant question unclear requirements, break work into manageable tasks, test changes or review existing code. For example, the assistant can interview the developer about a proposed feature before writing any code.",
+      "target_users": "Software developers and engineering teams that use AI coding assistants and want more control over planning, testing, debugging and maintaining their software.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Pocock introduced individual techniques through videos and his AI Hero educational website. Developers subsequently shared adaptations on Reddit, an online discussion platform, including ways to combine his planning techniques with other AI assistants. Longer tutorials, inclusion in an official extension catalog and independent professional evaluations broadened its reach. The original public announcement remains unverified.",
+      "timeline": [
+        {
+          "date": "2026-02-03",
+          "event": "Matt Pocock created the GitHub repository and saved its first changes, collecting instructions from his personal AI development setup.",
+          "source_url": "https://repodispatch.online/en/dispatches/006-mattpocock-skills/"
+        },
+        {
+          "date": "2026-03-16",
+          "event": "Pocock demonstrated five everyday AI coding techniques on YouTube, giving viewers practical examples of how to use the collection.",
+          "source_url": "https://www.youtube.com/watch?v=EJyuu6zlQCg"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Pocock shared the grill-me instructions separately on AI Hero, allowing readers to try the interview technique without adopting the entire collection.",
+          "source_url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral"
+        },
+        {
+          "date": "2026-07-16",
+          "event": "Pocock published a complete development tutorial and reported approximately 170,000 GitHub stars, documenting substantial interest five months after creation.",
+          "source_url": "https://www.youtube.com/watch?v=M6mYodf0dJM"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "By this date, project records confirmed acceptance into Claude Code's official extension catalog, simplifying installation for existing users.",
+          "source_url": "https://github.com/mattpocock/skills/issues/21"
+        },
+        {
+          "date": "2026-10-29",
+          "event": "The project released version 1.3.2, improving how its built-in guide checks instructions before recommending what users should do.",
+          "source_url": "https://github.com/mattpocock/skills/releases"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks recommended testing the collection in its Technology Radar, a guide that helps engineering teams evaluate emerging development tools.",
+          "source_url": "https://www.thoughtworks.com/radar/tools/mattpocock-skills"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Pocock continued maintaining individual skills, including renaming a personal assistant feature. The changes provide no clear explanation for the following day's attention.",
+          "source_url": "https://github.com/mattpocock/skills/commits"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "GitHub listed the repository among its daily trending projects with 953 new stars, confirming continued developer interest.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/mattpocock/skills",
+        "https://www.aihero.dev/skills",
+        "https://skills.sh/mattpocock/skills",
+        "https://www.reddit.com/r/hermesagent/comments/1sz4px1/matt_pococks_skills_repo_hermes_subagents_for/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 105424,
+        "usage": {
+          "input_tokens": 185340,
+          "cached_input_tokens": 160823,
+          "output_tokens": 2219,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "danieldaeschle",
+        "name": "rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "topics": [
+          "artcraft",
+          "gpui",
+          "ms-teams",
+          "rust"
+        ],
+        "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+        "license": "MIT",
+        "stars": 2112,
+        "forks": 232,
+        "stars_in_period": 621,
+        "period": "daily",
+        "built_by": [
+          "danieldaeschle",
+          "claude",
+          "d0dg3r",
+          "cseda-gullivernet",
+          "sedax90"
+        ],
+        "created_at": "2026-10-07T16:00:48Z",
+        "pushed_at": "2026-12-16T08:06:12Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fdanieldaeschle%2Frusty-teams\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "danieldaeschle/rusty-teams",
+      "analyzed_at": "2026-12-16T08:24:23.292451808Z",
+      "reason_sources": [
+        "https://news.ycombinator.com/item?id=50642773",
+        "https://github.com/danieldaeschle/rusty-teams",
+        "https://stringers.io/en/news/github-danieldaeschle_rusty-teams.html",
+        "https://rust.dev/news/rusty-teams-090-screen-sharing",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "People who must use Microsoft Teams at work have an incentive to find a faster alternative. An early discussion on Hacker News, a technology discussion site, confirmed that interest while also exposing a barrier to adoption. Employers may prohibit unofficial applications from accessing confidential conversations.",
+        "The project makes trying an alternative relatively straightforward. It uses an existing Microsoft work account, opens previously downloaded conversations immediately and supports offline search. Linux users also get a dedicated desktop application. These features address everyday frustrations without requiring an entire workplace to change communication platforms.",
+        "The clearest apparent accelerator was a 2026-12-13 post by @rammcodes on X, the social media platform. Technology publication Stringers reported 1,456 likes and 49 replies, followed by a jump from 238 to 1,092 GitHub stars on 2026-12-15. The timing suggests the post helped spread awareness, although its exact contribution cannot be measured.",
+        "The project was becoming useful for more than messaging. On 2026-12-15, Rust.dev, a publication for developers using the Rust programming language, covered improvements that enabled screen sharing with people using Microsoft's desktop application. This gave potential users a concrete example of compatibility with colleagues.",
+        "The 2026-12-16 GitHub Trending snapshot recorded 621 new stars, bringing the total to 2,112, alongside 232 forks. Stars represent interest or bookmarks, while forks are copies of the code. Neither establishes active usage. The gain follows the social media exposure and technical coverage, but the precise cause of that day's increase remains unverified."
+      ],
+      "problem": "People whose employers require Microsoft Teams may find the application slow or inconvenient, particularly when reopening conversations or searching old messages. Linux users also have limited options for a dedicated desktop application.",
+      "solution": "Rusty Teams is an unofficial desktop application for Microsoft Teams on Windows, Linux and macOS. It connects to an existing work account, stores conversations locally for quick access and synchronizes new messages. Users can chat, search previous messages offline, join meetings and share their screens.",
+      "target_users": "Employees who rely on Microsoft Teams, particularly Linux users and people seeking a more responsive desktop experience, where workplace security policies permit unofficial applications.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Developer Daniel Däschle published the code on GitHub, a platform for sharing software. Contributor d0dg3r subsequently introduced it to Hacker News, where discussion was modest. A later social media recommendation reached a much larger audience, followed by specialist coverage and GitHub Trending visibility. The original public announcement could not be established.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "Daniel Däschle created the GitHub repository, establishing the project's earliest documented development milestone.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams"
+        },
+        {
+          "date": "2026-11-06",
+          "event": "The first downloadable version, 0.1.0, appeared on GitHub, allowing people to try the application without compiling its source code.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.1.0"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Contributor d0dg3r presented Rusty Teams on Hacker News. The submission received eight points and three comments, indicating limited initial attention.",
+          "source_url": "https://news.ycombinator.com/item?id=50642773"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Version 0.8.0 accumulated 1,812 reported downloads while the repository had 161 stars, suggesting distribution beyond its visible GitHub following.",
+          "source_url": "https://stringers.io/en/news/github-danieldaeschle_rusty-teams.html"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "@rammcodes shared Rusty Teams on X. Stringers documented substantial engagement, providing the strongest evidence of a wider publicity breakthrough.",
+          "source_url": "https://stringers.io/en/news/github-danieldaeschle_rusty-teams.html"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "Version 0.9.0 improved screen sharing during direct calls with official Teams users, addressing a practical obstacle to everyday workplace use.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Rust.dev highlighted the calling improvements, introducing the project to readers interested in desktop software development.",
+          "source_url": "https://rust.dev/news/rusty-teams-090-screen-sharing"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Ageshio, a GitHub activity tracker, recorded the project's first daily Trending appearance at tenth place, extending its visibility among developers.",
+          "source_url": "https://ageshio.dev/repo/danieldaeschle/rusty-teams/"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/trending",
+        "https://github.com/danieldaeschle/rusty-teams/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 122287,
+        "usage": {
+          "input_tokens": 220482,
+          "cached_input_tokens": 198382,
+          "output_tokens": 2286,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "openai",
+        "name": "plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 9396,
+        "forks": 1204,
+        "stars_in_period": 106,
+        "period": "daily",
+        "built_by": [
+          "cching-openai",
+          "ashwinm-oai",
+          "Aismit",
+          "vb-openai",
+          "gverma-openai"
+        ],
+        "created_at": "2026-03-04T21:52:32Z",
+        "pushed_at": "2026-12-14T22:05:03Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fopenai%2Fplugins\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "openai/plugins",
+      "analyzed_at": "2026-12-16T08:22:37.013949235Z",
+      "reason_sources": [
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://openai.com/index/codex-for-almost-everything/",
+        "https://github.com/openai/skills",
+        "https://github.com/openai/plugins",
+        "https://gitnova.dev/en/r/openai/plugins"
+      ],
+      "why_popular": [
+        "OpenAI, the company behind ChatGPT, built a plugin directory directly into Codex, its AI coding assistant. This gave developers a way to discover and install extensions without having to search for them independently.",
+        "OpenAI expanded the selection with more than 90 additional plugins in April. Connections to familiar tools for managing software projects, reviewing code and working with documents gave more people practical reasons to explore the collection.",
+        "OpenAI retired its earlier collection of reusable AI instructions and directed visitors to this repository. That created an ongoing source of attention from developers looking for current examples.",
+        "The collection gives developers working examples they can adapt for tasks such as building mobile applications, translating designs into code and publishing websites. The supplied snapshot records 9,396 stars and 1,204 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active usage.",
+        "On 2026-12-16, the repository gained 106 stars and ranked 11th on GitHub's daily global Trending list. The previous day's listing recorded 232 new stars, suggesting a continuing burst of interest. No specific announcement, release or viral recommendation could be verified as the cause."
+      ],
+      "problem": "People using AI coding assistants often have to repeatedly explain their team's procedures and connect the assistant to the applications they use. Developers who want to share that setup also need reliable examples of how to package it.",
+      "solution": "OpenAI Plugins collects reusable extensions for Codex, OpenAI's AI coding assistant. Each extension can combine instructions for completing a task with connections to relevant applications. Users can access prepared workflows, while developers can inspect and adapt the examples to create extensions of their own.",
+      "target_users": "Developers building AI-assisted workflows, software teams sharing common procedures, and Codex users who want to work with design, documentation and development tools.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "OpenAI introduced plugins through Codex's built-in directory. Developers soon began discussing extensions on Reddit and reporting how Codex retrieved this repository on GitHub. OpenAI subsequently expanded the catalog and directed users of its older examples here. The repository's original public announcement remains unverified.",
+      "timeline": [
+        {
+          "date": "2026-03-04",
+          "event": "OpenAI created the repository on GitHub, the website where developers publish and collaborate on software. Its initial public availability remains uncertain.",
+          "source_url": "https://github.com/openai/plugins"
+        },
+        {
+          "date": "2026-03-26",
+          "event": "OpenAI introduced a built-in Codex plugin directory, giving users a central place to discover and install reusable workflows.",
+          "source_url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "A Reddit participant started an independent collection of Codex plugins, showing that developers were already organizing and sharing extensions.",
+          "source_url": "https://www.reddit.com/r/codex/comments/1s50fgz/plugins_for_codex_just_dropped_so_i_started_an/"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "A developer reported a download problem that documented how Codex automatically retrieved this repository during startup, establishing its direct product integration.",
+          "source_url": "https://github.com/openai/codex/issues/16004"
+        },
+        {
+          "date": "2026-04-16",
+          "event": "OpenAI announced more than 90 additional plugins, expanding the range of applications and everyday tasks Codex could handle.",
+          "source_url": "https://openai.com/index/codex-for-almost-everything/"
+        },
+        {
+          "date": "2026-08-23",
+          "event": "A developer documented that OpenAI's retired collection of reusable instructions now directed visitors to this repository for current examples.",
+          "source_url": "https://github.com/openai/codex/issues/40185"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Zendot, a technology publication, explained the collection and reported approximately 6,800 stars and 897 forks, documenting substantial interest before December.",
+          "source_url": "https://zendot.org/en/posts/openai-plugins"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "OpenAI updated the repository, according to the supplied metadata. No corresponding formal release or demonstrated connection to the subsequent surge was identified.",
+          "source_url": "https://github.com/openai/plugins"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "OpenAI updated Codex to make installed plugin instructions selectable in cloud conversations. Its influence on repository traffic remains unknown.",
+          "source_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "GitNova, a repository tracking service, recorded a second consecutive day at 11th globally on GitHub Trending, with 106 additional stars.",
+          "source_url": "https://gitnova.dev/en/r/openai/plugins"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/openai/skills",
+        "https://github.com/openai/plugins/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
