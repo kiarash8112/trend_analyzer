@@ -1,0 +1,2252 @@
+[
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 90160,
+        "usage": {
+          "input_tokens": 155092,
+          "cached_input_tokens": 135459,
+          "output_tokens": 2168,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "openai",
+        "name": "plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 10776,
+        "forks": 1309,
+        "stars_in_period": 1238,
+        "period": "daily",
+        "built_by": [
+          "cching-openai",
+          "ashwinm-oai",
+          "Aismit",
+          "vb-openai",
+          "gverma-openai"
+        ],
+        "created_at": "2026-03-04T21:52:32Z",
+        "pushed_at": "2026-12-14T22:05:03Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "ChatGPT Retrieval Plugin",
+          "url": "https://github.com/openai/chatgpt-retrieval-plugin",
+          "discussion_url": "https://news.ycombinator.com/item?id=35278597",
+          "points": 46,
+          "comments": 2,
+          "posted_at": "2023-03-23T17:51:01Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "ChatGPT Plugins, up and running in \u003c5 minutes",
+          "url": "https://github.com/openai/plugins-quickstart",
+          "discussion_url": "https://news.ycombinator.com/item?id=35515369",
+          "points": 32,
+          "comments": 1,
+          "posted_at": "2023-04-10T18:11:06Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Codex Plugin for Claude Code",
+          "url": "https://github.com/openai/codex-plugin-cc",
+          "discussion_url": "https://news.ycombinator.com/item?id=47578004",
+          "points": 7,
+          "comments": 0,
+          "posted_at": "2026-03-30T18:37:27Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "A plugin for GPT-3 AI assisted note taking in Logseq",
+          "url": "https://github.com/briansunter/logseq-plugin-gpt3-openai",
+          "discussion_url": "https://news.ycombinator.com/item?id=33537554",
+          "points": 5,
+          "comments": 0,
+          "posted_at": "2022-11-09T20:43:33Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "OpenAI GPT-3 Logseq plugin",
+          "url": "https://github.com/briansunter/logseq-plugin-gpt3-openai",
+          "discussion_url": "https://news.ycombinator.com/item?id=31643026",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2022-06-06T17:08:53Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "ChatGPT Plugin Quickstart Using Python and FastAPI",
+          "url": "https://github.com/Azure-Samples/openai-plugin-fastapi",
+          "discussion_url": "https://news.ycombinator.com/item?id=36312499",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2023-06-13T16:20:45Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Build and Deploy a ChatGPT Plugin Using Python and FastAPI",
+          "url": "https://github.com/Azure-Samples/openai-plugin-fastapi",
+          "discussion_url": "https://news.ycombinator.com/item?id=36052431",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2023-05-24T00:15:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Codex Plugin for Claude Code",
+          "url": "https://github.com/openai/codex-plugin-cc",
+          "discussion_url": "https://news.ycombinator.com/item?id=47604808",
+          "points": 1,
+          "comments": 1,
+          "posted_at": "2026-04-01T18:41:45Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "OpenAI Codex Game Studio Plugin",
+          "url": "https://github.com/openai/plugins/pull/26",
+          "discussion_url": "https://news.ycombinator.com/item?id=47405842",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-03-16T22:26:01Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "openai/plugins",
+      "analyzed_at": "2026-12-17T13:31:07.07800177Z",
+      "reason_sources": [
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://github.com/openai/codex/issues/16004",
+        "https://openai.com/index/codex-for-almost-everything/",
+        "https://github.com/openai/codex/issues/40185",
+        "https://github-trending-dev.vercel.app/repo/openai/plugins/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "OpenAI, the company behind ChatGPT, introduced a built-in plugin directory in Codex, its AI assistant for software development. This gave existing Codex users a convenient way to discover and install extensions without searching for them individually.",
+        "Codex directly retrieves this repository when starting up. A developer's investigation of a download failure confirmed that the collection was part of the product's distribution system, giving its examples a practical audience beyond people browsing GitHub.",
+        "OpenAI expanded Codex with more than 90 additional plugins in April. These connected the assistant to tools people already used for managing projects, reviewing code and publishing software, broadening the audience for plugin examples.",
+        "OpenAI retired its separate collection of reusable AI instructions and directed visitors to this repository. That gave developers looking for current examples another reason to discover it.",
+        "An independent GitHub Trending tracker recorded 106 new stars on 2026-12-16. This establishes that the repository was already gaining visibility immediately before the much larger daily increase.",
+        "The supplied GitHub Trending snapshot for 2026-12-17 records 1,238 new stars, bringing the total to 10,776, alongside 1,309 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither measures active use. The sharp increase is clear, but no specific announcement or viral post could be verified as its cause."
+      ],
+      "problem": "AI coding assistants need instructions and connections to other applications to handle specialized tasks. Developers often have to assemble these pieces themselves and work out how to make them reusable.",
+      "solution": "OpenAI Plugins collects ready-made extensions for Codex, OpenAI's AI coding assistant. Each extension packages instructions and connections to relevant tools so users can perform tasks such as building an iPhone app or turning a design into working software. Developers can also study the examples to create their own extensions.",
+      "target_users": "Software developers, teams using Codex and people building AI extensions who want reusable workflows or working examples of how to connect an assistant to other applications.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "OpenAI introduced plugins through Codex itself. Developers soon began sharing independent collections on Reddit, an online discussion platform, and investigating how Codex obtained its plugins on GitHub. Later, OpenAI redirected visitors from an older collection of instructions, and independent technology publications explained the repository. The original public announcement for this specific repository remains unverified.",
+      "timeline": [
+        {
+          "date": "2026-03-04",
+          "event": "OpenAI created the repository on GitHub, a platform for sharing software. Its first public availability remains uncertain.",
+          "source_url": "https://github.com/openai/plugins"
+        },
+        {
+          "date": "2026-03-26",
+          "event": "OpenAI introduced a built-in Codex plugin directory, making packaged workflows discoverable and installable directly inside the assistant.",
+          "source_url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "A Reddit participant started an independent plugin collection, showing that developers were already organizing and sharing extensions.",
+          "source_url": "https://www.reddit.com/r/codex/comments/1s50fgz/plugins_for_codex_just_dropped_so_i_started_an/"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "A developer documented Codex downloading this repository during startup, confirming its direct integration into the product.",
+          "source_url": "https://github.com/openai/codex/issues/16004"
+        },
+        {
+          "date": "2026-04-16",
+          "event": "OpenAI announced more than 90 additional plugins, expanding the range of applications and tasks Codex could handle.",
+          "source_url": "https://openai.com/index/codex-for-almost-everything/"
+        },
+        {
+          "date": "2026-08-23",
+          "event": "A developer documented that OpenAI's retired collection of reusable instructions directed visitors here for current examples.",
+          "source_url": "https://github.com/openai/codex/issues/40185"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Zendot, a technology publication, explained the repository and reported approximately 6,800 stars and 897 forks, documenting substantial earlier interest.",
+          "source_url": "https://zendot.org/en/posts/openai-plugins"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "OpenAI updated the repository, according to the supplied metadata. GitHub lists no formal release explaining the subsequent attention.",
+          "source_url": "https://github.com/openai/plugins/releases"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "OpenAI updated Codex to let users select installed plugin instructions in cloud conversations. Its effect on repository visits remains unknown.",
+          "source_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Daily Diff, an independent GitHub Trending tracker, recorded 106 new stars, establishing visibility before the larger surge.",
+          "source_url": "https://github-trending-dev.vercel.app/repo/openai/plugins/"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The supplied daily Trending snapshot recorded 1,238 new stars, more than eleven times the preceding day's independently recorded gain.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 91180,
+        "usage": {
+          "input_tokens": 183886,
+          "cached_input_tokens": 160059,
+          "output_tokens": 2352,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "homepage": "https://aihero.dev/skills",
+        "license": "MIT",
+        "stars": 350348,
+        "forks": 29714,
+        "stars_in_period": 1341,
+        "period": "daily",
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "gabimoncha"
+        ],
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-12-17T12:00:34Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "AI Coding Agent Skills for Real Engineers",
+          "url": "https://github.com/mattpocock/skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=49529329",
+          "points": 43,
+          "comments": 14,
+          "posted_at": "2026-09-01T22:48:47Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "\"Grill Me\" Skill",
+          "url": "https://www.aihero.dev/skills-grill-me",
+          "discussion_url": "https://news.ycombinator.com/item?id=49060906",
+          "points": 4,
+          "comments": 0,
+          "posted_at": "2026-07-26T18:29:09Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "The /Handoff Skill",
+          "url": "https://www.aihero.dev/skills-handoff",
+          "discussion_url": "https://news.ycombinator.com/item?id=49314166",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-08-15T20:45:49Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "My 'Grill Me' Skill Went Viral",
+          "url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+          "discussion_url": "https://news.ycombinator.com/item?id=48944977",
+          "points": 3,
+          "comments": 1,
+          "posted_at": "2026-07-17T09:06:56Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Skills for Real Engineers. Straight from my .claude directory",
+          "url": "https://github.com/mattpocock/skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=48443601",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2026-06-08T10:38:03Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "More Than Skills, Frameworks",
+          "url": "https://github.com/mattpocock/skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=48192666",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-05-19T12:54:36Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "My Skill Makes Claude Code Great at TDD",
+          "url": "https://www.aihero.dev/skill-test-driven-development-claude-code",
+          "discussion_url": "https://news.ycombinator.com/item?id=47134817",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-02-24T09:20:44Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "mattpocock/skills",
+      "analyzed_at": "2026-12-17T13:29:36.595196195Z",
+      "reason_sources": [
+        "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+        "https://github.com/mattpocock/skills",
+        "https://github.com/mattpocock/skills/issues/21",
+        "https://skills.sh/mattpocock/skills",
+        "https://www.thoughtworks.com/radar/tools/mattpocock-skills",
+        "https://toprepo.dev/en/repo/mattpocock/skills",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Matt Pocock, a programming educator, found an accessible way to demonstrate the collection. His widely shared grill-me skill makes an AI assistant interview users about their plans before starting work. Readers could immediately try the technique, even outside programming.",
+        "Developers can adopt individual instructions for planning, testing or debugging and adapt them to their own projects. This makes the collection particularly useful to people who want more reliable AI-generated code while retaining control over how they work.",
+        "Acceptance into Claude Code’s official extension catalog made the collection easier to discover and install for people already using that AI coding assistant. The project also supports several other coding assistants.",
+        "The skills.sh installation directory recorded 37.2 million individual skill installations, including 1.7 million for grill-me. This demonstrates substantial distribution beyond GitHub bookmarks, although people can install multiple skills or reinstall them.",
+        "Thoughtworks, a software consultancy that publishes guidance for engineering teams, recommended trying the collection in November. Its reviewers found the skills useful for examining requirements and assumptions, while cautioning teams to evaluate individual instructions before adopting them.",
+        "Interest accelerated during December. Independent tracking recorded daily gains rising from 544 stars on December 10 to 990 on December 16 and 1,342 on December 17. This suggests momentum was building across several days.",
+        "The December 17, 2026 GitHub Trending snapshot reports 1,341 new stars and 350,348 overall. Stars indicate interest or bookmarking, not active use. The independent tracker recorded a slightly different daily gain and an earlier total of 349,430. No specific announcement or release could be established as the cause of the surge."
+      ],
+      "problem": "AI coding assistants can confidently build the wrong feature, overlook important requirements or produce code that becomes difficult to maintain. Developers repeatedly have to explain how they want the assistant to plan, test and review its work.",
+      "solution": "mattpocock/skills is a collection of reusable written instructions that teach AI coding assistants how to approach common software development tasks. Developers can choose and adapt individual skills, such as one that questions them about unclear requirements before writing code or another that checks each change with an automated test.",
+      "target_users": "Software developers and engineering teams using AI coding assistants who want more consistent planning, testing, debugging and code review.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Pocock shared individual techniques through his AI Hero educational website, giving developers an easy way to discover the wider collection. Discussions on Hacker News, a technology discussion site, and availability through coding assistants helped broaden its reach. Independent evaluations followed, although the original public announcement and the relative contribution of each channel remain unclear.",
+      "timeline": [
+        {
+          "date": "2026-02-03",
+          "event": "Matt Pocock created the GitHub repository from his personal collection of AI instructions. Its original public launch announcement remains unverified.",
+          "source_url": "https://repodispatch.online/en/dispatches/006-mattpocock-skills/"
+        },
+        {
+          "date": "2026-02-24",
+          "event": "An early Hacker News submission highlighted Pocock’s approach to writing tests before code. It attracted little engagement.",
+          "source_url": "https://news.ycombinator.com/item?id=47134817"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Pocock published the complete grill-me instructions on AI Hero, letting readers try the interview technique independently.",
+          "source_url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral"
+        },
+        {
+          "date": "2026-06-18",
+          "event": "Pocock released version 1.0, adding a built-in guide to help developers choose which skill to use.",
+          "source_url": "https://aihero.dev/skills"
+        },
+        {
+          "date": "2026-07-26",
+          "event": "Another Hacker News submission focused specifically on grill-me, illustrating how individual skills circulated separately from the collection.",
+          "source_url": "https://news.ycombinator.com/item?id=49060906"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "Project records confirmed acceptance into Claude Code’s official extension catalog, removing an installation step for existing users.",
+          "source_url": "https://github.com/mattpocock/skills/issues/21"
+        },
+        {
+          "date": "2026-09-01",
+          "event": "A Hacker News submission featuring the entire repository earned 43 points and 14 comments, generating more discussion than earlier submissions.",
+          "source_url": "https://news.ycombinator.com/item?id=49529329"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "A Reddit user found grill-me useful for clarifying requirements, although other skills increased costs without improving correctness in a small experiment.",
+          "source_url": "https://www.reddit.com/r/claudeskills/comments/1xminv9/matt_pococks_skills_vs_plain_claude_code_on_3/"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks recommended a trial in its Technology Radar, bringing the collection to teams evaluating software development tools.",
+          "source_url": "https://www.thoughtworks.com/radar/tools/mattpocock-skills"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Pocock updated the planning skill to address unresolved requirements. No evidence connects these changes directly to the daily star increase.",
+          "source_url": "https://github.com/mattpocock/skills/commits"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Independent tracking showed the largest daily star gain in its available December history, confirming an acceleration in attention.",
+          "source_url": "https://toprepo.dev/en/repo/mattpocock/skills"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/mattpocock/skills",
+        "https://skills.sh/mattpocock/skills",
+        "https://github.com/mattpocock/skills/releases",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 80950,
+        "usage": {
+          "input_tokens": 174534,
+          "cached_input_tokens": 147691,
+          "output_tokens": 2268,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "shanraisshan",
+        "name": "claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "homepage": "https://linkedin.com/in/shanraisshan",
+        "license": "MIT",
+        "stars": 72005,
+        "forks": 7078,
+        "stars_in_period": 1270,
+        "period": "daily",
+        "built_by": [
+          "claude",
+          "shanraisshan",
+          "claude",
+          "neutmute",
+          "shayangd"
+        ],
+        "created_at": "2025-10-31T14:15:28Z",
+        "pushed_at": "2026-12-17T03:37:48Z"
+      },
+      "stars": {
+        "truncated": false
+      }
+    },
+    "insight": {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "analyzed_at": "2026-12-17T13:30:59.508749591Z",
+      "reason_sources": [
+        "https://www.reddit.com/r/ClaudeCode/comments/1rfxsfv/claude_code_best_practice_hits_5000_today/",
+        "https://www.reddit.com/r/ClaudeAI/comments/1s7onll/claudecodebestpractice_trending_on_github_with/",
+        "https://www.linkedin.com/posts/rammcodes_pov-you-just-discovered-a-claude-code-goldmine-activity-7510723681053167616-ViHK",
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "https://agentdataco.com/repo/shanraisshan/claude-code-best-practice",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Shayan Rais collected advice from Claude Code’s creator, Boris Cherny, alongside techniques shared by other developers. This gave people a single place to find recommendations previously scattered across social posts and discussions. His February Reddit showcase received 240 votes.",
+        "The collection gives readers working examples they can experiment with. When a Reddit reader asked what they would gain from copying the project, the author explained how to study its examples and adapt them to their own work. The March discussion received 399 votes.",
+        "Recommendations spread beyond the author's own audience. Developer Ram Maheshwari discovered the collection on LinkedIn, a professional networking platform, and encouraged his followers to save it. A reader explicitly reported bookmarking it.",
+        "Continued updates give existing readers a reason to return as Claude Code changes. The guide covers newer capabilities such as automated code reviews and coordinating several AI assistants, alongside established techniques. The supplied documentation was updated on December 16.",
+        "Independent historical tracking confirms a sudden acceleration. Agent Data Co recorded 35 additional stars on December 15, 639 on December 16 and 1,017 on December 17. Its December 17 total of 71,557 differs from the supplied snapshot, consistent with observations taken at different times.",
+        "The supplied GitHub Trending snapshot for 2026-12-17 shows 1,270 new stars that day, bringing the total to 72,005, alongside 7,078 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active usage. The renewed attention is clear, but no specific announcement, release or viral recommendation could be verified as its immediate cause."
+      ],
+      "problem": "Developers using Claude Code, an AI assistant that can write and modify software, face a growing number of features and conflicting recommendations. It can be difficult to decide which techniques to use or how to combine them into a reliable working routine.",
+      "solution": "Claude Code Best Practice is a community-maintained learning guide created by Shayan Rais. It brings together practical recommendations, explanations and working examples that developers can copy and adapt. For example, readers can see how to divide a task among several AI assistants and coordinate their results.",
+      "target_users": "Developers learning Claude Code and experienced software teams looking for repeatable ways to organize, automate and review AI-assisted programming work.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Rais repeatedly shared the collection in Reddit communities dedicated to Claude Code. Recommendations on LinkedIn and appearances on GitHub’s popular-project lists extended its reach beyond those discussions. The original announcement and the source of its earliest audience remain unverified.",
+      "timeline": [
+        {
+          "date": "2025-10-31",
+          "event": "Shayan Rais created the GitHub repository. Its creation date establishes the project's origins, although the original public announcement remains unknown.",
+          "source_url": "https://ageshio.dev/repo/shanraisshan/claude-code-best-practice/"
+        },
+        {
+          "date": "2026-02-08",
+          "event": "The HDATF project archive records its first observed GitHub Trending appearance, providing early evidence of wider discovery.",
+          "source_url": "https://hdatf.com/insights/shanraisshan--claude-code-best-practice"
+        },
+        {
+          "date": "2026-02-27",
+          "event": "Rais announced 5,000 stars in Reddit’s Claude Code forum and shared a video about adapting the assistant to individual needs.",
+          "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1rfxsfv/claude_code_best_practice_hits_5000_today/"
+        },
+        {
+          "date": "2026-03-06",
+          "event": "Rais shared tips from the collection in another Claude discussion forum, reporting that interest had doubled to 10,000 stars.",
+          "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1rm0eqo/tips_tricks_from_10000_repo_claudecodebestpractice/"
+        },
+        {
+          "date": "2026-03-13",
+          "event": "Rais reported 15,000 stars and an appearance on GitHub’s monthly Trending list, exposing the guide to developers browsing popular projects.",
+          "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1rsls8b/claudecodebestpractice_hits_github_trending/"
+        },
+        {
+          "date": "2026-03-30",
+          "event": "The project reached 25,000 stars. A Reddit discussion drew questions about how newcomers could learn from its examples.",
+          "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1s7onll/claudecodebestpractice_trending_on_github_with/"
+        },
+        {
+          "date": "2026-05-02",
+          "event": "Rais reported passing 50,000 stars after repeated GitHub Trending appearances, doubling the reported audience interest in just over a month.",
+          "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1t1h3g5/claudecodebestpractice_crossed_50000_and_was/"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Independent tracking recorded a jump of 639 stars, following several weeks when daily gains were generally measured in tens.",
+          "source_url": "https://agentdataco.com/repo/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The supplied daily Trending snapshot recorded 1,270 additional stars, confirming another surge in attention more than a year after creation.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/shanraisshan/claude-code-best-practice",
+        "https://github.com/shanraisshan/claude-code-best-practice/releases",
+        "https://www.linkedin.com/posts/shanraisshan_claude-code-best-practice-crossed-50k-activity-7456420660815249408-GsG6",
+        "https://www.linkedin.com/posts/rammcodes_pov-you-just-discovered-a-claude-code-goldmine-activity-7510723681053167616-ViHK"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 72941,
+        "usage": {
+          "input_tokens": 127533,
+          "cached_input_tokens": 107015,
+          "output_tokens": 1757,
+          "reasoning_output_tokens": 7
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "google-gemini",
+        "name": "gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "license": "Apache-2.0",
+        "stars": 5696,
+        "forks": 630,
+        "stars_in_period": 242,
+        "period": "daily",
+        "built_by": [
+          "philschmid",
+          "markmcd",
+          "Giom-V",
+          "gemini-code-assist",
+          "thorwebdev"
+        ],
+        "created_at": "2026-02-06T04:17:28Z",
+        "pushed_at": "2026-12-17T10:10:29Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Context caching guide",
+          "url": "https://ai.google.dev/gemini-api/docs/caching",
+          "discussion_url": "https://news.ycombinator.com/item?id=40364220",
+          "points": 227,
+          "comments": 39,
+          "posted_at": "2024-05-15T07:56:22Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini last models: temperature, top_p, and top_k are deprecated and ignored",
+          "url": "https://ai.google.dev/gemini-api/docs/latest-model",
+          "discussion_url": "https://news.ycombinator.com/item?id=48998606",
+          "points": 136,
+          "comments": 47,
+          "posted_at": "2026-07-21T21:27:54Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "LearnLM: An experimental task-specific model for learning science principles (2024)",
+          "url": "https://ai.google.dev/gemini-api/docs/learnlm",
+          "discussion_url": "https://news.ycombinator.com/item?id=43373726",
+          "points": 31,
+          "comments": 4,
+          "posted_at": "2025-03-15T17:00:02Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Robotics-ER 1.5",
+          "url": "https://ai.google.dev/gemini-api/docs/robotics-overview",
+          "discussion_url": "https://news.ycombinator.com/item?id=45374250",
+          "points": 21,
+          "comments": 0,
+          "posted_at": "2025-09-25T15:46:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 2.5 Flash Preview 05-20",
+          "url": "https://ai.google.dev/gemini-api/docs/models",
+          "discussion_url": "https://news.ycombinator.com/item?id=44043842",
+          "points": 9,
+          "comments": 0,
+          "posted_at": "2025-05-20T17:23:56Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "New Function Calling Guide for Gemini",
+          "url": "https://ai.google.dev/gemini-api/docs/function-calling",
+          "discussion_url": "https://news.ycombinator.com/item?id=43493719",
+          "points": 6,
+          "comments": 2,
+          "posted_at": "2025-03-27T13:56:15Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Multilingual and multi-speaker text-to-speech with the Gemini APIs",
+          "url": "https://ai.google.dev/gemini-api/docs/speech-generation",
+          "discussion_url": "https://news.ycombinator.com/item?id=44494215",
+          "points": 5,
+          "comments": 0,
+          "posted_at": "2025-07-07T20:13:55Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 3.8 Live Extended Thinking audio-to-audio",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking",
+          "discussion_url": "https://news.ycombinator.com/item?id=49715587",
+          "points": 5,
+          "comments": 1,
+          "posted_at": "2026-09-15T17:11:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "URL Context",
+          "url": "https://ai.google.dev/gemini-api/docs/url-context",
+          "discussion_url": "https://news.ycombinator.com/item?id=45019262",
+          "points": 5,
+          "comments": 1,
+          "posted_at": "2025-08-25T21:29:37Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 3.8 Flash",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+          "discussion_url": "https://news.ycombinator.com/item?id=49537605",
+          "points": 4,
+          "comments": 1,
+          "posted_at": "2026-09-02T15:16:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Agentic Video Understanding",
+          "url": "https://ai.google.dev/gemini-api/docs/video-understanding",
+          "discussion_url": "https://news.ycombinator.com/item?id=49526312",
+          "points": 3,
+          "comments": 1,
+          "posted_at": "2026-09-01T18:51:25Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini API CLI",
+          "url": "https://ai.google.dev/gemini-api/docs/cli",
+          "discussion_url": "https://news.ycombinator.com/item?id=50273291",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-10-28T13:34:17Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Interactions API",
+          "url": "https://ai.google.dev/gemini-api/docs/interactions-overview",
+          "discussion_url": "https://news.ycombinator.com/item?id=48816905",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-07-07T12:40:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Generate and edit videos with Gemini Omni Flash",
+          "url": "https://ai.google.dev/gemini-api/docs/omni",
+          "discussion_url": "https://news.ycombinator.com/item?id=48760749",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-07-02T12:51:59Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 3.1 Flash-Lite Preview",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-preview",
+          "discussion_url": "https://news.ycombinator.com/item?id=47234709",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-03-03T16:20:39Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 2.0 (Experimental)",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-v2",
+          "discussion_url": "https://news.ycombinator.com/item?id=42388740",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2024-12-11T15:30:34Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini Now Compatible with OpenAI",
+          "url": "https://ai.google.dev/gemini-api/docs/openai",
+          "discussion_url": "https://news.ycombinator.com/item?id=42093830",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2024-11-09T11:28:22Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Long Context",
+          "url": "https://ai.google.dev/gemini-api/docs/long-context",
+          "discussion_url": "https://news.ycombinator.com/item?id=41010161",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2024-07-19T19:25:41Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini 3.6 Flash",
+          "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash",
+          "discussion_url": "https://news.ycombinator.com/item?id=48993435",
+          "points": 2,
+          "comments": 2,
+          "posted_at": "2026-07-21T15:18:53Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini API RLS notes: 3.7-flash now routed to 3.8-flash, 3.5-\u003e3.6",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "discussion_url": "https://news.ycombinator.com/item?id=50039886",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2026-10-11T04:45:41Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=47014760",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-02-14T14:22:55Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "google-gemini/gemini-skills",
+      "analyzed_at": "2026-12-17T13:32:23.909900071Z",
+      "reason_sources": [
+        "https://github.com/google-gemini/gemini-skills",
+        "https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/",
+        "https://ai.google.dev/gemini-api/docs/coding-agents",
+        "https://skills.sh/google-gemini/gemini-skills/gemini-api-dev",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Google’s Gemini developer team published instructions addressing a particularly frustrating problem. AI coding assistants can recommend obsolete ways to use Google’s own AI models. Developers gained a reusable source of guidance maintained by people familiar with those models, although Google explicitly disclaims official product support.",
+        "Google published unusually concrete evidence of the benefit. Across 117 programming prompts, its researchers reported that Gemini 3 Flash’s success rate rose from 6.8% to 87% with the instructions, while Gemini 3.1 Pro improved from 28% to 96%. These were Google’s own tests, and results may differ on other tasks.",
+        "Google included the collection in its developer documentation, giving people building Gemini applications a direct route to discovering it. Support for coding assistants including Claude Code and Cursor also lets developers use the guidance inside tools they already work with.",
+        "The software instruction directory Skills.sh recorded approximately 31,900 installations of the main Gemini development skill alone. This demonstrates distribution beyond GitHub, although installations can include repeat activity and do not establish how many people regularly use it.",
+        "The 2026-12-17 snapshot recorded 242 new GitHub stars in one day, bringing the total to 5,696, alongside 630 forks. Stars indicate interest or bookmarking, while forks are copies of the project. Its established distribution helps explain continuing attention, but no verified announcement, release or viral discussion accounts for this particular daily surge."
+      ],
+      "problem": "AI coding assistants learn from information available when they are trained. When Google changes how applications connect to its Gemini AI models, assistants can produce outdated code that developers must diagnose and rewrite.",
+      "solution": "Gemini Skills gives AI coding assistants reusable instructions for building applications with Google’s Gemini models. The assistant can consult current programming guidance, examples and documentation while writing code, helping developers avoid obsolete features and incorrect requests to Google’s services.",
+      "target_users": "Software developers using AI coding assistants to build Gemini-powered applications, including chatbots, document search tools and live voice or video services.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "The collection appeared in a public directory of instructions for AI assistants shortly after its creation. An early submission to Hacker News, a technology discussion site, attracted little engagement. Google subsequently published its evaluation and promoted the collection through developer documentation. The original public announcement and the relative contribution of each channel remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-02-06",
+          "event": "Google’s Gemini organization created the GitHub repository. Its creation date establishes the project’s beginnings but does not confirm a public launch.",
+          "source_url": "https://github.com/google-gemini/gemini-skills"
+        },
+        {
+          "date": "2026-02-09",
+          "event": "Google developer engineer Mark McDonald proposed the Gemini Skills repository name and gemini-api-dev skill name. The team accepted the change.",
+          "source_url": "https://github.com/google-gemini/gemini-skills/pull/1"
+        },
+        {
+          "date": "2026-02-10",
+          "event": "Skills.sh first recorded the main Gemini development skill, providing an early public discovery and installation channel.",
+          "source_url": "https://skills.sh/google-gemini/gemini-skills/gemini-api-dev"
+        },
+        {
+          "date": "2026-02-14",
+          "event": "A Hacker News reader submitted the repository. It received one point and no comments, offering little evidence of early viral attention.",
+          "source_url": "https://news.ycombinator.com/item?id=47014760"
+        },
+        {
+          "date": "2026-03-25",
+          "event": "Google engineers Philipp Schmid and Mark McDonald published their evaluation, giving developers measurable evidence that the instructions could improve generated code.",
+          "source_url": "https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The repository appeared on GitHub’s daily Trending list with 242 additional stars. The immediate trigger remains unverified.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/coding-agents",
+        "https://github.com/google-gemini/gemini-skills/releases",
+        "https://github.com/google-gemini/gemini-skills/pulls"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 77983,
+        "usage": {
+          "input_tokens": 137572,
+          "cached_input_tokens": 114598,
+          "output_tokens": 1778,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "danieldaeschle",
+        "name": "rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "topics": [
+          "artcraft",
+          "gpui",
+          "ms-teams",
+          "rust"
+        ],
+        "homepage": "http://rusty-teams.app/",
+        "license": "MIT",
+        "stars": 2912,
+        "forks": 311,
+        "stars_in_period": 669,
+        "period": "daily",
+        "built_by": [
+          "danieldaeschle",
+          "claude",
+          "d0dg3r",
+          "cseda-gullivernet",
+          "sedax90"
+        ],
+        "created_at": "2026-10-07T16:00:48Z",
+        "pushed_at": "2026-12-17T13:17:08Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Show HN: Rusty Teams – A Native Microsoft Teams Client in Rust",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "discussion_url": "https://news.ycombinator.com/item?id=50642773",
+          "points": 8,
+          "comments": 3,
+          "posted_at": "2026-11-25T14:37:40Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "danieldaeschle/rusty-teams",
+      "analyzed_at": "2026-12-17T13:26:23.034870368Z",
+      "reason_sources": [
+        "https://github.com/danieldaeschle/rusty-teams",
+        "https://teapawt.net/rammcodes/status/2132186255551250549",
+        "https://stringers.io/en/news/github-danieldaeschle_rusty-teams.html",
+        "https://rust.dev/news/rusty-teams-090-screen-sharing",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "People whose employers require Microsoft Teams have little choice over their workplace messaging service. Rusty Teams offers them a different desktop experience with locally stored conversations, offline search and Linux support, while keeping their existing work accounts.",
+        "On 2026-12-13, developer Ram Maheshwari introduced the project to his followers on X, a social network. His post presented it as a faster, lightweight alternative and attracted more than 1,400 likes and 130,000 views. This was the clearest identifiable publicity breakthrough.",
+        "Interest accelerated sharply after that post. Stringers, a publication tracking growing software projects, recorded a jump from 238 to 1,092 GitHub stars in one day. It also reported 3,942 downloads of version 0.9.0 in under a day, although downloads can include automatic updates and repeat installations.",
+        "On 2026-12-15, Rust.dev, a publication covering the Rust programming language, highlighted improvements that let users share their screens during calls with colleagues using Microsoft's official application. This gave the project additional exposure and demonstrated progress on a practical workplace requirement.",
+        "On 2026-12-17, GitHub Trending recorded 669 additional stars, bringing the total to 2,912, alongside 311 forks. Stars indicate interest or bookmarks, while forks are copies of the code. The continuing surge is consistent with the earlier social media exposure, but no separate event was verified as the cause of that day's gain."
+      ],
+      "problem": "Employees who depend on Microsoft Teams for workplace communication may find its official application slow or inconvenient. Linux users have particularly limited desktop options, and changing their employer's communication platform is rarely practical.",
+      "solution": "Rusty Teams is an unofficial desktop application for Microsoft Teams on Windows, Linux and macOS. It connects through an existing work account, stores conversations locally for quick access and offline searches, and supports messaging, calendars and meetings. Calls and video conferencing remain experimental and can be unreliable.",
+      "target_users": "Employees, developers and especially Linux users who need Microsoft Teams for work and want a responsive desktop application for everyday messaging and meetings.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Daniel Däschle published the application on GitHub, a platform for sharing software projects. A contributor subsequently introduced it on Hacker News, a technology discussion forum, with modest engagement. Wider attention followed a recommendation on X and coverage in developer publications. The exact original public announcement remains unverified, and workplace security concerns could limit adoption.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "German developer Daniel Däschle created the GitHub repository, establishing the earliest documented development milestone.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams"
+        },
+        {
+          "date": "2026-11-06",
+          "event": "The first stable release brought messaging, channels, calls and meetings to Windows and Linux users.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.1.0"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Contributor d0dg3r shared the project on Hacker News. Eight points and three comments indicated limited early attention.",
+          "source_url": "https://news.ycombinator.com/item?id=50642773"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Version 0.8.0 accumulated 1,812 reported downloads while the project had 161 stars, showing distribution before the publicity surge.",
+          "source_url": "https://stringers.io/en/news/github-danieldaeschle_rusty-teams.html"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "Ram Maheshwari promoted Rusty Teams on X, exposing its desktop experience and offline search to a much larger audience.",
+          "source_url": "https://teapawt.net/rammcodes/status/2132186255551250549"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "Version 0.9.0 improved direct screen sharing with official Teams users, making collaboration with colleagues more practical.",
+          "source_url": "https://github.com/danieldaeschle/rusty-teams/releases"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Rust.dev covered the screen-sharing improvements, extending awareness among developers interested in desktop applications.",
+          "source_url": "https://rust.dev/news/rusty-teams-090-screen-sharing"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The project appeared on GitHub's daily Trending list with 669 new stars, demonstrating that the December attention surge was continuing.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 90135,
+        "usage": {
+          "input_tokens": 160828,
+          "cached_input_tokens": 138155,
+          "output_tokens": 2078,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "gofiber",
+        "name": "fiber",
+        "url": "https://github.com/gofiber/fiber",
+        "description": "⚡️ Express inspired web framework written in Go",
+        "language": "Go",
+        "topics": [
+          "express",
+          "expressjs",
+          "fast",
+          "fiber",
+          "flexible",
+          "framework",
+          "friendly",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "hacktoberfest2020",
+          "nodejs",
+          "performance",
+          "rest-api",
+          "web"
+        ],
+        "homepage": "https://gofiber.io",
+        "license": "MIT",
+        "stars": 40859,
+        "forks": 2245,
+        "stars_in_period": 388,
+        "period": "daily",
+        "built_by": [
+          "ReneWerner87",
+          "Fenny",
+          "gaby",
+          "claude",
+          "github-actions"
+        ],
+        "created_at": "2020-01-16T03:59:20Z",
+        "pushed_at": "2026-12-17T08:34:14Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Fiber – Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22392561",
+          "points": 101,
+          "comments": 21,
+          "posted_at": "2020-02-22T18:48:31Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber: New high performance web framework for Go",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22282194",
+          "points": 4,
+          "comments": 2,
+          "posted_at": "2020-02-09T14:17:43Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber – Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=37523548",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2023-09-15T14:29:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber – an Express inspired web framework for gophers",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22309683",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2020-02-12T15:41:35Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber Is an Express.js Styled HTTP Web Framework for Go (Golang)",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22227880",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2020-02-03T19:20:57Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber: An Express-inspired web framework written in Go",
+          "url": "https://gofiber.io/",
+          "discussion_url": "https://news.ycombinator.com/item?id=24343343",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2020-09-01T16:10:23Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber: An Express.js inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22257353",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2020-02-06T16:27:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber: An Express-inspired web framework written in Go",
+          "url": "https://gofiber.io",
+          "discussion_url": "https://news.ycombinator.com/item?id=23831047",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2020-07-14T12:29:13Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Building a Pythonic REST client that feels like an ORM",
+          "url": "https://blog.gofigr.io/posts/building-a-pythonic-rest-client",
+          "discussion_url": "https://news.ycombinator.com/item?id=47168541",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2026-02-26T16:48:34Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber is an Express inspired web framework written in Go",
+          "url": "https://github.com/gofiber/fiber",
+          "discussion_url": "https://news.ycombinator.com/item?id=22372304",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2020-02-20T02:51:09Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Fiber – An Express-inspired web framework written in Go",
+          "url": "https://gofiber.io/",
+          "discussion_url": "https://news.ycombinator.com/item?id=46918684",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-02-06T21:57:09Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Show HN: GoFigr – real-time, figure-centric version control for Jupyter and R",
+          "url": "https://gofigr.io/",
+          "discussion_url": "https://news.ycombinator.com/item?id=43175724",
+          "points": 1,
+          "comments": 1,
+          "posted_at": "2025-02-25T18:48:09Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "gofiber/fiber",
+      "analyzed_at": "2026-12-17T13:28:02.855689296Z",
+      "reason_sources": [
+        "https://github.com/gofiber/fiber",
+        "https://news.ycombinator.com/item?id=22392561",
+        "https://blog.logrocket.com/express-style-api-go-fiber/",
+        "https://pkg.go.dev/github.com/gofiber/fiber/v2",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Fiber gave developers familiar with Express, a popular JavaScript tool for building web applications, a recognizable way to work in Go. Its promise of handling requests quickly while keeping code simple gave those developers a reason to try another programming language.",
+        "Repeated submissions to Hacker News, a discussion site for programmers, eventually reached a larger audience. The February 22, 2020 submission earned 101 points and 21 comments, considerably more engagement than earlier submissions that month.",
+        "Independent tutorials made the project easier to evaluate. In June 2020, software engineer Alexander Nnakwue published a practical guide through LogRocket, a developer publication, showing readers how to build a working web service with Fiber.",
+        "Interest developed into substantial use in published software. Go's official package directory recorded 13,345 software modules importing Fiber version 2. These are collections of code that depend on Fiber, providing stronger evidence of adoption than bookmarks alone, although they do not establish how many applications are running publicly.",
+        "On 2026-12-17, the supplied GitHub Trending snapshot recorded 388 new stars in one day, bringing Fiber to 40,859 stars. Stars are bookmarks or expressions of interest. A recent software update and a Trending appearance the previous day provide context, but no verified announcement or referral explains the sudden increase."
+      ],
+      "problem": "Developers moving from JavaScript to Go often need to relearn how to build web applications. They also need to handle incoming requests efficiently without repeatedly writing the same code for common tasks.",
+      "solution": "Fiber is a toolkit for building web applications and services in the Go programming language. It connects incoming web requests to the code that handles them and provides reusable tools for tasks such as checking permissions, processing submitted data and sending responses.",
+      "target_users": "Developers building websites and online services in Go, particularly those familiar with JavaScript and teams handling large numbers of web requests.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Fiber appeared in developer tutorials and on Hacker News within weeks of its repository being created. Independent writers subsequently demonstrated working applications, and programmers debated its performance and compatibility on Reddit. The original public announcement could not be verified, and the available evidence does not establish which channel contributed the most users.",
+      "timeline": [
+        {
+          "date": "2020-01-16",
+          "event": "Fenny, Fiber's creator, established the GitHub repository. This marks the project's recorded beginning, although its original public announcement remains unverified.",
+          "source_url": "https://github.com/gofiber/fiber"
+        },
+        {
+          "date": "2020-02-03",
+          "event": "Developer Vic Shóstak published an introduction on DEV, a programming community, explaining Fiber through concepts familiar to JavaScript developers.",
+          "source_url": "https://dev.to/koddr/welcome-to-fiber-an-express-js-styled-fastest-web-framework-written-with-on-golang-497"
+        },
+        {
+          "date": "2020-02-09",
+          "event": "A Hacker News submission emphasizing speed received four points and two comments, showing relatively limited early engagement.",
+          "source_url": "https://news.ycombinator.com/item?id=22282194"
+        },
+        {
+          "date": "2020-02-22",
+          "event": "A subsequent Hacker News submission attracted substantially more discussion, giving Fiber its clearest documented early burst of attention.",
+          "source_url": "https://news.ycombinator.com/item?id=22392561"
+        },
+        {
+          "date": "2020-06-10",
+          "event": "Alexander Nnakwue published a practical LogRocket tutorial, helping developers evaluate Fiber by building a working web service.",
+          "source_url": "https://blog.logrocket.com/express-style-api-go-fiber/"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "Fiber released version 3.8.0, adding more flexible ways to manage user sessions and changing default limits on stored data.",
+          "source_url": "https://github.com/gofiber/fiber/releases/tag/v3.8.0"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Independent tracking site Trend recorded Fiber in 12th place on GitHub's daily Trending list, its first appearance since tracking began in June.",
+          "source_url": "https://trend.ondo.sh/github/r/gofiber--fiber/en.html"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The supplied daily snapshot showed continued attention, with 388 additional stars and 40,859 accumulated overall.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/fenny",
+        "https://gofiber.io/",
+        "https://pkg.go.dev/github.com/gofiber/fiber/v2",
+        "https://www.reddit.com/r/golang/comments/h0b4s2",
+        "https://news.ycombinator.com/item?id=22227880"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 89793,
+        "usage": {
+          "input_tokens": 153866,
+          "cached_input_tokens": 131633,
+          "output_tokens": 1828,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "high"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "commaai",
+        "name": "openpilot",
+        "url": "https://github.com/commaai/openpilot",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "homepage": "https://comma.ai/openpilot",
+        "license": "MIT",
+        "stars": 64976,
+        "forks": 11559,
+        "stars_in_period": 359,
+        "period": "daily",
+        "built_by": [
+          "adeebshihadeh",
+          "sshane",
+          "deanlee",
+          "pd0wm",
+          "haraschax"
+        ],
+        "created_at": "2016-11-24T01:33:30Z",
+        "pushed_at": "2026-12-17T13:20:56Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "openpilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50909348",
+          "points": 1111,
+          "comments": 438,
+          "posted_at": "2026-12-15T19:14:36Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Autopilot: an open source driving agent",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=13073331",
+          "points": 344,
+          "comments": 119,
+          "posted_at": "2016-11-30T18:35:15Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot – open-source self-driving agent",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=19893283",
+          "points": 262,
+          "comments": 111,
+          "posted_at": "2019-05-12T17:42:09Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot – Operating system for robotics",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=41600177",
+          "points": 241,
+          "comments": 140,
+          "posted_at": "2024-09-20T09:19:00Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "OpenPilot isn't Open",
+          "url": "https://github.com/commaai/openpilot/issues/21480",
+          "discussion_url": "https://news.ycombinator.com/item?id=27732663",
+          "points": 40,
+          "comments": 10,
+          "posted_at": "2021-07-04T21:13:33Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot: An open source driver assistance system",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=34516826",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2023-01-25T10:52:20Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "An open source driver assistance system with support for 85 car makes and models",
+          "url": "https://github.com/commaai/openpilot/blob/master/README.md",
+          "discussion_url": "https://news.ycombinator.com/item?id=23754729",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2020-07-07T01:39:59Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot 0.8.10",
+          "url": "https://github.com/commaai/openpilot/releases/tag/v0.8.10",
+          "discussion_url": "https://news.ycombinator.com/item?id=29136874",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2021-11-07T05:46:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=37987985",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2023-10-23T16:29:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot – open-source driver assistance system",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=27399676",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2021-06-04T22:13:00Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot v0.2.1 release",
+          "url": "https://github.com/commaai/openpilot/commit/17d9becd3c673091b22f09aa02559a9ed9230f50",
+          "discussion_url": "https://news.ycombinator.com/item?id=13189906",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2016-12-15T23:59:22Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot – open-source driver assistance system",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=37995059",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2023-10-24T05:18:21Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot – An open source advanced driver assistance system for 250 car models",
+          "url": "https://www.comma.ai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=36414149",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2023-06-21T03:44:10Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "A technical deep dive into openpilot self-driving software",
+          "url": "https://github.com/commaai/openpilot/wiki/Introduction-to-openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=28772924",
+          "points": 1,
+          "comments": 1,
+          "posted_at": "2021-10-06T13:30:58Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Openpilot 0.9.0 Release",
+          "url": "https://github.com/commaai/openpilot/releases/tag/v0.9.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=33675025",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2022-11-19T21:36:08Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Open source driver assistance system",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=27672431",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2021-06-29T06:11:28Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Comma.ai – Make Driving Chill",
+          "url": "https://comma.ai/openpilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=42870854",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2025-01-29T20:39:21Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "commaai/openpilot",
+      "analyzed_at": "2026-12-17T13:29:35.147590609Z",
+      "reason_sources": [
+        "https://fortune.com/2016/12/01/george-hotz-comma-open-source-self-driving/",
+        "https://blog.comma.ai/openpilot1.0/",
+        "https://github.com/commaai/openpilot",
+        "https://blog.comma.ai/1.0release/",
+        "https://news.ycombinator.com/item?id=50909348",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "George Hotz, a programmer famous for unlocking Apple's iPhone, attracted early media attention when his automotive technology startup, comma.ai, released its driving software publicly after regulatory scrutiny disrupted plans to sell a hardware kit. Developers could examine and modify technology previously associated with expensive vehicles.",
+        "Compatibility expanded from a handful of vehicles to 335 models across 26 brands by December 2026. That gave more people a practical reason to investigate the software. Comma reports over 420 million miles driven, a measure of cumulative use rather than the number of active drivers.",
+        "Developers can modify the code, contribute improvements and earn rewards for selected tasks. The repository has accumulated 11,559 forks, meaning people have made their own copies of the project. This demonstrates interest in experimenting with the software, although each copy need not represent an active developer.",
+        "The December 15 release of version 1.0 marked the end of a decade of experimental development. For the first time, one AI system learned to handle steering, acceleration and braking together. The release also introduced improved speed selection and predictions about vehicles ahead.",
+        "The announcement reached a large audience on Hacker News, a discussion forum popular with programmers and technology founders. It received roughly 1,110 points and 438 comments, substantially more engagement than earlier discussions. Drivers shared firsthand experiences while others debated reliability and safety.",
+        "On 2026-12-17, the supplied GitHub Trending snapshot recorded 359 new stars in one day, bringing the total to 64,976. Stars are bookmarks or expressions of interest. The version 1.0 announcement and unusually large discussion two days earlier are the strongest plausible explanation for the surge, although referral data does not establish how many stars they generated."
+      ],
+      "problem": "Drivers can find continuous steering corrections and speed adjustments tiring on long journeys or in congested traffic. The assistance built into their existing cars may be limited or uncomfortable to use.",
+      "solution": "openpilot is publicly available software that upgrades driver assistance in compatible cars using an additional camera-equipped device. It helps keep the car centered in its lane, adjust speed and maintain distance from traffic ahead. It also monitors driver attention, and the driver remains responsible for supervising the car and taking control when necessary.",
+      "target_users": "Owners of compatible vehicles who want more assistance during everyday driving, alongside programmers and robotics researchers interested in studying or improving real-world driving software.",
+      "launch_channel": "Twitter and GitHub",
+      "launch_url": "https://twitter.com/comma_ai/status/804031153313169408",
+      "launch_date": "2016-11-30",
+      "how_it_spread": "Technology publications covered Hotz's decision to give away the software, and programmers began examining it on Hacker News. As vehicle compatibility expanded, owners joined those discussions with accounts of actual journeys. Public development, demonstration videos and successive releases kept the project visible beyond its initial audience of software enthusiasts.",
+      "timeline": [
+        {
+          "date": "2016-11-30",
+          "event": "George Hotz's startup comma.ai publicly announced openpilot and released its software and hardware plans, allowing outsiders to build and modify the system.",
+          "source_url": "https://fortune.com/2016/12/01/george-hotz-comma-open-source-self-driving/"
+        },
+        {
+          "date": "2016-11-30",
+          "event": "The launch reached Hacker News, attracting 344 points and 119 comments, including questions about which software components were publicly available.",
+          "source_url": "https://news.ycombinator.com/item?id=13073331"
+        },
+        {
+          "date": "2019-05-12",
+          "event": "A renewed Hacker News discussion drew 111 comments, including scrutiny from an autonomous vehicle engineer about the project's openness.",
+          "source_url": "https://news.ycombinator.com/item?id=19893283"
+        },
+        {
+          "date": "2024-09-20",
+          "event": "Another Hacker News discussion attracted 140 comments. Vehicle owners described using openpilot on long journeys, bringing practical experience into the debate.",
+          "source_url": "https://news.ycombinator.com/item?id=41600177"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Comma announced openpilot 1.0 after ten years of development, combining steering, acceleration and braking in one AI system trained on human driving.",
+          "source_url": "https://blog.comma.ai/openpilot1.0/"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "The release generated 438 Hacker News comments, the largest discussion among the supplied posts and a clear sign of renewed attention.",
+          "source_url": "https://news.ycombinator.com/item?id=50909348"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "GitHub Trending recorded 359 additional stars in the supplied daily snapshot, showing that renewed attention extended to the code repository.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://github.com/commaai/openpilot",
+        "https://comma.ai/openpilot",
+        "https://blog.comma.ai/1.0release/",
+        "https://www.investing.com/news/forex-news/article-444740"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 97565,
+        "usage": {
+          "input_tokens": 166729,
+          "cached_input_tokens": 144593,
+          "output_tokens": 2548,
+          "reasoning_output_tokens": 4
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "aquasecurity",
+        "name": "trivy",
+        "url": "https://github.com/aquasecurity/trivy",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ],
+        "homepage": "https://trivy.dev",
+        "license": "Apache-2.0",
+        "stars": 40687,
+        "forks": 1076,
+        "stars_in_period": 366,
+        "period": "daily",
+        "built_by": [
+          "knqyf263",
+          "DmitriyLewen",
+          "dependabot",
+          "nikpivkin",
+          "simar7"
+        ],
+        "created_at": "2019-04-11T01:01:07Z",
+        "pushed_at": "2026-12-17T12:22:33Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Trivy ecosystem supply chain temporarily compromised",
+          "url": "https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23",
+          "discussion_url": "https://news.ycombinator.com/item?id=47450142",
+          "points": 102,
+          "comments": 37,
+          "posted_at": "2026-03-20T03:30:07Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Trivy: The all-in-one open source security scanner",
+          "url": "https://trivy.dev/",
+          "discussion_url": "https://news.ycombinator.com/item?id=38460947",
+          "points": 52,
+          "comments": 7,
+          "posted_at": "2023-11-29T15:51:53Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Trivy: A scanner for vulnerabilities in containers, file systems, and Git repos",
+          "url": "https://github.com/aquasecurity/trivy",
+          "discussion_url": "https://news.ycombinator.com/item?id=29181577",
+          "points": 41,
+          "comments": 6,
+          "posted_at": "2021-11-10T22:05:45Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Trivy Security incident 2026-03-19",
+          "url": "https://github.com/aquasecurity/trivy/discussions/10425",
+          "discussion_url": "https://news.ycombinator.com/item?id=47454017",
+          "points": 17,
+          "comments": 2,
+          "posted_at": "2026-03-20T13:09:49Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Trivy: The All-In-One Open Source Security Scanner",
+          "url": "http://trivy.dev/v0.58/",
+          "discussion_url": "https://news.ycombinator.com/item?id=42806050",
+          "points": 3,
+          "comments": 1,
+          "posted_at": "2025-01-23T17:39:45Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "aquasecurity/trivy",
+      "analyzed_at": "2026-12-17T13:28:02.660002516Z",
+      "reason_sources": [
+        "https://medium.com/%40knqyf263/a-simple-and-comprehensive-vulnerability-scanner-for-containers-compatible-with-ci-b3c0982d4fb6",
+        "https://knqyf263.hatenablog.com/entry/2021/07/29/143500",
+        "https://www.aquasec.com/blog/trivy-vulnerability-scanner-joins-aqua-family/",
+        "https://about.gitlab.com/press/releases/2021-06-16-gitlab-expands-partner-program-new-technology-integrations-services-program/",
+        "https://news.ycombinator.com/item?id=38460947",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Trivy initially attracted developers because it could check both operating system components and application libraries for known security flaws with little setup. This made security checks practical during routine software development.",
+        "Early recommendations on Twitter and independent technical articles helped Trivy reach beyond its creator's audience. Founder Teppei Fukuda reported crossing 1,000 GitHub stars within its first week, indicating substantial early interest.",
+        "Aqua Security, a company specializing in protecting cloud software, hired Fukuda and acquired Trivy in 2019. This allowed him to continue developing his former hobby project professionally while keeping it open source.",
+        "GitLab, a platform where teams develop and release software, selected Trivy as its default container scanner in 2021. This gave existing GitLab customers access to Trivy through a platform they already used.",
+        "Trivy expanded to address several security problems in one tool. A 2023 discussion on Hacker News, a technology discussion forum, highlighted the appeal for teams that otherwise maintained separate scanners for different tasks.",
+        "On 2026-12-17, the supplied GitHub Trending snapshot recorded 366 additional stars, bringing Trivy to 40,687. Stars indicate interest or bookmarking, not active usage. No verified announcement, release or discussion establishes what caused that day's increase."
+      ],
+      "problem": "Software teams build applications from numerous third-party components that can contain known security flaws. Checking those components, identifying unsafe settings and finding accidentally exposed passwords across different projects can require several separate tools.",
+      "solution": "Trivy examines software projects and packaged applications for known security weaknesses, unsafe settings and exposed credentials. It produces reports identifying affected components and the seriousness of detected problems, helping teams decide what to fix before releasing their software.",
+      "target_users": "Software developers, security specialists and teams responsible for running applications who need to identify security problems during development and deployment.",
+      "launch_channel": "Medium",
+      "launch_url": "https://medium.com/%40knqyf263/a-simple-and-comprehensive-vulnerability-scanner-for-containers-compatible-with-ci-b3c0982d4fb6",
+      "launch_date": "2019-05-16",
+      "how_it_spread": "Fukuda introduced Trivy through a technical article, followed by recommendations on Twitter and independent testing by Japanese developers. Aqua Security subsequently supported its development, and GitLab incorporated it into its software development platform. Later discussions reflected growing interest in using one scanner across multiple security tasks.",
+      "timeline": [
+        {
+          "date": "2019-04-11",
+          "event": "Teppei Fukuda created the GitHub repository that would become Trivy, initially developing it as a personal project.",
+          "source_url": "https://github.com/aquasecurity/trivy"
+        },
+        {
+          "date": "2019-05-16",
+          "event": "Fukuda published his introductory Medium article. His later retrospective dates the public release to May 17, a one-day discrepancy.",
+          "source_url": "https://medium.com/%40knqyf263/a-simple-and-comprehensive-vulnerability-scanner-for-containers-compatible-with-ci-b3c0982d4fb6"
+        },
+        {
+          "date": "2019-05-19",
+          "event": "Security researcher Binni Shah shared Trivy on Twitter, helping introduce the new scanner to an international audience.",
+          "source_url": "https://knqyf263.hatenablog.com/entry/2021/07/29/143500"
+        },
+        {
+          "date": "2019-05-21",
+          "event": "DevelopersIO, a Japanese technology publication, published an independent evaluation demonstrating how Trivy worked just days after launch.",
+          "source_url": "https://dev.classmethod.jp/articles/trivy_poc/"
+        },
+        {
+          "date": "2019-05-22",
+          "event": "Fukuda announced that Trivy had surpassed 1,000 GitHub stars, documenting its rapid initial recognition.",
+          "source_url": "https://knqyf263.hatenablog.com/entry/2021/07/29/143500"
+        },
+        {
+          "date": "2019-08-19",
+          "event": "Aqua Security announced that Fukuda was joining its team and Trivy would remain publicly available under its ownership.",
+          "source_url": "https://www.aquasec.com/blog/trivy-vulnerability-scanner-joins-aqua-family/"
+        },
+        {
+          "date": "2021-06-16",
+          "event": "GitLab announced Trivy would become its default scanner for packaged applications, expanding distribution through an established development platform.",
+          "source_url": "https://about.gitlab.com/press/releases/2021-06-16-gitlab-expands-partner-program-new-technology-integrations-services-program/"
+        },
+        {
+          "date": "2021-11-10",
+          "event": "A Hacker News submission about Trivy's expanding scanning capabilities received 41 points and six comments, documenting interest among technology readers.",
+          "source_url": "https://news.ycombinator.com/item?id=29181577"
+        },
+        {
+          "date": "2023-11-29",
+          "event": "A Hacker News discussion received 52 points and seven comments, including interest from developers managing several separate security scanners.",
+          "source_url": "https://news.ycombinator.com/item?id=38460947"
+        },
+        {
+          "date": "2026-03-20",
+          "event": "A security incident affecting Trivy's distribution generated 102 points and 37 comments on Hacker News, illustrating scrutiny of the widely distributed tool.",
+          "source_url": "https://news.ycombinator.com/item?id=47450142"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "The maintainers released version 0.77.0, documenting continued development ahead of the December Trending appearance. Its effect on attention remains unverified.",
+          "source_url": "https://github.com/aquasecurity/trivy/releases"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The supplied daily GitHub Trending snapshot recorded 366 new stars and 40,687 overall, showing renewed attention seven years after launch.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://trivy.dev",
+        "https://knqyf263.hatenablog.com/entry/2019/08/20/120713",
+        "https://news.ycombinator.com/item?id=47454017"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 84161,
+        "usage": {
+          "input_tokens": 163208,
+          "cached_input_tokens": 138963,
+          "output_tokens": 2080,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "low"
+      },
+      {
+        "duration_ms": 98953,
+        "usage": {
+          "input_tokens": 195249,
+          "cached_input_tokens": 170295,
+          "output_tokens": 2111,
+          "reasoning_output_tokens": 16
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "Zaneris",
+        "name": "passenger",
+        "url": "https://github.com/Zaneris/passenger",
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "language": "C#",
+        "topics": [
+          "avalonia",
+          "csharp",
+          "debugger",
+          "dotnet",
+          "ide",
+          "mcp",
+          "profiler",
+          "roslyn"
+        ],
+        "homepage": "https://passenger-ide.net",
+        "license": "MIT",
+        "stars": 2056,
+        "forks": 147,
+        "stars_in_period": 388,
+        "period": "daily",
+        "built_by": [
+          "claude",
+          "Zaneris",
+          "snow-jallen",
+          "CXRommel",
+          "MangoDevx"
+        ],
+        "created_at": "2026-10-11T23:52:13Z",
+        "pushed_at": "2026-12-16T16:30:52Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Passenger – The free IDE for C# and .NET",
+          "url": "https://passenger-ide.net/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50425065",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2026-11-09T13:07:09Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "Zaneris/passenger",
+      "analyzed_at": "2026-12-17T13:34:06.847520443Z",
+      "reason_sources": [
+        "https://github.com/Zaneris/passenger",
+        "https://www.reddit.com/r/moderndotnet/comments/1xbanme/passenger_a_new_ide_for_c_and_net/",
+        "https://www.reddit.com/r/moderndotnet/comments/1yf6cnt/passenger_ide/",
+        "https://upstar.dev/r/Zaneris/passenger",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Passenger offers C# developers a free, open-source workspace with advanced tools for investigating bugs and measuring performance. These capabilities are often sold separately or bundled into paid software. Its availability on Mac and Linux also broadens its appeal beyond Windows developers.",
+        "An October Reddit discussion attracted developers who actually tried Passenger. Some praised its familiar interface, while others identified missing navigation features. This provided early evidence that developers were evaluating it as a potential everyday programming tool.",
+        "Creator Ted L returned to Reddit in December with a more developed product, highlighting the ability to trace a program backward after a crash and let AI coding assistants investigate problems. His post received 71 votes in a community dedicated to .NET development, demonstrating renewed interest.",
+        "Independent GitHub activity tracker Upstar recorded a jump from seven new stars on December 14 to 485 on December 15. Version 0.5.6 appeared that same day, but the available evidence does not establish that the release triggered the surge.",
+        "The December 17, 2026 GitHub Trending snapshot recorded 388 new stars that day, bringing Passenger to 2,056 stars and 147 forks. Stars represent interest or bookmarks, while forks are copies of the repository. Neither establishes active usage. The sudden acceleration is clear, but its original trigger remains unverified."
+      ],
+      "problem": "Developers building applications with C# and Microsoft's .NET software platform often need several tools to write code, investigate crashes and find performance problems. Getting those capabilities together can be expensive, particularly for people working outside Windows.",
+      "solution": "Passenger is an open-source programming workspace for Windows, macOS and Linux. It lets developers write and test applications, inspect what happened before a crash, change code while a program runs and identify where it consumes excessive time or memory. AI coding assistants can also use its built-in investigation tools.",
+      "target_users": "C# and .NET developers building desktop applications, websites, services and games, particularly those seeking an integrated development environment on Mac or Linux or wanting advanced debugging tools without commercial licensing costs.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Ted L, who uses the name Zaneris, shared Passenger through his social accounts, and developers began discussing it on Reddit in October. A November submission to Hacker News, a technology discussion site, attracted little engagement. Further Reddit promotion preceded a much larger December surge on GitHub, although the specific referral or recommendation behind that surge remains unknown.",
+      "timeline": [
+        {
+          "date": "2026-10-11",
+          "event": "Zaneris created the GitHub repository, establishing the project's development history. Its creation date does not establish its public launch.",
+          "source_url": "https://upstar.dev/r/Zaneris/passenger"
+        },
+        {
+          "date": "2026-10-21",
+          "event": "A Reddit community for .NET developers discussed Passenger. Early testers praised its interface and reported missing features.",
+          "source_url": "https://www.reddit.com/r/moderndotnet/comments/1xbanme/passenger_a_new_ide_for_c_and_net/"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Passenger appeared on Hacker News, receiving one point and no comments. This submission generated little visible discussion.",
+          "source_url": "https://news.ycombinator.com/item?id=50425065"
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Ted L promoted Passenger on X, emphasizing its free licensing and advanced features to developers following his work.",
+          "source_url": "https://www.teapawt.net/Zaneris/status/2125965449389384004"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "GitHub activity tracker github.day recorded 1,012 stars, showing substantial interest had accumulated before the mid-December surge.",
+          "source_url": "https://github.day/resources/passenger-zaneris"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Zaneris presented eight weeks of development to Reddit's .NET community, highlighting backward debugging and integration with AI coding assistants.",
+          "source_url": "https://www.reddit.com/r/moderndotnet/comments/1yf6cnt/passenger_ide/"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Daily star growth accelerated sharply as version 0.5.6 appeared. The timing establishes a coincidence, while the cause remains uncertain.",
+          "source_url": "https://upstar.dev/r/Zaneris/passenger"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Passenger reached seventh place on GitHub's daily Trending list, exposing it to developers browsing popular projects across programming languages.",
+          "source_url": "https://trend.ondo.sh/github/r/Zaneris--passenger/en.html"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Zaneris released version 0.5.7 to address database security problems. The star surge had already begun the previous day.",
+          "source_url": "https://github.com/Zaneris/passenger/releases"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "The supplied daily Trending snapshot showed another 388 stars, confirming that the unusually rapid growth continued.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/Zaneris/passenger",
+        "https://passenger-ide.net/",
+        "https://github.com/Zaneris",
+        "https://formulae.brew.sh/cask/passenger-ide"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 95492,
+        "usage": {
+          "input_tokens": 213750,
+          "cached_input_tokens": 188219,
+          "output_tokens": 2560,
+          "reasoning_output_tokens": 4
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "homepage": "https://decepticon.red",
+        "license": "Apache-2.0",
+        "stars": 18658,
+        "forks": 3194,
+        "stars_in_period": 1432,
+        "period": "daily",
+        "built_by": [
+          "PurpleCHOIms",
+          "NetVar1337",
+          "claude",
+          "ChazyTheBest",
+          "dependabot"
+        ],
+        "created_at": "2025-06-06T12:55:02Z",
+        "pushed_at": "2026-12-17T13:29:47Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Decepticon – Autonomous Hacking Agent for Red Team",
+          "url": "https://decepticon.red",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883883",
+          "points": 2,
+          "comments": 1,
+          "posted_at": "2026-12-14T01:33:24Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "BitterSecurity/Decepticon",
+      "analyzed_at": "2026-12-17T13:34:01.297072023Z",
+      "reason_sources": [
+        "https://www.linkedin.com/posts/laurenminkim_decepticon-ai-cybersecurity-activity-7325180407941918720-YjnG",
+        "https://cybersecuritynews.com/decepticon-ai-red-team-tool/",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html",
+        "https://reporadar.spreix.com/reports/daily/2026-12-16",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original demonstration showed several AI assistants dividing up work normally performed by human security testers. It gave researchers a concrete example of how AI could automate a lengthy security assessment.",
+        "Support for Claude Code and Codex, two AI programming assistants, gave developers a way to manage security assessments through familiar software. Cyber Security News highlighted this integration in October 2026, exposing the project to a specialist audience.",
+        "The developers published results showing that Decepticon completed 102 of 104 standardized security challenges. Publishing individual results gave technically curious readers evidence to examine, although these are self-reported tests and do not establish effectiveness in real organizations.",
+        "A December 2 roundup of security projects on X received 1,905 likes and included Decepticon. The research publication Stringers subsequently documented rising daily star gains after the project appeared on GitHub Trending. The sequence suggests that social exposure and repeated chart appearances reinforced each other.",
+        "The surge was already underway before December 17. RepoRadar, a service that tracks GitHub activity, recorded 7,668 additional stars over seven days in its December 16 report. This demonstrates sustained attention across several days.",
+        "The supplied December 17, 2026 snapshot records 1,432 new stars that day, bringing the total to 18,658, alongside 3,194 forks. Stars indicate interest or bookmarks, while forks are copies of the code. Neither establishes active usage. Continued visibility on GitHub Trending is a plausible explanation, but no specific new release or announcement could be verified as the cause of that day's gain."
+      ],
+      "problem": "Security teams spend considerable time coordinating tools, repeating checks and documenting findings when testing whether their organization's systems could withstand an attack. These assessments require experienced specialists and can be difficult to repeat frequently.",
+      "solution": "Decepticon coordinates specialized AI assistants that carry out authorized security assessments, share findings and document their work. Users receive a record of the assessment and its findings, which they can review to understand potential weaknesses in their systems.",
+      "target_users": "Cybersecurity professionals who simulate attacks with permission, organizations evaluating their defenses, and researchers studying automated security testing.",
+      "launch_channel": "YouTube demonstration by PurpleAILAB",
+      "launch_url": "https://www.youtube.com/watch?v=u0xIl4oQl50",
+      "launch_date": "2025-05-02",
+      "how_it_spread": "Minseok Choi, the founder of AI development group PurpleAILAB, identifies Decepticon as his project. An early video and LinkedIn announcements introduced it before the source code became public. Security publications and software discovery communities later broadened its audience, followed by December's social media coverage and repeated GitHub Trending appearances. No major funding announcement or corporate partnership was verified.",
+      "timeline": [
+        {
+          "date": "2025-05-05",
+          "event": "Lauren Kim shared PurpleAILAB's demonstration on LinkedIn, a professional networking platform, introducing the project to AI and cybersecurity practitioners.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_decepticon-ai-cybersecurity-activity-7325180407941918720-YjnG"
+        },
+        {
+          "date": "2025-06-06",
+          "event": "The team created the GitHub repository, establishing a home for the project's development.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2025-06-16",
+          "event": "Kim announced that PurpleAILAB was releasing the source code, allowing independent developers and researchers to examine and contribute to the project.",
+          "source_url": "https://www.linkedin.com/posts/laurenminkim_github-purpleailabdecepticon-autonomous-activity-7340399491176382464-YL2l"
+        },
+        {
+          "date": "2026-10-12",
+          "event": "Cyber Security News covered the project's compatibility with AI programming assistants, introducing it to readers interested in security automation.",
+          "source_url": "https://cybersecuritynews.com/decepticon-ai-red-team-tool/"
+        },
+        {
+          "date": "2026-10-17",
+          "event": "A Reddit community that recommends GitHub projects featured Decepticon with approximately 6,200 stars, documenting substantial interest before December.",
+          "source_url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x877ue/decepticon_autonomous_red_team_agent_62k_stars/"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "The maintainers published version 2.2.2, the latest verified formal release, nearly seven weeks before the December surge.",
+          "source_url": "https://github.com/BitterSecurity/Decepticon/releases"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "The X account RoundtableSpace included Decepticon in a widely liked roundup of security software, providing a possible starting point for renewed attention.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Stringers reported that Decepticon entered GitHub's site-wide daily Trending chart, making it discoverable beyond specialist security communities.",
+          "source_url": "https://stringers.io/en/news/github-BitterSecurity_Decepticon.html"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "A submission to Hacker News, a technology discussion site, received two points and one comment, providing little evidence of a major promotional effect.",
+          "source_url": "https://news.ycombinator.com/item?id=50883883"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "The independent tracker GitHub Trending Today recorded Decepticon reaching first place on the daily chart, increasing its visibility among developers.",
+          "source_url": "https://githubtrending.today/repo/BitterSecurity/Decepticon/"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "RepoRadar recorded 2,615 daily stars, confirming that the project was experiencing a substantial surge before the supplied snapshot.",
+          "source_url": "https://reporadar.spreix.com/reports/daily/2026-12-16"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://decepticon.red",
+        "https://github.com/PurpleCHOIms",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 86817,
+        "usage": {
+          "input_tokens": 178436,
+          "cached_input_tokens": 156171,
+          "output_tokens": 2206,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "obra",
+        "name": "superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework \u0026 software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "license": "MIT",
+        "stars": 339505,
+        "forks": 30229,
+        "stars_in_period": 576,
+        "period": "daily",
+        "built_by": [
+          "obra",
+          "arittr",
+          "claude",
+          "clkao",
+          "arimu1"
+        ],
+        "created_at": "2025-10-09T19:45:18Z",
+        "pushed_at": "2026-12-16T18:56:55Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "mentions": [
+        {
+          "source": "Hacker News",
+          "title": "Superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=47421863",
+          "points": 5,
+          "comments": 0,
+          "posted_at": "2026-03-18T05:27:11Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "SuperPowers: Agentic skills framework that works",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=47341827",
+          "points": 4,
+          "comments": 1,
+          "posted_at": "2026-03-11T21:05:25Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Superpowers – An agentic skills framework for Claude Code, Codex, OpenCode",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=46797274",
+          "points": 4,
+          "comments": 0,
+          "posted_at": "2026-01-28T16:14:03Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Claude Code superpowers: core skills library",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=46421551",
+          "points": 4,
+          "comments": 0,
+          "posted_at": "2025-12-29T15:18:45Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Superpowers for Claude, Codex etc.",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=48524771",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-06-14T06:40:32Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Superpowers is indeed game changer",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=47911289",
+          "points": 3,
+          "comments": 0,
+          "posted_at": "2026-04-26T15:54:41Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Codex app plugin integration can be better?",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=48352174",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2026-06-01T03:03:15Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Superpowers: An Agentic Skills Framework for AI Coding Workflows",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=48306576",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2026-05-28T09:20:45Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Mo' Power is Mo' Betta': Superpowers for Claude Code, Codex, and OpenCode",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=46626132",
+          "points": 2,
+          "comments": 0,
+          "posted_at": "2026-01-15T00:27:43Z"
+        },
+        {
+          "source": "Hacker News",
+          "title": "Claude Code superpowers: core skills library",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://news.ycombinator.com/item?id=45580766",
+          "points": 1,
+          "comments": 0,
+          "posted_at": "2025-10-14T14:49:48Z"
+        }
+      ]
+    },
+    "insight": {
+      "repo": "obra/superpowers",
+      "analyzed_at": "2026-12-17T13:26:30.985391736Z",
+      "reason_sources": [
+        "https://blog.fsck.com/2025/10/09/superpowers/",
+        "https://news.ycombinator.com/item?id=45547344",
+        "https://github.com/anthropics/claude-plugins-official/pull/148",
+        "https://claude.com/marketplace/plugins/superpowers",
+        "https://github.com/obra/superpowers",
+        "https://github.com/obra/superpowers/releases",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Jesse Vincent released Superpowers on the same day that Anthropic introduced add-ons for Claude Code, its AI programming assistant. Developers could immediately try a working example of how to give their assistant reusable instructions for planning, testing and reviewing software.",
+        "Simon Willison, a developer who writes extensively about AI, publicly recommended Vincent’s approach. The launch article received 435 points and 231 comments on Hacker News, a discussion site for programmers, giving the project substantial early exposure.",
+        "On 2026-01-15, Anthropic added Superpowers to its official directory of Claude Code add-ons. Developers could discover and install it through a service they already used, without first finding Vincent’s personal directory.",
+        "Anthropic’s directory displays 1,009,371 installations. This provides evidence that interest translated into installation activity, although the figure does not establish how many distinct people continue using it.",
+        "The project expanded beyond Claude Code to support numerous other AI programming assistants, including OpenAI’s Codex, Google’s Gemini CLI and Cursor. Developers could carry the same planning and testing practices across different tools.",
+        "The maintainers continue addressing a practical drawback of structured AI programming. Version 7.1.0, released on 2026-12-12, reduced unnecessary preliminary questions, making the process less cumbersome when developers already know what they want.",
+        "On 2026-12-17, GitHub Trending recorded 576 additional stars, bringing the supplied snapshot to 339,505 stars and 30,229 forks. Stars indicate interest or bookmarking, while forks are copies of the project. Its established distribution and recent improvements could help sustain attention, but no specific announcement or event was verified as the cause of that day’s gain."
+      ],
+      "problem": "AI programming assistants can start writing code before understanding what someone wants, skip important tests and declare work finished prematurely. Developers then have to supervise each step or repeatedly correct mistakes.",
+      "solution": "Superpowers gives AI programming assistants reusable instructions for completing software projects. It guides them to clarify requirements, obtain approval for a design, break the work into manageable tasks, write tests and review the results. Developers receive a written plan and a structured process for checking the resulting code.",
+      "target_users": "Software developers and engineering teams who use AI to build features, fix bugs or maintain existing applications and want more control over how the work is completed.",
+      "launch_channel": "Jesse Vincent’s personal blog and GitHub",
+      "launch_url": "https://blog.fsck.com/2025/10/09/superpowers/",
+      "launch_date": "2025-10-09",
+      "how_it_spread": "Vincent’s detailed account of his programming process circulated through developer blogs and Hacker News. Official add-on directories subsequently made the project easier to discover, while independent reviews demonstrated how it worked in practice. Support for additional coding assistants extended its reach beyond the original Claude Code audience.",
+      "timeline": [
+        {
+          "date": "2025-10-09",
+          "event": "Jesse Vincent published Superpowers alongside Claude Code’s new add-on system, making his personal AI programming process available to other developers.",
+          "source_url": "https://blog.fsck.com/2025/10/09/superpowers/"
+        },
+        {
+          "date": "2025-10-10",
+          "event": "Developer and AI writer Simon Willison highlighted Vincent’s approach on his blog and explained how readers could try it.",
+          "source_url": "https://simonwillison.net/2025/Oct/10/superpowers/"
+        },
+        {
+          "date": "2025-10-11",
+          "event": "Vincent’s launch article attracted 231 comments on Hacker News, where programmers debated the benefits and limitations of his approach.",
+          "source_url": "https://news.ycombinator.com/item?id=45547344"
+        },
+        {
+          "date": "2026-01-15",
+          "event": "Anthropic, the company behind Claude Code, accepted Superpowers into its official add-on directory, simplifying discovery and installation.",
+          "source_url": "https://github.com/anthropics/claude-plugins-official/pull/148"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Matt Abrams reported 107,000 stars and 8,600 forks in a hands-on review for software company Builder.io, documenting substantial early growth.",
+          "source_url": "https://www.builder.io/blog/claude-code-superpowers-plugin"
+        },
+        {
+          "date": "2026-06-30",
+          "event": "Vincent released version 6.1.0, enabling installation through the add-on system for Codex, OpenAI’s programming assistant.",
+          "source_url": "https://github.com/obra/superpowers/releases/tag/v6.1.0"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "The maintainers released version 7.1.0, reducing unnecessary questions when a developer’s request already makes the intended change clear.",
+          "source_url": "https://github.com/obra/superpowers/releases"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Superpowers appeared on GitHub’s daily Trending list with 576 additional stars, demonstrating continued interest more than a year after launch.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/obra/superpowers",
+        "https://claude.com/marketplace/plugins/superpowers"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
