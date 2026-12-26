@@ -363,7 +363,7 @@ The README and repository description below come from the repository itself. Tre
 
 	if readme := strings.TrimSpace(r.Readme); readme != "" {
 		if len(readme) > readmeLimit {
-			readme = readme[:readmeLimit] + "\n[README truncated]"
+			readme = strings.ToValidUTF8(readme[:readmeLimit], "") + "\n[README truncated]"
 		}
 
 		fmt.Fprintf(&b,
