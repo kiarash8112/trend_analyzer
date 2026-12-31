@@ -1,0 +1,1612 @@
+[
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 87532,
+        "usage": {
+          "input_tokens": 214772,
+          "cached_input_tokens": 187949,
+          "output_tokens": 2333,
+          "reasoning_output_tokens": 10
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "gemini",
+          "grok",
+          "grok-build",
+          "pixel-art",
+          "sprite-generator"
+        ],
+        "license": "MIT",
+        "stars": 15440,
+        "forks": 1243,
+        "stars_in_period": 2326,
+        "period": "daily",
+        "built_by": [
+          "0x0funky",
+          "claude",
+          "hwl668",
+          "freespace8",
+          "rudycelekli"
+        ],
+        "created_at": "2026-04-23T20:52:52Z",
+        "pushed_at": "2026-12-29T21:19:52Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2F0x0funky%2Fagent-sprite-forge\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "0x0funky/agent-sprite-forge",
+      "analyzed_at": "2026-12-31T11:00:54.664222Z",
+      "reason_sources": [
+        "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html",
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0",
+        "https://trends.monowren.com/days/2026-12-29/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The creator's early demonstrations reached a substantial audience on X, a social network. According to technology publication Stringers, an animation demonstration received 130,000 views, while a subsequent monster-catching game demonstration received 516,000. Showing a working game appears to have attracted considerably more interest.",
+        "The project automates tedious parts of making game animations, including removing backgrounds, aligning drawings and correcting defective frames. People already using compatible AI assistants can generate artwork through their existing subscriptions, making experimentation more accessible.",
+        "The December 24 release expanded the project from generating artwork to producing playable browser games. Visitors could see complete battles and levels in demonstration videos, making the results easier to appreciate and share. The subsequent increase in stars suggests this expansion helped renew interest.",
+        "By December 29, the repository ranked first on GitHub's daily Trending chart across programming languages. This gave it exposure beyond people already following AI-assisted game development and created another opportunity for discovery.",
+        "The December 31 snapshot recorded 2,326 new GitHub stars in one day, bringing the total to 15,440, alongside 1,243 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active usage. The increase continued an existing surge, but no single event explaining that day's gain could be verified."
+      ],
+      "problem": "Making a 2D game requires many consistent drawings of the same character moving, jumping and attacking. Even when AI generates the artwork, developers often have to clean up individual drawings, align them and assemble them into usable animations.",
+      "solution": "Agent Sprite Forge gives AI assistants instructions and tools for turning written descriptions into animated game characters, environments and playable browser games. It processes generated artwork into consistent sequences of drawings, then packages them for use in games or assembles them into interactive scenes.",
+      "target_users": "Independent game developers, hobbyists and small teams who want to create 2D artwork, prototype animations or test game ideas without drawing every frame themselves.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "The earliest documented publicity came from creator 0xFunky's demonstrations on X. Independent developers subsequently published their own experiments, and the project appeared on GitHub's programming-language charts. December's playable-game release preceded broader exposure through GitHub Trending and daily software newsletters. The original launch announcement could not be independently verified.",
+      "timeline": [
+        {
+          "date": "2026-04-23",
+          "event": "Developer 0xFunky created the GitHub repository, establishing a home for the project's code.",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "date": "2026-04-24",
+          "event": "According to Stringers, 0xFunky demonstrated generating animation drawings from a written request on X, providing the earliest documented publicity.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-04-26",
+          "event": "The creator demonstrated a monster-catching game. Stringers reports that the repository reached 2,000 stars within two weeks.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-05-17",
+          "event": "Japanese technology writer Hidekazu Furukawa documented making a fighting game with the project, giving readers an independent example to follow.",
+          "source_url": "https://note.com/npaka/n/n4fb9fa7428e1?hl=en"
+        },
+        {
+          "date": "2026-10-06",
+          "event": "Version 0.4 added an extension for Claude Code, an AI programming assistant, and generated multiple movements from one approved character drawing.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-11-01",
+          "event": "The project reached third place on GitHub's daily Python chart, increasing visibility among developers using that programming language.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "Version 1.0 introduced playable browser games and demonstration films. The creator reported reaching 7,000 stars.",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "The repository reached 13th place on GitHub's daily chart across all programming languages, according to Stringers.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "Stringers recorded 243 new stars, compared with a daily average of 32 over the preceding week, demonstrating accelerating interest.",
+          "source_url": "https://stringers.io/news/github-0x0funky_agent-sprite-forge.html"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "An independent daily AI software digest featured the project first, recording approximately 10,500 total stars and 1,490 gained that day.",
+          "source_url": "https://quidproquo.cc/posts/daily/2026-12-29-ai-agent-github-digest-en/"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "The creator released improved character animations and 21 improvements submitted by nine people, showing outside participation during the surge.",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge/releases"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://trends.monowren.com/days/2026-12-29/",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 86991,
+        "usage": {
+          "input_tokens": 211565,
+          "cached_input_tokens": 184367,
+          "output_tokens": 2413,
+          "reasoning_output_tokens": 15
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "homepage": "https://aihero.dev/skills",
+        "license": "MIT",
+        "stars": 363020,
+        "forks": 30691,
+        "stars_in_period": 1689,
+        "period": "daily",
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "joelhooks",
+          "shitratgit"
+        ],
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-12-28T16:13:44Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmattpocock%2Fskills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "mattpocock/skills",
+      "analyzed_at": "2026-12-31T11:00:43.113239Z",
+      "reason_sources": [
+        "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+        "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/",
+        "https://skills.sh/mattpocock/skills/grill-me",
+        "https://github.com/mattpocock/skills",
+        "https://www.thoughtworks.com/radar/tools/mattpocock-skills",
+        "https://repocharts.com/repo/github/mattpocock/skills/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Matt Pocock, a programming educator, attracted early attention with grill-me, a simple instruction that makes AI question developers about their plans before writing code. Its usefulness extended beyond programming, giving people an easy technique to try and share.",
+        "YouTube demonstrations and posts recommending open-source projects helped spread the collection beyond Pocock's audience. By 2026-04-29, technology publication Implicator recorded 45,289 GitHub stars and 3,652 forks, meaning copies of the repository.",
+        "Developers could adopt individual techniques without committing to the entire collection. Skills.sh, a directory for reusable AI instructions, recorded approximately 1.8 million installations of grill-me alone. Installations measure distribution and can include repeated installations by the same person.",
+        "The collection became accessible through several widely used AI coding assistants, including Claude Code, Codex and GitHub Copilot. Developers could bring the instructions into tools they already used, reducing the effort required to try them.",
+        "Thoughtworks, a software consultancy, recommended that teams experiment with the collection in November. Its reviewers found the instructions useful for applying established engineering practices, while cautioning against adopting entire libraries without evaluating them.",
+        "Interest was already sustained before the current snapshot. Repocharts, an independent repository tracker, recorded 1,565 additional stars on 2026-12-30 and 55 consecutive days in its GitHub Hot 100 ranking.",
+        "The 2026-12-31 GitHub Trending snapshot recorded 1,689 additional stars, bringing the total to 363,020. Stars indicate interest or bookmarking, not active usage. The previous day's similar gain suggests continuing momentum. No specific announcement or release could be verified as the cause of today's increase."
+      ],
+      "problem": "AI coding assistants can misunderstand requirements, produce unreliable software and leave developers with increasingly difficult code to maintain. Developers often have to repeatedly explain how they want the AI to plan, test and review its work.",
+      "solution": "mattpocock/skills provides reusable, editable instructions that teach AI coding assistants how to follow established software engineering practices. Developers can select individual instructions for planning, testing, debugging or reviewing code. For example, grill-me makes the assistant ask detailed questions about a proposed change before implementation begins.",
+      "target_users": "Software developers and engineering teams using AI coding assistants who want more control over planning, code quality, testing and maintenance.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Pocock demonstrated individual techniques through his educational website and videos. Developers shared them on Hacker News, a technology discussion forum, where some also questioned whether elaborate AI instructions were necessary. Installation directories, support for multiple coding assistants and independent industry recommendations subsequently expanded the project's reach. The original public announcement remains unverified.",
+      "timeline": [
+        {
+          "date": "2026-02-03",
+          "event": "Matt Pocock created the GitHub repository. This establishes when the collection began, although its original public announcement remains unknown.",
+          "source_url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "date": "2026-03-13",
+          "event": "Skills.sh first recorded grill-me, making the questioning technique discoverable and installable independently of the wider collection.",
+          "source_url": "https://skills.sh/mattpocock/skills/grill-me"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Pocock documented grill-me's viral reception and published its instructions, allowing readers to reuse and adapt the technique.",
+          "source_url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral"
+        },
+        {
+          "date": "2026-04-29",
+          "event": "Implicator documented 45,289 stars and 3,652 repository copies as videos and developer recommendations circulated.",
+          "source_url": "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "Pocock released version 1.2 with a Claude Code plugin, simplifying installation and updates for users of that AI coding assistant.",
+          "source_url": "https://aihero.dev/skills"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks recommended trying the collection in its Technology Radar, a guide that helps software teams evaluate emerging tools and practices.",
+          "source_url": "https://www.thoughtworks.com/radar/tools/mattpocock-skills"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Pocock updated a 69-minute demonstration showing how the instructions supported planning, implementing and reviewing a substantial software feature.",
+          "source_url": "https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Pocock updated the implementation instructions to require writing tests before changing software behavior, demonstrating continued maintenance.",
+          "source_url": "https://github.com/mattpocock/skills/commits"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Repocharts recorded 1,565 additional stars, showing that strong interest preceded the current daily Trending appearance.",
+          "source_url": "https://repocharts.com/repo/github/mattpocock/skills/"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "GitHub Trending recorded another 1,689 stars, bringing the supplied snapshot to 363,020 stars and 30,691 repository copies.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://news.ycombinator.com/item?id=47546767",
+        "https://github.com/mattpocock/skills/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 104310,
+        "usage": {
+          "input_tokens": 189302,
+          "cached_input_tokens": 161567,
+          "output_tokens": 2611,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "KeygraphHQ",
+        "name": "shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "homepage": "https://keygraph.io/",
+        "license": "AGPL-3.0",
+        "stars": 55736,
+        "forks": 6584,
+        "stars_in_period": 178,
+        "period": "daily",
+        "built_by": [
+          "ajmallesh",
+          "ezl-keygraph",
+          "claude",
+          "keygraphVarun",
+          "george-keygraph"
+        ],
+        "created_at": "2025-09-27T01:51:47Z",
+        "pushed_at": "2026-12-30T20:22:47Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FKeygraphHQ%2Fshannon\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "KeygraphHQ/shannon",
+      "analyzed_at": "2026-12-31T11:06:55.654553Z",
+      "reason_sources": [
+        "https://www.linkedin.com/posts/netvarun_im-excited-to-share-something-weve-been-activity-7394742319041871872-Lp68",
+        "https://varnan.tech/case-studies/8500-github-stars-across-7-dev-tools-varnans-predictable-distribution-engine",
+        "https://github-trending.top/en/daily/2026-02-09",
+        "https://keygraph.io/blog/secure-your-app-for-free-with-shannon-and-your-ai-subscription",
+        "https://githubtrending.today/repo/KeygraphHQ/shannon/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Shannon addressed a growing concern among developers using AI to write software faster than security teams could review it. Founder Varun Sivamani promoted its ability to demonstrate actual security flaws and reported a 96.15% success rate on a modified security test. That company-reported result gave people a concrete claim to investigate, although it does not establish effectiveness on everyday applications.",
+        "A February 2026 video campaign brought Shannon to a much larger audience. Varnan, a developer marketing agency, reported more than 380,000 Instagram views and 2,800 comments. It estimated that its campaign generated roughly 500 GitHub stars, although that attribution was not independently verified.",
+        "Shannon became the fastest-growing project in an archived GitHub Trending ranking on February 9, gaining 4,094 stars in the reported daily window. That prominent placement gave developers browsing popular software another opportunity to discover it.",
+        "In November, Keygraph made Shannon accessible through existing paid ChatGPT subscriptions. This reduced the need for separate AI usage payments, addressing a practical barrier for developers curious about trying the software. Subscription limits still apply.",
+        "Interest continued well beyond February. An independent GitHub tracker recorded growth from 3,090 stars on December 27, 2025, to 55,592 on December 29, 2026. Daily gains increased from 32 on December 25 to 120 on December 29, showing renewed attention before the latest release.",
+        "On December 31, 2026, the supplied GitHub Trending snapshot recorded 178 new stars, bringing Shannon to 55,736 stars and 6,584 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active usage. The evidence shows accelerating attention, but no specific announcement or viral post could be verified as the cause of this day's increase."
+      ],
+      "problem": "Software teams release updates more frequently than security specialists can thoroughly test them. Automated scanners also generate warnings that developers must investigate to determine whether they represent genuine security risks.",
+      "solution": "Shannon uses AI to examine a web application's source code and test suspected security weaknesses against a running test version. It produces a report containing evidence of confirmed vulnerabilities, helping developers understand which problems need fixing before release.",
+      "target_users": "Software developers, application security teams and professional security testers who need to assess their own or authorized web applications and the interfaces those applications use to exchange data.",
+      "launch_channel": "YouTube",
+      "launch_url": "https://www.youtube.com/watch?v=keGiVN889AM",
+      "launch_date": "2025-10-02",
+      "how_it_spread": "Keygraph introduced Shannon through a demonstration video, followed by its founder's announcement on LinkedIn, a professional networking platform. Specialist cybersecurity publications picked it up before short-form social videos and GitHub's popularity rankings brought it to wider developer audiences. Public discussions also surfaced concerns about operating costs, which subsequent updates partly addressed.",
+      "timeline": [
+        {
+          "date": "2025-09-27",
+          "event": "Keygraph, the software security company founded by Varun Sivamani, created Shannon's GitHub repository ahead of its public introduction.",
+          "source_url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "date": "2025-10-02",
+          "event": "Keygraph published its earliest verified public demonstration on YouTube, announcing that Shannon's source code was available on GitHub.",
+          "source_url": "https://www.youtube.com/watch?v=keGiVN889AM"
+        },
+        {
+          "date": "2025-11-13",
+          "event": "Sivamani promoted Shannon on LinkedIn, highlighting frequent security testing and publishing results from a modified security evaluation.",
+          "source_url": "https://www.linkedin.com/posts/netvarun_im-excited-to-share-something-weve-been-activity-7394742319041871872-Lp68"
+        },
+        {
+          "date": "2025-12-15",
+          "event": "Cyber Security News, a specialist publication, introduced Shannon's automated security testing approach to cybersecurity professionals.",
+          "source_url": "https://cybersecuritynews.com/shannon-ai-pentesting-tool/"
+        },
+        {
+          "date": "2026-02-06",
+          "event": "A submission to Hacker News, a technology discussion website, received four points and no comments, showing little engagement there.",
+          "source_url": "https://news.ycombinator.com/item?id=46915303"
+        },
+        {
+          "date": "2026-02-07",
+          "event": "A GitHub user reported rediscovering known bugs but spending $30 during an early testing stage, illustrating a potential adoption barrier.",
+          "source_url": "https://github.com/KeygraphHQ/shannon/discussions/72"
+        },
+        {
+          "date": "2026-02-08",
+          "event": "Developer marketing agency Varnan published a Shannon video that subsequently attracted more than 380,000 Instagram views, according to its campaign report.",
+          "source_url": "https://varnan.tech/case-studies/8500-github-stars-across-7-dev-tools-varnans-predictable-distribution-engine"
+        },
+        {
+          "date": "2026-02-09",
+          "event": "Shannon topped an archived GitHub Trending ranking with 4,094 daily stars, documenting a major surge beyond the marketing agency's estimated contribution.",
+          "source_url": "https://github-trending.top/en/daily/2026-02-09"
+        },
+        {
+          "date": "2026-11-11",
+          "event": "Keygraph announced support for existing ChatGPT subscriptions, making experimentation more affordable for eligible subscribers.",
+          "source_url": "https://keygraph.io/blog/secure-your-app-for-free-with-shannon-and-your-ai-subscription"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "An independent tracker recorded 120 additional stars, nearly four times the December 25 gain, indicating renewed interest before the latest update.",
+          "source_url": "https://githubtrending.today/repo/KeygraphHQ/shannon/"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Keygraph released version 3.7.1, clarifying AI provider access restrictions. Its contribution to the following day's popularity remains unknown.",
+          "source_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.1"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Shannon appeared in the supplied daily GitHub Trending snapshot with 178 new stars and 55,736 overall.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://keygraph.io/about"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 111369,
+        "usage": {
+          "input_tokens": 273186,
+          "cached_input_tokens": 242349,
+          "output_tokens": 2724,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "opendatalab",
+        "name": "MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "topics": [
+          "ai4science",
+          "document-analysis",
+          "docx",
+          "extract-data",
+          "iwork",
+          "layout-analysis",
+          "ocr",
+          "parser",
+          "pdf",
+          "pdf-converter",
+          "pdf-extractor-llm",
+          "pdf-extractor-pretrain",
+          "pdf-extractor-rag",
+          "pdf-parser",
+          "pptx",
+          "python",
+          "wps",
+          "xlsx"
+        ],
+        "homepage": "https://opendatalab.github.io/MinerU/",
+        "stars": 90184,
+        "forks": 7248,
+        "stars_in_period": 403,
+        "period": "daily",
+        "built_by": [
+          "myhloli",
+          "github-actions",
+          "claude",
+          "Sidney233",
+          "dt-yy"
+        ],
+        "created_at": "2024-02-29T08:52:34Z",
+        "pushed_at": "2026-12-31T09:20:21Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fopendatalab%2FMinerU\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "opendatalab/MinerU",
+      "analyzed_at": "2026-12-31T11:08:30.276517Z",
+      "reason_sources": [
+        "https://www.shlab.org.cn/news/5443982",
+        "https://www.shlab.org.cn/news/5444050",
+        "https://news.ycombinator.com/item?id=43282905",
+        "https://ragflow.io/blog/ragflow-0.22.0-data-source-synchronization-enhanced-parser-agent-optimization-and-admin-ui",
+        "https://pypi.org/project/mineru/4.5.0/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "MinerU addressed a frustrating problem for AI developers. Scientific papers and technical documents contain equations, tables and multiple columns that ordinary text extraction can scramble. Shanghai AI Laboratory released its own document-processing technology publicly, and MinerU accumulated over 3,000 GitHub stars within its first month.",
+        "The creators expanded access beyond programmers with a website and desktop application in January 2025. People could drag documents into the application without writing code. By then, the laboratory reported nearly 25,000 GitHub stars.",
+        "Independent recommendations helped demonstrate its practical value. In March 2025, a participant on Hacker News, a technology discussion forum, reported that MinerU produced better results on medical textbooks than a competing document recognition service. This was one user's experience, rather than a universal performance result.",
+        "RAGFlow, software for building AI systems that answer questions using document collections, added MinerU support in November 2025. This gave existing RAGFlow users a way to incorporate MinerU into their document processing without building their own integration.",
+        "Version 4.5, released on December 24, 2026, addressed difficult everyday inputs including unusually wide pages, foldout documents and photographs taken at an angle. These improvements provide a plausible reason for renewed interest, although their contribution to the subsequent surge is unverified.",
+        "On 2026-12-31, GitHub Trending showed 403 new stars, following several days of elevated attention. The supplied snapshot recorded 90,184 total stars and 7,248 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active usage. No specific announcement or viral post could be confirmed as the cause of the daily gain."
+      ],
+      "problem": "Copying text from PDFs, scanned reports and scientific papers often mixes up columns, breaks tables and loses equations. These errors make documents difficult to search, analyze or use reliably with AI systems.",
+      "solution": "MinerU identifies the layout of each page, recognizes text in scanned images and extracts tables, figures and equations in reading order. It converts documents into Markdown, a readable text format that preserves formatting, or JSON, a structured format that software can process automatically.",
+      "target_users": "Researchers digitizing scientific literature, developers building AI document search tools, and organizations converting large collections of reports, textbooks or records into searchable information.",
+      "launch_channel": "World Artificial Intelligence Conference 2024, an international AI research and industry conference in Shanghai",
+      "launch_url": "https://www.shlab.org.cn/news/5443982",
+      "launch_date": "2024-07-04",
+      "how_it_spread": "OpenDataLab, the data research team at Shanghai AI Laboratory, introduced MinerU alongside the laboratory's AI development tools. Early GitHub visibility and recommendations from technology commentators attracted developers. Desktop access, independent discussions and integration into other software subsequently broadened its audience, although the individual contributions of these channels cannot be measured.",
+      "timeline": [
+        {
+          "date": "2024-02-29",
+          "event": "OpenDataLab created the GitHub repository, several months before publicly introducing the project.",
+          "source_url": "https://github.com/opendatalab/MinerU"
+        },
+        {
+          "date": "2024-07-04",
+          "event": "OpenDataLab introduced MinerU at Shanghai's World Artificial Intelligence Conference, presenting it as a tool for preparing documents for AI development.",
+          "source_url": "https://www.shlab.org.cn/news/5443982"
+        },
+        {
+          "date": "2024-07-05",
+          "event": "The project's software distribution records identify its initial open-source release, making the code available for developers to reuse.",
+          "source_url": "https://pypi.org/project/magic-pdf/"
+        },
+        {
+          "date": "2024-07-28",
+          "event": "MinerU topped GitHub's trending list for Python projects for two consecutive days, according to Shanghai AI Laboratory.",
+          "source_url": "https://www.shlab.org.cn/news/5443982"
+        },
+        {
+          "date": "2025-01-21",
+          "event": "OpenDataLab launched its website and desktop application, bringing document conversion to people without programming experience.",
+          "source_url": "https://www.shlab.org.cn/news/5444050"
+        },
+        {
+          "date": "2025-03-06",
+          "event": "A Hacker News participant recommended MinerU for medical textbooks during a discussion comparing document recognition tools.",
+          "source_url": "https://news.ycombinator.com/item?id=43282905"
+        },
+        {
+          "date": "2025-11-11",
+          "event": "RAGFlow introduced built-in MinerU support, making it available to developers building searchable document collections for AI applications.",
+          "source_url": "https://ragflow.io/blog/ragflow-0.22.0-data-source-synchronization-enhanced-parser-agent-optimization-and-admin-ui"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "OpenDataLab released MinerU 4.5.0, extending support for unusually shaped pages, distorted photographs and tilted scans.",
+          "source_url": "https://pypi.org/project/mineru/4.5.0/"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Daily Diff, a publication covering GitHub trends, featured MinerU and highlighted its new handling of difficult document layouts.",
+          "source_url": "https://github-trending-dev.vercel.app/2026-12-27/"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "GitDiscover, a repository popularity tracker, reported 1,076 new stars, documenting a sharp rise in attention.",
+          "source_url": "https://gitdiscover.org/trending/2026-12-28?type=repositories"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "GitDiscover reported 1,071 new stars, showing that unusually high interest continued into a second day.",
+          "source_url": "https://gitdiscover.org/trending/2026-12-29?type=repositories"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "GitDiscover reported 487 new stars, suggesting that the surge was slowing. Its daily figures do not consistently match changes in cumulative totals.",
+          "source_url": "https://gitdiscover.org/trending/2026-12-30?type=repositories"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "OpenDataLab released version 4.5.8. The preceding surge rules out this particular update as its original trigger.",
+          "source_url": "https://github.com/opendatalab/MinerU/releases"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "GitHub Trending displayed 403 new stars for MinerU, confirming continued attention after the late-December surge.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://opendatalab.github.io/MinerU/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 103760,
+        "usage": {
+          "input_tokens": 261463,
+          "cached_input_tokens": 235252,
+          "output_tokens": 2086,
+          "reasoning_output_tokens": 7
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "soxoj",
+        "name": "maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "topics": [
+          "cli",
+          "cybersecurity",
+          "identification",
+          "information-gathering",
+          "infosec",
+          "investigation",
+          "open-source",
+          "osint",
+          "osint-framework",
+          "osint-python",
+          "pentesting",
+          "python",
+          "python3",
+          "reconnaissance",
+          "redteam",
+          "scraping",
+          "sherlock",
+          "social-network",
+          "socmint",
+          "username"
+        ],
+        "homepage": "https://maigret.app/gh",
+        "license": "MIT",
+        "stars": 42571,
+        "forks": 3554,
+        "stars_in_period": 134,
+        "period": "daily",
+        "built_by": [
+          "soxoj",
+          "dependabot",
+          "kustermariocoding",
+          "GeneralTony007"
+        ],
+        "created_at": "2020-06-27T14:16:42Z",
+        "pushed_at": "2026-12-31T10:48:25Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fsoxoj%2Fmaigret\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "soxoj/maigret",
+      "analyzed_at": "2026-12-31T10:59:26.226972Z",
+      "reason_sources": [
+        "https://www.sector035.nl/articles/2020-36",
+        "https://sector035.nl/articles/2021-03",
+        "https://github.com/soxoj/maigret",
+        "https://starpace.dev/monthly/2026-12/security",
+        "https://github.com/soxoj/maigret/blob/main/CHANGELOG.md",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Maigret built on Sherlock, an established tool for finding online accounts. Early reviewers highlighted its ability to collect profile information alongside account matches, giving investigators more context while warning that matches could be wrong.",
+        "Renewed discussion on Twitter prompted Sector035, a newsletter covering investigations using public information, to recommend Maigret again in January 2021. The reviewer praised its speed and extensive website coverage.",
+        "Other developers incorporated Maigret into their own investigation software. Its maintainers report that more than 100 public projects depend on it and that its software package receives over 75,000 monthly installations. These figures indicate distribution, although they do not establish how many people actively use it.",
+        "Interest was already growing during December 2026. Starpace, an independent tracker of GitHub activity, recorded 647 additional stars for Maigret in its December security software ranking, evidence of attention beyond the supplied daily snapshot.",
+        "The December 31 update expanded reported website coverage from 10,335 to more than 31,000 and introduced labels explaining the strength of account matches. Both changes address longstanding concerns about coverage and accuracy, making the update a plausible reason for renewed interest.",
+        "On 2026-12-31, the supplied GitHub Trending snapshot recorded 134 new stars, bringing the total to 42,571 alongside 3,554 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. No verified announcement or discussion establishes that the same-day update caused this increase."
+      ],
+      "problem": "People often reuse usernames across websites, but checking hundreds of separate profiles manually takes considerable time. Identical usernames can also belong to different people, making the results difficult to interpret.",
+      "solution": "Maigret searches public websites for accounts matching a username and gathers available profile details into a consolidated report. It can also display connections between accounts and indicate how convincing individual matches are. The results provide leads for further verification, since a shared username alone cannot establish identity.",
+      "target_users": "Investigative journalists, researchers working with publicly available information, security professionals, and developers building investigation software.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Developer Soxoj created Maigret as an extension of Sherlock. Specialist newsletters introduced it to investigators, and subsequent Twitter discussions brought renewed recommendations. Users later recommended it in Reddit discussions, while other developers incorporated it into their software. The original public announcement and the relative contribution of each channel remain unverified.",
+      "timeline": [
+        {
+          "date": "2020-06-27",
+          "event": "Soxoj created the GitHub repository, establishing the earliest verified development date. The original public launch remains unknown.",
+          "source_url": "https://github.com/soxoj/maigret"
+        },
+        {
+          "date": "2020-09-07",
+          "event": "Sector035 introduced Maigret to readers familiar with Sherlock, highlighting its additional profile information and warning about incorrect matches.",
+          "source_url": "https://www.sector035.nl/articles/2020-36"
+        },
+        {
+          "date": "2020-12-04",
+          "event": "The earliest listed Maigret packages appeared in Python’s public software directory, making distribution easier for developers.",
+          "source_url": "https://pypi.org/project/maigret/"
+        },
+        {
+          "date": "2021-01-25",
+          "event": "Sector035 reported that Maigret had resurfaced on Twitter and recommended it again for its speed and website coverage.",
+          "source_url": "https://sector035.nl/articles/2021-03"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The maintainers documented version 0.6.8, roughly tripling website coverage and adding confidence labels to help readers evaluate account matches.",
+          "source_url": "https://github.com/soxoj/maigret/blob/main/CHANGELOG.md"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://soxoj.com/",
+        "https://www.reddit.com/r/OSINT/comments/195rd2a/",
+        "https://starpace.dev/monthly/2026-12/security",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 92708,
+        "usage": {
+          "input_tokens": 157175,
+          "cached_input_tokens": 132655,
+          "output_tokens": 1818,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "firecrawl",
+        "name": "firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "homepage": "https://firecrawl.dev",
+        "license": "AGPL-3.0",
+        "stars": 226862,
+        "forks": 11825,
+        "stars_in_period": 515,
+        "period": "daily",
+        "built_by": [
+          "mogery",
+          "nickscamara",
+          "rafaelsideguide",
+          "abimaelmartell",
+          "capy-ai"
+        ],
+        "created_at": "2024-04-15T21:02:29Z",
+        "pushed_at": "2026-12-31T11:00:22Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Ffirecrawl%2Ffirecrawl\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "firecrawl/firecrawl",
+      "analyzed_at": "2026-12-31T11:02:18.366503Z",
+      "reason_sources": [
+        "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement",
+        "https://www.firecrawl.dev/blog/firecrawl-july-2024-updates",
+        "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement",
+        "https://www.firecrawl.dev/changelog/introducing-alexandria-series-b",
+        "https://www.firecrawl.dev/changelog",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Firecrawl grew out of a problem its founders experienced while building Mendable, a chatbot for technical documentation. Collecting clean information from constantly changing websites required considerable engineering work. Making that capability independently available gave other AI developers a way to avoid rebuilding it themselves.",
+        "Community demonstrations helped people understand what they could build with Firecrawl. By July 2024, developers were sharing examples involving property listings and AI applications. The project had already attracted more than 8,000 GitHub stars before its promotional launch through Y Combinator, a startup accelerator that helps young companies reach investors and developers.",
+        "By August 2025, Firecrawl reported more than 350,000 developer registrations and 48,000 GitHub stars. It also identified customers including Shopify, an online commerce platform, and Replit, a software development platform. Registrations alone do not establish regular use, but these customer examples provide evidence of commercial adoption.",
+        "The expansion into AI agents, programs that perform tasks on a user's behalf, broadened Firecrawl's potential audience. In September 2026, it introduced Alexandria, giving these programs access to specialized information sources alongside ordinary websites. This made the software relevant to research involving government records, academic papers and other specialized material.",
+        "On 2026-12-30, Firecrawl published experimental performance results for a rewritten version of its locally installed software. The team reported processing saved web pages 11.2 times faster than its previous implementation. This gave developers a timely reason to investigate the project, although the benchmark does not establish equivalent improvements when collecting live websites.",
+        "The supplied GitHub Trending snapshot for 2026-12-31 records 515 additional stars that day, bringing the total to 226,862. Stars indicate interest or bookmarking, while the 11,825 forks represent copies of the repository. Neither measures active use. The recent performance announcement is a plausible contributor, but no verified evidence establishes what caused that day's gain or whether it exceeded the project's normal daily growth."
+      ],
+      "problem": "Developers building AI assistants need current information from websites, but pages contain navigation menus, advertisements and content that loads only after a browser opens them. Collecting useful information across many websites and keeping it organized can require substantial custom software.",
+      "solution": "Firecrawl searches websites, follows links and extracts the information that an AI application needs. It returns readable text or organized records, such as product names and prices. Its cloud service also connects AI applications to specialized sources including company filings, court records and research papers.",
+      "target_users": "Developers building AI assistants, research tools and automated data collection systems, along with teams that need to monitor websites or turn online information into searchable records.",
+      "launch_channel": "Hacker News",
+      "launch_url": "https://news.ycombinator.com/item?id=40026782",
+      "launch_date": "2024-04-13",
+      "how_it_spread": "Founders Eric Ciarla, Caleb Peffer and Nicolas Silberstein Camara introduced a tool developed through their work on Mendable. Early discussion on Hacker News, a technology discussion forum, was modest and included questions about website owners' control over automated collection. Community demonstrations, promotion through Y Combinator and adoption by established software companies subsequently brought the project to a wider audience.",
+      "timeline": [
+        {
+          "date": "2024-04-13",
+          "event": "The earliest verified public introduction appeared on Hacker News, receiving 16 points and 11 comments, including questions about respecting website restrictions.",
+          "source_url": "https://news.ycombinator.com/item?id=40026782"
+        },
+        {
+          "date": "2024-04-15",
+          "event": "The team created the current GitHub repository, giving developers a place to inspect, copy and contribute to the software.",
+          "source_url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "date": "2024-07-31",
+          "event": "Firecrawl documented its subsequent Y Combinator launch and highlighted community demonstrations that showed developers how to reuse the software.",
+          "source_url": "https://www.firecrawl.dev/blog/firecrawl-july-2024-updates"
+        },
+        {
+          "date": "2025-08-19",
+          "event": "Firecrawl announced its second major version and $14.5 million in financing led by investment firm Nexus Venture Partners, alongside evidence of commercial adoption.",
+          "source_url": "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement"
+        },
+        {
+          "date": "2026-09-22",
+          "event": "Firecrawl announced $75 million in additional financing and introduced Alexandria, extending its information collection capabilities beyond ordinary websites.",
+          "source_url": "https://www.firecrawl.dev/changelog/introducing-alexandria-series-b"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Firecrawl published experimental speed measurements for a rewritten local version, offering developers a new opportunity to evaluate its performance.",
+          "source_url": "https://www.firecrawl.dev/changelog"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The supplied daily GitHub Trending snapshot recorded 515 new stars, confirming continued attention without identifying its immediate cause.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.ycombinator.com/companies/firecrawl",
+        "https://github.com/firecrawl/firecrawl/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 111297,
+        "usage": {
+          "input_tokens": 176170,
+          "cached_input_tokens": 151589,
+          "output_tokens": 2367,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "shinyobjectz",
+        "name": "raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "homepage": "https://renderanything.ai",
+        "stars": 8915,
+        "forks": 656,
+        "stars_in_period": 1489,
+        "period": "daily",
+        "built_by": [
+          "shinyobjectz",
+          "claude",
+          "Sarverott",
+          "JimGHTB12",
+          "SirSicard"
+        ],
+        "created_at": "2026-10-18T18:08:48Z",
+        "pushed_at": "2026-12-31T10:37:40Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fshinyobjectz%2Fraea\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "shinyobjectz/raea",
+      "analyzed_at": "2026-12-31T11:02:46.781397Z",
+      "reason_sources": [
+        "https://createmotion.io/motions/x-2118157793635225739/",
+        "https://github.com/shinyobjectz/raea",
+        "https://githubtrending.today/repo/shinyobjectz/raea/",
+        "https://github.com/shinyobjectz/raea/releases/tag/v0.3.0",
+        "https://luongnv.com/news/trending/reports/2026-12-30.html",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Shane, the developer behind Raea, introduced it with an animated demonstration on X, the social network formerly called Twitter. The film showed what the software could produce. By November 12, the announcement had received 98,733 views and 2,403 likes, evidence of substantial early attention.",
+        "Raea gives people who already use AI coding assistants a way to make videos on their own computers. Its appeal is particularly clear for advertising teams. In the creator's test, producing 12 related ads took 36.5 seconds, and updating the price across all 12 took 7.9 seconds. Those results depend on the hardware and how much material the ads share.",
+        "Interest accelerated before the latest release. Daily star gains rose from 14 on December 26 to 142 on December 27 and 248 on December 28. The repository reached fifth place on GitHub's daily Trending list on December 29, giving it additional visibility among developers browsing popular projects.",
+        "The December 30 rewrite gave existing followers another reason to investigate. The developer reported reducing the Mac download from 328 MB to 70 MB and cutting the export time for a sample ad from 5.3 to 2.1 seconds. However, older projects became incompatible, and the earlier rise in stars rules out this release as the initial trigger.",
+        "The AI Gaze, a developer publication covering emerging software, featured Raea in its December 30 digest. It explained how an AI assistant could produce advertising variations and examined the limitations of the speed tests, extending coverage beyond the creator's own announcements.",
+        "The December 31 snapshot recorded 1,489 new GitHub stars in one day, bringing the total to 8,915, alongside 656 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither establishes active use. The earlier surge, Trending exposure and rewrite provide context, but no single cause for this day's gain could be verified."
+      ],
+      "problem": "Making several versions of a video often means repeating edits, adjusting captions and exporting similar footage many times. People using AI coding assistants also need a way to turn their instructions into finished visual work.",
+      "solution": "Render Anything (Raea) lets an AI assistant turn plain-language instructions into editable code that produces videos, animated graphics, 3D scenes and games on the user's computer. It reuses shared footage across versions, so changing a price or opening can update an entire advertising campaign.",
+      "target_users": "Video creators, advertising teams, motion designers and developers who want to automate repetitive editing, produce multiple versions of visual content or build interactive scenes with AI assistance.",
+      "launch_channel": "X (Twitter)",
+      "launch_url": "https://x.com/shinyobjectz_/status/2118157793635225739",
+      "launch_date": "2026-11-05",
+      "how_it_spread": "Shane's launch film circulated on X and was preserved by design galleries, making the software's capabilities visible to creative audiences. Downloadable releases followed, and late-December growth brought Raea onto GitHub Trending and into developer newsletters. The specific recommendation or event that started the December surge remains unclear.",
+      "timeline": [
+        {
+          "date": "2026-10-18",
+          "event": "Shane, who publishes software as shinyobjectz, created the GitHub repository before publicly introducing Raea.",
+          "source_url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "Shane introduced Raea on X with a launch film demonstrating animated scenes, 3D graphics and video production.",
+          "source_url": "https://omnigami.ai/gallery/raea-rendering-engine-launch-film"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "The project published version 0.1.0, giving interested developers a downloadable release to try.",
+          "source_url": "https://github.com/shinyobjectz/raea/releases/tag/v0.1.0"
+        },
+        {
+          "date": "2026-11-12",
+          "event": "Motif, a motion design archive, documented nearly 100,000 views of Shane's announcement, establishing the scale of early interest.",
+          "source_url": "https://createmotion.io/motions/x-2118157793635225739/"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Daily star gains increased tenfold from the previous day, marking the beginning of the documented late-December surge.",
+          "source_url": "https://githubtrending.today/repo/shinyobjectz/raea/"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Trendoday, an independent GitHub ranking archive, recorded Raea's first appearance on the daily Trending list.",
+          "source_url": "https://trendoday.com/github/trending/daily/2026/12/29"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Shane released version 0.3.0, rebuilding the engine around AI-assisted production and faster video exports.",
+          "source_url": "https://github.com/shinyobjectz/raea/releases/tag/v0.3.0"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "The AI Gaze featured Raea's advertising workflow and evaluated its performance claims for readers following emerging developer tools.",
+          "source_url": "https://luongnv.com/news/trending/reports/2026-12-30.html"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The supplied GitHub Trending snapshot recorded 1,489 additional stars, confirming that attention continued to accelerate after the rewrite.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/shinyobjectz/raea/releases",
+        "https://github.com/shinyobjectz/raea/releases/tag/v0.3.1"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 160216,
+        "usage": {
+          "input_tokens": 333294,
+          "cached_input_tokens": 305678,
+          "output_tokens": 2648,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "hatchet-dev",
+        "name": "hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "topics": [
+          "concurrency",
+          "dag",
+          "distributed",
+          "distributed-systems",
+          "durable-execution",
+          "event-driven",
+          "fastapi",
+          "golang",
+          "nodejs",
+          "python",
+          "queue",
+          "typescript",
+          "workflow-engine"
+        ],
+        "homepage": "https://hatchet.run",
+        "license": "MIT",
+        "stars": 8580,
+        "forks": 587,
+        "stars_in_period": 22,
+        "period": "daily",
+        "built_by": [
+          "dependabot",
+          "abelanger5",
+          "mrkaye97",
+          "grutt",
+          "mnafees"
+        ],
+        "created_at": "2023-12-15T17:50:29Z",
+        "pushed_at": "2026-12-31T10:49:14Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fhatchet-dev%2Fhatchet\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "hatchet-dev/hatchet",
+      "analyzed_at": "2026-12-31T11:05:00.517022Z",
+      "reason_sources": [
+        "https://www.reddit.com/r/golang/comments/18ydr78",
+        "https://news.ycombinator.com/item?id=39643136",
+        "https://news.ycombinator.com/item?id=40810986",
+        "https://hatchet.run/announcement/hatchet-v2",
+        "https://pydantic.dev/articles/hatchet-pydantic-ai",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Hatchet initially attracted programmers who needed to coordinate complicated background work. Its early introduction in Reddit's Go programming community received 104 votes and prompted discussion about how it handled failures and coordinated tasks.",
+        "A March 2024 demonstration on Hacker News, a technology discussion forum, earned 578 points and 189 comments. Developers debated whether PostgreSQL, a widely used database, could reliably manage background work. That debate gave Hatchet visibility among programmers already struggling with this problem.",
+        "The founders opened their hosted service to everyone in June 2024. Developers could then try Hatchet without maintaining their own servers. The announcement generated another 245 points and 95 comments on Hacker News.",
+        "Hatchet reported processing 33.17 billion tasks between February and October 2026. This company-reported figure measures work performed, rather than individual customers, but demonstrates substantial use beyond people bookmarking the code.",
+        "In December 2026, Pydantic, the developer of a popular Python toolkit for building AI applications, demonstrated how Hatchet could help AI programs recover after a crash. This introduced Hatchet to developers facing reliability problems in increasingly complex AI applications.",
+        "The 2026-12-31 snapshot recorded 22 new GitHub stars, bringing the total to 8,580. Stars indicate interest or bookmarking, not active use. The recent AI integration is a plausible contributor, but no verified announcement or unusual surge in discussion explains that day's gain."
+      ],
+      "problem": "Applications often need to complete work after a user leaves, such as processing documents or running a series of AI requests. When a server crashes or an external service fails, developers can struggle to identify unfinished work and restart it safely.",
+      "solution": "Hatchet coordinates background jobs, records their progress and automatically retries failed tasks. Developers get a dashboard showing what ran, what failed and where work stopped. They can run it on their own servers or use a hosted service.",
+      "target_users": "Software engineers building web applications, data-processing systems and AI assistants that need to complete long-running or multistep work reliably.",
+      "launch_channel": "Reddit (r/golang)",
+      "launch_url": "https://www.reddit.com/r/golang/comments/18ydr78",
+      "launch_date": "2024-01-04",
+      "how_it_spread": "Hatchet first reached Go programmers on Reddit before its founders introduced it to the broader Hacker News community. A hosted service made experimentation easier, and subsequent outreach reached Python developers. More recently, integration with AI development tools has given the project another audience, although the contribution of each channel to GitHub growth remains unknown.",
+      "timeline": [
+        {
+          "date": "2023-12-15",
+          "event": "The current GitHub repository was created, establishing the codebase for Hatchet's background task system.",
+          "source_url": "https://github.com/hatchet-dev/hatchet"
+        },
+        {
+          "date": "2024-01-04",
+          "event": "The Hatchet team introduced the current repository to Reddit's Go programming community, sharing examples of applications that respond to events.",
+          "source_url": "https://www.reddit.com/r/golang/comments/18ydr78"
+        },
+        {
+          "date": "2024-02-29",
+          "event": "The team announced that testing was complete and reported that five companies were already using Hatchet in live applications.",
+          "source_url": "https://www.reddit.com/r/golang/comments/1b30xkp"
+        },
+        {
+          "date": "2024-03-08",
+          "event": "Founders Alexander Belanger and Gabe Ruttner presented Hatchet on Hacker News, sparking extensive discussion about reliable background processing.",
+          "source_url": "https://news.ycombinator.com/item?id=39643136"
+        },
+        {
+          "date": "2024-06-27",
+          "event": "The founders opened Hatchet Cloud to the public, removing the invitation requirement for developers trying the hosted service.",
+          "source_url": "https://news.ycombinator.com/item?id=40810986"
+        },
+        {
+          "date": "2025-04-15",
+          "event": "Hatchet contributor Matt demonstrated its Python features on Reddit, reaching developers familiar with established background processing tools.",
+          "source_url": "https://www.reddit.com/r/Python/comments/1k045yv"
+        },
+        {
+          "date": "2026-01-13",
+          "event": "Belanger published a retrospective explaining Hatchet's origins in Y Combinator, a startup accelerator, and plans to simplify running it independently.",
+          "source_url": "https://hatchet.run/blog/two-years-open-source"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Hatchet announced version two, expanded support for coordinating work across computing environments and disclosed $5.7 million in early-stage funding.",
+          "source_url": "https://hatchet.run/announcement/hatchet-v2"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Pydantic demonstrated how its AI development toolkit could use Hatchet to recover interrupted work, giving Python developers a practical example.",
+          "source_url": "https://pydantic.dev/articles/hatchet-pydantic-ai"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Hatchet appeared in the supplied daily GitHub Trending snapshot with 8,580 stars and 587 forks, meaning developers had created 587 repository copies.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.ycombinator.com/companies/hatchet-run",
+        "https://hatchet.run/",
+        "https://github.com/hatchet-dev/hatchet/releases",
+        "https://www.reddit.com/r/golang/comments/17oihzr"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 141903,
+        "usage": {
+          "input_tokens": 133512,
+          "cached_input_tokens": 108921,
+          "output_tokens": 1959,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "bytedance",
+        "name": "deer-flow",
+        "url": "https://github.com/bytedance/deer-flow",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic",
+          "agentic-framework",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "deep-research",
+          "harness",
+          "langchain",
+          "langgraph",
+          "langmanus",
+          "llm",
+          "multi-agent",
+          "nodejs",
+          "podcast",
+          "python",
+          "superagent",
+          "typescript"
+        ],
+        "homepage": "https://deerflow.tech",
+        "license": "MIT",
+        "stars": 87992,
+        "forks": 12614,
+        "stars_in_period": 329,
+        "period": "daily",
+        "built_by": [
+          "WillemJiang",
+          "MagicCube",
+          "claude",
+          "hetaoBackend",
+          "henry-byted"
+        ],
+        "created_at": "2025-05-07T02:50:19Z",
+        "pushed_at": "2026-12-31T09:30:14Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fbytedance%2Fdeer-flow\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "bytedance/deer-flow",
+      "analyzed_at": "2026-12-31T11:05:09.692079Z",
+      "reason_sources": [
+        "https://www.ithome.com/0/852/052.htm",
+        "https://github.com/bytedance/deer-flow",
+        "https://venturebeat.com/orchestration/what-is-deerflow-and-what-should-enterprises-know-about-this-new-local-ai",
+        "https://github.com/bytedance/deer-flow/discussions/7896",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "ByteDance, the technology company behind TikTok, released a research tool that could demonstrate its usefulness through illustrated reports and audio podcasts. Publishing the underlying code gave developers a way to study and adapt how it worked.",
+        "Developers began using the original research software to build dashboards, prepare presentations and automate data processing. The creators say these unexpected uses prompted a complete redesign, expanding its appeal beyond research.",
+        "The redesigned version attracted widespread discussion among AI developers. By 2026-03-23, technology publication VentureBeat reported more than 39,000 GitHub stars and 4,600 forks. Its coverage also questioned whether the software was safe enough for businesses, highlighting the gap between interest and adoption.",
+        "Continued development made the software more useful for teams. November's version 2.2 improved recurring tasks, support for multiple users and the ability to verify references in private documents.",
+        "The 2026-12-31 snapshot recorded 329 new stars that day, bringing the total to 87,992, alongside 12,614 forks. Stars indicate interest or bookmarking, while forks are copies of the code. Neither establishes active usage. No specific announcement or viral post could be verified as the cause of that day's gain."
+      ],
+      "problem": "Researching a complex subject, checking sources, analyzing data and preparing a finished report often requires moving between several tools. People using AI assistants still have to coordinate those steps and keep track of unfinished work.",
+      "solution": "DeerFlow breaks a complex request into smaller tasks and assigns them to AI assistants that can search the web, analyze files and run code. It keeps track of their progress and combines their work into finished outputs such as research reports, presentations and websites.",
+      "target_users": "Developers building AI-powered applications, researchers and analysts preparing reports, and technical teams automating recurring research, data processing and content creation.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Early technology coverage and Reddit discussions introduced the research tool to AI enthusiasts. Developers experimented with uses beyond research, helping shape the redesign. Version 2 brought renewed visibility through GitHub's popular-project rankings, social media discussion and business technology coverage. The original announcement and the precise source of December's renewed attention remain unverified.",
+      "timeline": [
+        {
+          "date": "2025-05-07",
+          "event": "ByteDance created the GitHub repository. This establishes the project's development history, although its first public announcement remains unverified.",
+          "source_url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "date": "2025-05-09",
+          "event": "A user reported that podcast generation produced empty audio files, showing that people were already testing DeerFlow.",
+          "source_url": "https://github.com/bytedance/deer-flow/issues/30"
+        },
+        {
+          "date": "2025-05-10",
+          "event": "Chinese technology publication IT Home reported ByteDance's open-source announcement and demonstrated the appeal of illustrated reports and audio podcasts.",
+          "source_url": "https://www.ithome.com/0/852/052.htm"
+        },
+        {
+          "date": "2025-05-10",
+          "event": "Reddit's machine learning news community shared coverage of DeerFlow, bringing it to readers following new AI research tools.",
+          "source_url": "https://www.reddit.com/r/machinelearningnews/comments/1kj3in1/"
+        },
+        {
+          "date": "2025-05-16",
+          "event": "Software development publication InfoQ published the team's explanation of DeerFlow, showing developers how several AI assistants could cooperate on research.",
+          "source_url": "https://www.infoq.cn/article/U2p2OV5aDPEDh4cl26QO"
+        },
+        {
+          "date": "2026-02-28",
+          "event": "According to its maintainers, DeerFlow reached first place on GitHub Trending after introducing version 2, exposing the redesign to more developers.",
+          "source_url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "VentureBeat documented widespread social media discussion and examined whether businesses could safely adopt the redesigned software.",
+          "source_url": "https://venturebeat.com/orchestration/what-is-deerflow-and-what-should-enterprises-know-about-this-new-local-ai"
+        },
+        {
+          "date": "2026-06-25",
+          "event": "Project maintainer WillemJiang formally announced version 2.0.0 on GitHub, months after the redesigned software first attracted widespread attention.",
+          "source_url": "https://github.com/bytedance/deer-flow/discussions/3795"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "WillemJiang announced version 2.2, improving recurring work, multi-user operation and verification of references in private documents.",
+          "source_url": "https://github.com/bytedance/deer-flow/discussions/7896"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "Contributors discussed preventing incompatible code changes from breaking the software, documenting ongoing maintenance and unresolved reliability challenges.",
+          "source_url": "https://github.com/bytedance/deer-flow/issues/9862"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The supplied daily GitHub Trending snapshot recorded 329 additional stars, confirming continued interest without identifying a specific trigger.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://deerflow.tech/",
+        "https://github.com/bytedance/deer-flow/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 85667,
+        "usage": {
+          "input_tokens": 188168,
+          "cached_input_tokens": 162661,
+          "output_tokens": 2129,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "physicsdolphin",
+        "name": "nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003e FWSEC/WPR2 -\u003e signed Booter -\u003e general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+        "language": "Rust",
+        "topics": [
+          "ad10x",
+          "ada",
+          "ampere",
+          "ga10x",
+          "gpc",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "rebar",
+          "tensor",
+          "tpc",
+          "tu10x",
+          "tu11x",
+          "turing",
+          "uefi",
+          "uefi-boot",
+          "windows"
+        ],
+        "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "license": "GPL-2.0",
+        "stars": 6805,
+        "forks": 496,
+        "stars_in_period": 1170,
+        "period": "daily",
+        "built_by": [
+          "physicsdolphin",
+          "claude",
+          "Catnip202X",
+          "steppergg",
+          "forgottenlab"
+        ],
+        "created_at": "2026-10-26T06:22:24Z",
+        "pushed_at": "2026-12-31T11:01:35Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fphysicsdolphin%2Fnv-uefi-unlocker\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "analyzed_at": "2026-12-31T11:06:34.079556Z",
+      "reason_sources": [
+        "https://pureinfotech.com/nvidia-gpu-ai-performance-unlocker-rtx-20-30-40/",
+        "https://www.reddit.com/r/nvidia/comments/1yvim31/experimental_256_cuda_core_unlock_for_the_rtx_4080/",
+        "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+        "https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original appeal was getting more AI performance from graphics cards people already owned. Early coverage highlighted support for three generations of NVIDIA consumer cards on Windows, making the project relevant to a wide audience running AI software at home.",
+        "December experiments expanded its appeal to gaming enthusiasts. A Reddit user shared an RTX 4080 with 256 additional processing cores enabled, prompting other owners to discuss what their own cards might contain.",
+        "Tom’s Hardware, a major computer hardware publication, reported successful experiments across five RTX 40-series models. One controlled RTX 4080 test showed a 2.6% computing improvement, giving readers measurable evidence while illustrating that additional cores can deliver modest gains.",
+        "A particularly striking community report described an unusual budget GTX 1650 increasing from 14 to 36 active processing blocks and gaining capabilities associated with more expensive cards. The result applies to a specific chip variant and remains a user-reported experiment.",
+        "The 2026-12-31 snapshot recorded 1,170 new GitHub stars in one day, bringing the total to 6,805. Stars represent interest or bookmarking, while the 496 forks represent repository copies. The recent hardware experiments and media coverage plausibly explain the surge, although referral data establishing its precise cause is unavailable."
+      ],
+      "problem": "Some NVIDIA consumer graphics cards have built-in restrictions on AI calculations or contain additional processing units disabled at the factory. Owners interested in running AI applications or improving graphics performance cannot normally access that extra capacity.",
+      "solution": "nv-uefi-unlocker temporarily changes how supported NVIDIA graphics cards operate before the operating system loads. It can increase the speed of certain AI calculations and, on selected cards, reactivate disabled processing units. Results depend on the individual chip, and the changes disappear after a complete power-off.",
+      "target_users": "People running AI models and image generators on their own computers, graphics-card enthusiasts, and hardware researchers investigating unused capabilities in existing NVIDIA cards.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Early technology coverage introduced the project to Windows users interested in AI performance. Owners subsequently shared experiments through GitHub and Reddit, where comparisons between graphics cards encouraged further testing. December hardware coverage brought those experiments to a broader gaming audience. The original announcement and earliest discussion remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-10-26",
+          "event": "Developer physicsdolphin created the GitHub repository. This establishes the earliest confirmed project milestone, although its public launch date remains unknown.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Pureinfotech, a Windows-focused technology publication, introduced the tool to readers seeking faster AI calculations on existing NVIDIA graphics cards.",
+          "source_url": "https://pureinfotech.com/nvidia-gpu-ai-performance-unlocker-rtx-20-30-40/"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Physicsdolphin announced a community competition encouraging graphics-card owners to discover and report recoverable processing cores across several generations.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Tom’s Hardware covered experiments across five RTX 40-series models, bringing community findings to a wider hardware enthusiast audience.",
+          "source_url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Physicsdolphin released an experimental update incorporating contributor Tamat21’s work on recovering larger groups of disabled processing units in older graphics cards.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "GitHub user ZuzeTt reported recovering 22 additional processing blocks on a rare GTX 1650 variant, extending the experiments to budget hardware.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The project highlighted the GTX 1650 result in its main documentation, making the unusual community experiment immediately visible to new visitors.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.reddit.com/r/nvidia/comments/1yvim31/experimental_256_cuda_core_unlock_for_the_rtx_4080/",
+        "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 92832,
+        "usage": {
+          "input_tokens": 191276,
+          "cached_input_tokens": 164013,
+          "output_tokens": 2891,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "OpenBMB",
+        "name": "MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "topics": [
+          "minicpm",
+          "minicpm-o",
+          "minicpm-v",
+          "multi-modal"
+        ],
+        "license": "Apache-2.0",
+        "stars": 27830,
+        "forks": 2186,
+        "stars_in_period": 208,
+        "period": "daily",
+        "built_by": [
+          "yiranyyu",
+          "tc-mb",
+          "iceflame89",
+          "yaoyuanTHU",
+          "YuzaChongyi"
+        ],
+        "created_at": "2024-01-29T05:30:33Z",
+        "pushed_at": "2026-12-31T01:27:37Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FOpenBMB%2FMiniCPM-o\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "OpenBMB/MiniCPM-o",
+      "analyzed_at": "2026-12-31T10:59:14.588538Z",
+      "reason_sources": [
+        "https://arxiv.org/html/2408.01800v1",
+        "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md",
+        "https://github.com/ggml-org/llama.cpp/pull/8967",
+        "https://github.com/OpenBMB/MiniCPM-o",
+        "https://launcharchive.ai/launches/minicpm-o-5-5--x_2137930266375340216",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ywik73/minicpmo_55_just_dropped_35ba3b_fullduplex/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original project addressed a practical limitation of visual AI. Powerful models often required expensive computing infrastructure. Its researchers designed smaller models capable of interpreting images on mobile devices, opening up possibilities for developers building applications that run locally.",
+        "Early demonstrations helped people discover the project. In May 2024, the team reported reaching first place on both GitHub and Hugging Face, a platform for sharing AI models. Gradio, a widely used tool for building interactive AI demonstrations, also promoted its demo.",
+        "In August 2024, llama.cpp, software that lets people run AI models on their own computers, added support for MiniCPM-V 2.6. This gave an existing community of local AI enthusiasts a familiar way to experiment with the project.",
+        "The December 2026 release introduced a particularly useful capability for voice assistants. They can continue listening and watching while performing tasks, allowing users to interrupt or change instructions. Publishing the downloadable model and supporting software made independent experimentation possible.",
+        "The release received substantial exposure on X, a social network popular with AI developers. By 2026-12-31, an independent launch tracker recorded 2,558,925 views and 366 reposts of OpenBMB's announcement. These measure exposure and sharing, not unique users or installations.",
+        "The release also reached Reddit's LocalLLaMA community, where people discuss running AI on personal hardware. Participants discussed simultaneous listening and speaking, hardware requirements and practical limitations. Some questioned whether the model was worth adopting, showing that interest extended beyond promotional claims.",
+        "On 2026-12-31, the supplied GitHub Trending snapshot recorded 208 new stars, bringing the total to 27,830, alongside 2,186 forks. Stars indicate interest and forks represent repository copies. The recent release and its widely shared announcement are plausible explanations for the daily gain, although no referral data establishes what caused those stars."
+      ],
+      "problem": "AI assistants often stop listening while answering or performing a task, making interruptions and changing instructions awkward. Developers also face considerable computing requirements when building assistants that understand both speech and live video.",
+      "solution": "MiniCPM-o is a family of downloadable AI models that can watch video, understand speech and respond aloud while continuing to follow a conversation. Developers can build assistants that use external software tools and react to changing instructions without waiting for the current task to finish.",
+      "target_users": "Developers building voice assistants, camera-based applications and interactive software, researchers studying conversational AI, and enthusiasts who want to run AI on their own devices.",
+      "launch_channel": "GitHub",
+      "launch_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md",
+      "launch_date": "2024-02-01",
+      "how_it_spread": "Researchers at Tsinghua University's language technology laboratory and AI company ModelBest developed the project through OpenBMB, an open-source AI initiative. Early image-understanding demonstrations circulated through AI model-sharing platforms and developer communities. Support from local AI software expanded its reach, while later speech and video releases brought renewed attention through social media and hands-on discussion. The exact contribution of each channel remains unknown.",
+      "timeline": [
+        {
+          "date": "2024-01-29",
+          "event": "OpenBMB created the GitHub repository that would eventually house both the image-focused MiniCPM-V and conversational MiniCPM-o models.",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "date": "2024-02-01",
+          "event": "OpenBMB announced MiniCPM-V and OmniLMM-12B, introducing models that could interpret images and answer questions about them.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2024-02-06",
+          "event": "A Hugging Face user asked how to adapt MiniCPM-V to custom tasks, documenting early developer interest in modifying the model.",
+          "source_url": "https://huggingface.co/openbmb/MiniCPM-V/discussions/2"
+        },
+        {
+          "date": "2024-05-23",
+          "event": "OpenBMB reported topping GitHub and Hugging Face trending lists after releasing an improved visual model and an interactive demonstration.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2024-08-03",
+          "event": "Researchers Yuan Yao, Tianyu Yu and colleagues published a technical report explaining how their visual AI could run on mobile devices.",
+          "source_url": "https://arxiv.org/html/2408.01800v1"
+        },
+        {
+          "date": "2024-08-16",
+          "event": "The llama.cpp developers incorporated MiniCPM-V 2.6 support, giving people another way to run the model on personal computers.",
+          "source_url": "https://github.com/ggml-org/llama.cpp/pull/8967"
+        },
+        {
+          "date": "2025-01-13",
+          "event": "OpenBMB released MiniCPM-o 2.6, expanding the project's scope from image interpretation to speech and live audiovisual conversations.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2025-01-19",
+          "event": "OpenBMB reported that MiniCPM-o reached first place on GitHub Trending and second on Hugging Face Trending, documenting renewed interest.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2026-02-03",
+          "event": "OpenBMB released MiniCPM-o 4.5 with simultaneous listening and speaking, making interruptions during live conversations possible.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "OpenBMB introduced version 5.5 through an online service, allowing developers to test conversations that continue while software tools perform tasks.",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "OpenBMB publicly released the downloadable 5.5 model and deployment guides, enabling developers to evaluate it independently.",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "OpenBMB announced the release on X, where the post subsequently reached millions of views and hundreds of reposts.",
+          "source_url": "https://launcharchive.ai/launches/minicpm-o-5-5--x_2137930266375340216"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The repository appeared in the supplied daily GitHub Trending snapshot with 208 additional stars, two days after the public model release.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ywik73/minicpmo_55_just_dropped_35ba3b_fullduplex/",
+        "https://huggingface.co/openbmb/MiniCPM-o-5_5/commits/main"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
