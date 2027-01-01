@@ -1,0 +1,2091 @@
+[
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 117018,
+        "usage": {
+          "input_tokens": 163128,
+          "cached_input_tokens": 137956,
+          "output_tokens": 2150,
+          "reasoning_output_tokens": 5
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "physicsdolphin",
+        "name": "nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -\u003e FWSEC/WPR2 -\u003e signed Booter -\u003e general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 \u0026 GTX 16 Series.",
+        "language": "Rust",
+        "topics": [
+          "ad10x",
+          "ada",
+          "ampere",
+          "ga10x",
+          "gpc",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "rebar",
+          "tensor",
+          "tpc",
+          "tu10x",
+          "tu11x",
+          "turing",
+          "uefi",
+          "uefi-boot",
+          "windows"
+        ],
+        "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "license": "GPL-2.0",
+        "stars": 9046,
+        "forks": 612,
+        "stars_in_period": 1568,
+        "period": "daily",
+        "built_by": [
+          "physicsdolphin",
+          "claude",
+          "Catnip202X",
+          "steppergg",
+          "Unbistrackted"
+        ],
+        "created_at": "2026-10-26T06:22:24Z",
+        "pushed_at": "2027-01-01T17:08:54Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fphysicsdolphin%2Fnv-uefi-unlocker\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "analyzed_at": "2027-01-01T17:16:42.243079Z",
+      "reason_sources": [
+        "https://pureinfotech.com/nvidia-gpu-ai-performance-unlocker-rtx-20-30-40/",
+        "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+        "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md",
+        "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original attraction was getting faster AI calculations from graphics cards people already owned. Early coverage highlighted potential improvements across three generations of NVIDIA consumer cards without permanently rewriting their built-in software.",
+        "The audience expanded beyond AI enthusiasts when owners reported activating additional processing cores on five RTX 40-series models. Tom’s Hardware, a publication covering computer components, reported that one laptop graphics card gained 20% more cores. That made the project relevant to gamers and hardware enthusiasts too.",
+        "On December 29, the developer announced a community competition encouraging owners to discover how much disabled hardware their individual cards could recover. The project also collected results from users, giving other owners a reason to check their own models and share findings.",
+        "A particularly striking experiment involved a budget GTX 1650 whose processing core count increased from 896 to 2,304. Independent media coverage brought the result to a wider audience. Only an unusual version contained the necessary hardware, and its memory and power limitations remained.",
+        "On 2027-01-01, the supplied GitHub Trending snapshot recorded 1,568 new stars in one day, bringing the total to 9,046. Stars measure interest or bookmarking, not installations. The competition, community experiments and recent hardware coverage are plausible explanations for the surge, but their individual contributions cannot be established."
+      ],
+      "problem": "Some consumer graphics cards contain processing hardware that the manufacturer has disabled or restricted. Owners running AI applications or games may therefore have unused computing capacity, even though they have already paid for the physical hardware.",
+      "solution": "nv-uefi-unlocker is an open-source tool that applies temporary changes to supported NVIDIA graphics cards during computer startup. It can remove certain limits on AI calculations and, on eligible cards, reactivate disabled processing units. The resulting performance gains depend on the particular chip and workload, and the changes disappear after a complete power-off.",
+      "target_users": "PC hardware enthusiasts, gamers, researchers and people running AI models on their own computers who want to explore the unused capabilities of compatible NVIDIA graphics cards.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Developer physicsdolphin published the project on GitHub, where developers share software. Early technology coverage focused on AI performance. Owners subsequently shared experiments through GitHub, Reddit’s hardware enthusiast communities and Bilibili, a Chinese video platform. Hardware publications amplified the most unusual findings. The original public announcement and earliest discussion remain unverified.",
+      "timeline": [
+        {
+          "date": "2026-10-26",
+          "event": "Developer physicsdolphin created the GitHub repository, establishing the earliest confirmed project milestone. Its original public announcement remains unknown.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Pureinfotech, a Windows technology publication, introduced the project to readers interested in faster AI calculations on existing graphics cards.",
+          "source_url": "https://pureinfotech.com/nvidia-gpu-ai-performance-unlocker-rtx-20-30-40/"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Physicsdolphin announced a community competition encouraging owners to discover and report recoverable processing cores across several graphics-card generations.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/README.md"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "Tom’s Hardware reported successful experiments across five RTX 40-series models, bringing community findings to a broader hardware enthusiast audience.",
+          "source_url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Physicsdolphin released an experimental update incorporating contributor Tamat21’s work on recovering larger groups of disabled processing units in older graphics cards.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/tag/v2.3.0-rc7"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The project highlighted GitHub user ZuzeTt’s unusual GTX 1650 experiment, which restored processing hardware normally associated with more expensive cards.",
+          "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Tom’s Hardware covered the budget card experiment, explaining both its exceptional performance gains and the hardware limitations that remained.",
+          "source_url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "GitHub Trending recorded 1,568 new stars in one day. The repository also had 612 forks, representing copies of its code.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "https://www.reddit.com/r/overclocking/comments/1ywjmi2/used_the_new_tool_that_unlocks_cuda_cores_on_rtx/",
+        "https://github.com/physicsdolphin/nv-uefi-unlocker/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 96468,
+        "usage": {
+          "input_tokens": 157606,
+          "cached_input_tokens": 131910,
+          "output_tokens": 2216,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "mattpocock",
+        "name": "skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "homepage": "https://aihero.dev/skills",
+        "license": "MIT",
+        "stars": 364423,
+        "forks": 30825,
+        "stars_in_period": 1052,
+        "period": "daily",
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "joelhooks",
+          "shitratgit"
+        ],
+        "created_at": "2026-02-03T11:15:53Z",
+        "pushed_at": "2026-12-28T16:13:44Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fmattpocock%2Fskills\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "mattpocock/skills",
+      "analyzed_at": "2027-01-01T17:27:46.033889Z",
+      "reason_sources": [
+        "https://www.aihero.dev/my-grill-me-skill-has-gone-viral",
+        "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/",
+        "https://skills.sh/mattpocock/skills/grill-me",
+        "https://www.aihero.dev/skills",
+        "https://www.thoughtworks.com/radar/tools/mattpocock-skills",
+        "https://osscharts.com/repo/mattpocock/skills/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Matt Pocock, a software engineering educator, attracted early attention with a particularly simple idea called grill-me. It makes an AI assistant question developers about their plans before writing code. Pocock reported that the technique had gone viral by March 2026 and shared the instructions so anyone could reuse them.",
+        "Videos and developer recommendations helped the collection reach a wider audience. Technology publication Implicator reported that it had reached 45,289 GitHub stars by April 29, 2026, as developers circulated examples of Pocock's working methods.",
+        "People could adopt individual techniques without changing their entire development process. Skills.sh, a directory for reusable AI instructions, recorded 1.8 million installations of grill-me alone. Installations demonstrate distribution, although one person can install it multiple times.",
+        "Pocock made the collection accessible across several popular AI coding assistants, including Claude Code, Codex and GitHub Copilot. The addition of a Claude Code plugin in August made it easier for developers to install and maintain the collection within a tool they already used.",
+        "Thoughtworks, a software consultancy that advises engineering teams, recommended trying the collection in its November 2026 Technology Radar. Its reviewers specifically valued the instructions for checking assumptions and applying established engineering practices, while cautioning against adopting the entire collection without evaluation.",
+        "Interest was already substantial before the current appearance on GitHub Trending. OSS Charts, a service that tracks software projects, recorded 335,968 stars on November 30 and 340,050 on December 5, 2026. That represents 4,082 additional expressions of interest in five days.",
+        "The January 1, 2027 snapshot recorded 1,052 additional GitHub stars that day, bringing the total to 364,423, alongside 30,825 forks. Stars indicate interest or bookmarking, while forks are copies of the repository. Neither measures active use. The gain is consistent with sustained attention, but no specific announcement or December update could be established as its cause."
+      ],
+      "problem": "AI coding assistants can misunderstand what developers want, produce software that fails basic tests and make existing projects harder to maintain. Developers repeatedly have to explain how they want the AI to approach its work.",
+      "solution": "mattpocock/skills is a collection of reusable instructions that teach AI coding assistants to follow established software engineering practices. Developers can choose individual instructions that make the assistant question a proposed feature, break work into manageable tasks, test changes or investigate bugs systematically.",
+      "target_users": "Software developers and engineering teams who use AI coding assistants and want more control over planning, testing, debugging and maintaining their software.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Pocock shared techniques from his own development practice through AI Hero, his educational website, and videos. Developers circulated individual instructions through installation directories and online communities, including Reddit, where users debated whether newer AI assistants still needed them. Independent technology coverage and professional recommendations subsequently broadened awareness. The original public announcement remains unverified.",
+      "timeline": [
+        {
+          "date": "2026-02-03",
+          "event": "Matt Pocock created the GitHub repository, establishing the starting point for the collection. Its first public announcement remains unknown.",
+          "source_url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "date": "2026-03-13",
+          "event": "Skills.sh first recorded grill-me, making Pocock's questioning technique independently discoverable through a directory of AI instructions.",
+          "source_url": "https://skills.sh/mattpocock/skills/grill-me"
+        },
+        {
+          "date": "2026-03-23",
+          "event": "Pocock described grill-me's viral reception on AI Hero and published the instructions for readers to reuse.",
+          "source_url": "https://www.aihero.dev/my-grill-me-skill-has-gone-viral"
+        },
+        {
+          "date": "2026-04-29",
+          "event": "Implicator reported 45,289 stars and 3,652 repository copies as Pocock's techniques circulated through videos and developer recommendations.",
+          "source_url": "https://www.implicator.ai/matt-pocock-skills-repo-jumps-past-45k-stars-with-reusable-ai-instructions/"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "Pocock released version 1.2 with a plugin that simplified installation for users of Claude Code, an AI programming assistant.",
+          "source_url": "https://aihero.dev/skills"
+        },
+        {
+          "date": "2026-10-05",
+          "event": "Version 1.3 expanded the collection to help developers implement entire written plans and prepare changes for colleagues to review.",
+          "source_url": "https://www.aihero.dev/skills"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Thoughtworks recommended trying the collection in its Technology Radar, introducing it to teams evaluating emerging software development practices.",
+          "source_url": "https://www.thoughtworks.com/radar/tools/mattpocock-skills"
+        },
+        {
+          "date": "2026-12-05",
+          "event": "OSS Charts recorded 340,050 GitHub stars, documenting continued growth months after the initial surge.",
+          "source_url": "https://osscharts.com/repo/mattpocock/skills/"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Pocock updated a 69-minute demonstration showing how he used the collection to build a substantial software feature.",
+          "source_url": "https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Pocock revised the implementation instructions to require testing before changing software behavior, demonstrating continued maintenance.",
+          "source_url": "https://github.com/mattpocock/skills/commits"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The daily GitHub Trending snapshot showed 1,052 additional stars, confirming continued attention without identifying a specific trigger.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.reddit.com/r/codex/comments/1uxia29/rip_grillme/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 103184,
+        "usage": {
+          "input_tokens": 237224,
+          "cached_input_tokens": 210242,
+          "output_tokens": 2381,
+          "reasoning_output_tokens": 12
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "firecrawl",
+        "name": "firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "homepage": "https://firecrawl.dev",
+        "license": "AGPL-3.0",
+        "stars": 228044,
+        "forks": 11906,
+        "stars_in_period": 912,
+        "period": "daily",
+        "built_by": [
+          "mogery",
+          "nickscamara",
+          "rafaelsideguide",
+          "abimaelmartell",
+          "capy-ai"
+        ],
+        "created_at": "2024-04-15T21:02:29Z",
+        "pushed_at": "2027-01-01T16:36:40Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Ffirecrawl%2Ffirecrawl\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "firecrawl/firecrawl",
+      "analyzed_at": "2027-01-01T17:16:28.408567Z",
+      "reason_sources": [
+        "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement",
+        "https://www.firecrawl.dev/blog/firecrawl-july-2024-updates",
+        "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement",
+        "https://www.firecrawl.dev/changelog/introducing-alexandria-series-b",
+        "https://www.firecrawl.dev/changelog/perplexity-connector",
+        "https://repocharts.com/repo/github/firecrawl/firecrawl/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The founders encountered the problem while building Mendable, a chatbot that answered questions about software documentation. They realized other developers were repeatedly building their own systems to collect and clean website content. Firecrawl made that work reusable.",
+        "Early community demonstrations showed practical applications, including collecting property listings and feeding website content into AI applications. By 2024-07-31, Firecrawl reported more than 8,000 GitHub stars, giving it an established audience before its wider startup-community launch.",
+        "By 2025-08-19, Firecrawl reported more than 350,000 developer registrations and 48,000 GitHub stars. It also identified customers including Shopify, an online commerce platform, and Replit, a software development platform. Registrations measure initial interest, while these customer examples provide evidence of commercial use.",
+        "The introduction of Alexandria in September 2026 expanded the project's audience to developers whose AI assistants need information from research databases, government records and specialist data providers. This gave existing users additional reasons to keep using Firecrawl.",
+        "On 2026-12-21, Firecrawl introduced an official connection to Perplexity, an AI-powered search and research service. Users could collect website content and retrieve specialist information directly inside Perplexity, making the technology accessible beyond developers writing their own software.",
+        "Independent repository tracker Repocharts recorded 3,977 additional stars over seven days, compared with a lifetime average of about 230 per day. This suggests elevated interest was already building across several days.",
+        "The supplied GitHub Trending snapshot for 2027-01-01 records 912 new stars and 228,044 total. Stars are bookmarks or expressions of interest, not active users. Recent integrations and performance experiments provide plausible context, but no verified announcement or viral post establishes what caused that day's gain."
+      ],
+      "problem": "Developers building AI assistants need current information from websites, but useful text is often buried among menus, advertisements and complicated page layouts. Collecting it reliably across thousands of pages requires considerable engineering work.",
+      "solution": "Firecrawl searches websites, follows links and extracts useful content into clean text or organized data that AI applications can read. It can also retrieve information from specialist sources such as company filings and research databases, returning results with their sources.",
+      "target_users": "Developers building AI research assistants, customer-support chatbots, automated research tools and applications that need current website information.",
+      "launch_channel": "Hacker News",
+      "launch_url": "https://news.ycombinator.com/item?id=40026782",
+      "launch_date": "2024-04-13",
+      "how_it_spread": "Founders Caleb Peffer, Eric Ciarla and Nicolas Silberstein Camara developed Firecrawl out of their earlier chatbot business. An early discussion on Hacker News, a technology discussion forum, preceded the public code repository. Community demonstrations and promotion through Y Combinator, a startup accelerator, helped introduce it to other developers. Commercial adoption and connections to AI research products subsequently broadened its reach.",
+      "timeline": [
+        {
+          "date": "2024-04-13",
+          "event": "The earliest verified public introduction appeared on Hacker News, attracting 16 points and 11 comments, including questions about respecting website restrictions.",
+          "source_url": "https://news.ycombinator.com/item?id=40026782"
+        },
+        {
+          "date": "2024-04-15",
+          "event": "The team created the current GitHub repository, allowing developers to inspect, copy and contribute to the software.",
+          "source_url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "date": "2024-07-31",
+          "event": "Firecrawl documented its launch through startup accelerator Y Combinator and highlighted community demonstrations that other developers could reuse.",
+          "source_url": "https://www.firecrawl.dev/blog/firecrawl-july-2024-updates"
+        },
+        {
+          "date": "2025-08-19",
+          "event": "Firecrawl released its second major version and announced $14.5 million in funding led by investment firm Nexus Venture Partners to support expansion.",
+          "source_url": "https://www.firecrawl.dev/blog/firecrawl-v2-series-a-announcement"
+        },
+        {
+          "date": "2026-09-22",
+          "event": "Firecrawl announced another $75 million in financing and introduced Alexandria, extending its reach beyond ordinary websites into specialist information sources.",
+          "source_url": "https://www.firecrawl.dev/changelog/introducing-alexandria-series-b"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Firecrawl released an official Perplexity connection, allowing people to collect web data from inside the AI research service.",
+          "source_url": "https://www.firecrawl.dev/changelog/perplexity-connector"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Firecrawl published experimental performance results for a rewritten version that runs locally, giving developers new speed measurements to evaluate.",
+          "source_url": "https://www.firecrawl.dev/changelog"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The supplied daily GitHub Trending snapshot recorded 912 additional stars, indicating a fresh increase in developer interest.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.ycombinator.com/companies/firecrawl",
+        "https://www.ycombinator.com/launches/LTf-firecrawl-open-source-crawling-and-scraping-for-ai-ready-web-data",
+        "https://repocharts.com/repo/github/firecrawl/firecrawl/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 95524,
+        "usage": {
+          "input_tokens": 216529,
+          "cached_input_tokens": 187661,
+          "output_tokens": 2290,
+          "reasoning_output_tokens": 7
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "t8y2",
+        "name": "motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "topics": [
+          "ai-assistant",
+          "docker",
+          "golang",
+          "homelab",
+          "nas",
+          "native",
+          "port-forwarding",
+          "rdp",
+          "self-hosted",
+          "sftp",
+          "ssh",
+          "ssh-client",
+          "terminal",
+          "viva",
+          "vnc",
+          "web-terminal"
+        ],
+        "homepage": "https://motty.page",
+        "license": "Apache-2.0",
+        "stars": 6769,
+        "forks": 617,
+        "stars_in_period": 160,
+        "period": "daily",
+        "built_by": [
+          "t8y2",
+          "DeanCen",
+          "Ezreal-byte",
+          "docooler",
+          "ken0912"
+        ],
+        "created_at": "2026-10-22T09:56:24Z",
+        "pushed_at": "2027-01-01T15:49:42Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Ft8y2%2Fmotty\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "t8y2/motty",
+      "analyzed_at": "2027-01-01T17:18:19.186585Z",
+      "reason_sources": [
+        "https://linux.do/t/topic/3086528",
+        "https://github.com/t8y2/motty",
+        "https://v2ex.com/t/1253381",
+        "https://hellogithub.com/en/periodical/volume/128",
+        "https://hellogithub.com/en/repository/t8y2/motty",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Creator t8y2 introduced Motty on LINUX DO, a Chinese technology forum, by explaining how it was designed to start quickly, respond smoothly and conserve computing resources when idle. The post received 534 likes, and early commenters said they were already looking for a replacement for their remote connection software.",
+        "Motty combines tasks that often require several applications, including running commands, transferring files and viewing remote desktops. Its ability to import saved connections from 15 existing tools also reduces the effort involved in switching.",
+        "An independent user introduced Motty to V2EX, a Chinese developer community, by identifying its creator as the author of DBX, an existing database management application. The discussion attracted 3,461 views, demonstrating additional exposure beyond the creator's original audience.",
+        "HelloGitHub, a monthly publication that recommends open-source software, featured Motty in its November issue. This gave the project another discovery channel among readers actively looking for useful software.",
+        "HelloGitHub's six-day tracking window recorded an increase from 5,677 to 6,492 stars, including consecutive daily gains of 263 and 236. This shows that attention was already accelerating before the supplied snapshot.",
+        "On 2027-01-01, GitHub Trending recorded 160 additional stars, bringing Motty to 6,769. Stars indicate interest or bookmarking, not active usage. The gain follows several days of elevated interest, but no specific announcement or release could be established as its cause."
+      ],
+      "problem": "People who manage remote computers frequently switch between applications to run commands, move files, inspect system performance and access graphical desktops. Managing saved connections across those applications adds more work, especially when maintaining multiple servers.",
+      "solution": "Motty brings remote commands, file transfers, desktop access and system monitoring into one application. Users can inspect a server's files alongside its command window and ask an AI assistant to explain what appears there. They can also access the workspace through a browser using a version hosted on their own computer or server.",
+      "target_users": "Software developers, system administrators and people running servers at home who regularly connect to remote computers, troubleshoot problems and manage files.",
+      "launch_channel": "GitHub Releases",
+      "launch_url": "https://github.com/t8y2/motty/releases/tag/v0.1.0",
+      "launch_date": "2026-10-26",
+      "how_it_spread": "The first public release appeared on GitHub, followed two days later by the creator's detailed introduction on LINUX DO. Independent discussion on V2EX and a subsequent HelloGitHub recommendation expanded its reach among Chinese-speaking developers. The available evidence does not establish which channel contributed the most stars or what prompted the late-December acceleration.",
+      "timeline": [
+        {
+          "date": "2026-10-22",
+          "event": "Developer t8y2 created the GitHub repository, establishing the project's public development history.",
+          "source_url": "https://github.com/t8y2/motty"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "The project published version 0.1.0, explicitly described as its first public release, making Motty available to users.",
+          "source_url": "https://github.com/t8y2/motty/releases/tag/v0.1.0"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "A user reported a language-switching problem on GitHub. The issue was closed that day, providing early evidence of user testing.",
+          "source_url": "https://github.com/t8y2/motty/issues/1"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Creator t8y2 presented Motty and its underlying desktop software framework, Viva, on LINUX DO, attracting immediate responses from prospective users.",
+          "source_url": "https://linux.do/t/topic/3086528"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "V2EX member wsseo shared Motty with programmers interested in Go, the language used to build it, connecting it to the creator's earlier work.",
+          "source_url": "https://v2ex.com/t/1253381"
+        },
+        {
+          "date": "2026-11-27",
+          "event": "HelloGitHub included Motty in its monthly selection of open-source projects, introducing it to readers outside the original forum discussions.",
+          "source_url": "https://hellogithub.com/en/periodical/volume/128"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Version 0.5.23 improved file transfers, remote desktop performance and importing saved connections. Its contribution to the star increase remains unverified.",
+          "source_url": "https://github.com/t8y2/motty/releases"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "Motty appeared on GitHub's daily Trending list with 6,769 stars and 617 forks, which represent copies of the repository.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://hellogithub.com/en/repository/t8y2/motty",
+        "https://github.com/t8y2",
+        "https://motty.page/en/docs/guides/install"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 105577,
+        "usage": {
+          "input_tokens": 244486,
+          "cached_input_tokens": 216574,
+          "output_tokens": 2708,
+          "reasoning_output_tokens": 44
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "AlexsJones",
+        "name": "llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models \u0026 providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "topics": [
+          "gguf",
+          "llm",
+          "localai",
+          "mlx",
+          "skill",
+          "unsloth"
+        ],
+        "license": "MIT",
+        "stars": 42357,
+        "forks": 2807,
+        "stars_in_period": 37,
+        "period": "daily",
+        "built_by": [
+          "AlexsJones",
+          "claude",
+          "dependabot",
+          "github-actions",
+          "three-foxes-in-a-trenchcoat"
+        ],
+        "created_at": "2026-02-15T16:11:31Z",
+        "pushed_at": "2027-01-01T07:20:56Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FAlexsJones%2Fllmfit\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "AlexsJones/llmfit",
+      "analyzed_at": "2027-01-01T17:20:09.797034Z",
+      "reason_sources": [
+        "https://news.ycombinator.com/item?id=47045434",
+        "https://gitdiscover.org/repositories/AlexsJones/llmfit",
+        "https://news.ycombinator.com/item?id=47211830",
+        "https://github.com/AlexsJones/llmfit/discussions/708",
+        "https://gitnova.dev/en/daily/2026-12-14",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Creator Alex Jones built llmfit while considering a laptop upgrade. That captured a practical question shared by people experimenting with AI at home. Can their existing computer run the model they want, or do they need expensive new hardware?",
+        "Interest grew quickly before the best-known public discussion. GitDiscover, a service that tracks software projects, recorded 3,357 GitHub stars on February 23 and 6,803 on February 28. The original source of that early surge remains unclear.",
+        "A reader shared llmfit on Hacker News, a discussion forum for programmers and technology enthusiasts. The submission earned 301 points and 70 comments. Readers debated automatic hardware detection, browser-based alternatives and the difficulty of choosing suitable models, bringing the project to a wider technical audience.",
+        "The project addressed a weakness that could have undermined continued interest. Its original speed predictions sometimes differed from actual performance. Version 1.0 introduced measurements contributed by people with matching computers and made the calculations easier to check.",
+        "December brought another measurable wave of attention. GitNova, a GitHub activity tracker, recorded 427 additional stars on December 13, its highest daily gain in the preceding 28-day comparison period. This coincided with new tools for planning AI workloads across multiple servers, although a causal connection is unverified.",
+        "The January 1, 2027 snapshot shows 37 additional stars that day and 42,357 overall. Stars indicate bookmarks or interest, not active users. The daily gain was considerably smaller than December's peak. No specific new announcement or viral post could be verified as the trigger for this Trending appearance."
+      ],
+      "problem": "People who want to run AI models on their own computers face hundreds of choices with different memory and processing requirements. They can spend hours downloading large files only to discover that a model crashes, runs painfully slowly or leaves too little memory for other applications.",
+      "solution": "llmfit examines a computer’s processor, graphics hardware and available memory, then ranks AI models according to how well they should run. Users get a shortlist with estimated speed, memory requirements and suitable model versions. Where available, measurements from matching hardware help them check those predictions.",
+      "target_users": "People experimenting with AI on personal computers, developers choosing models for applications, buyers evaluating hardware upgrades and teams planning how to distribute AI models across shared servers.",
+      "launch_channel": "Hacker News (Show HN)",
+      "launch_url": "https://news.ycombinator.com/item?id=47045434",
+      "launch_date": "2026-02-17",
+      "how_it_spread": "Jones published the software on GitHub and introduced it on Hacker News, where his own announcement received little attention. Interest grew rapidly through channels that could not be fully reconstructed. A subsequent reader submission generated a much larger discussion, and later recommendations on Reddit introduced the tool to people looking for useful open-source software.",
+      "timeline": [
+        {
+          "date": "2026-02-15",
+          "event": "Alex Jones created the GitHub repository and published an early downloadable release, making the tool available before his public announcement.",
+          "source_url": "https://github.com/AlexsJones/llmfit/releases/tag/v0.1.1"
+        },
+        {
+          "date": "2026-02-16",
+          "event": "An extension appeared for OpenClaw, software that lets AI assistants perform tasks, allowing assistants to recommend models suited to local hardware.",
+          "source_url": "https://clawskills.sh/skills/alexsjones-llmfit"
+        },
+        {
+          "date": "2026-02-17",
+          "event": "Jones introduced llmfit on Hacker News, explaining his laptop upgrade dilemma. His submission received just one point.",
+          "source_url": "https://news.ycombinator.com/item?id=47045434"
+        },
+        {
+          "date": "2026-02-23",
+          "event": "GitDiscover recorded 3,357 stars, establishing that substantial interest had developed before the larger Hacker News discussion.",
+          "source_url": "https://gitdiscover.org/repositories/AlexsJones/llmfit"
+        },
+        {
+          "date": "2026-03-01",
+          "event": "Hacker News reader bilsbie shared llmfit again, prompting a much wider discussion of hardware compatibility and model selection.",
+          "source_url": "https://news.ycombinator.com/item?id=47211830"
+        },
+        {
+          "date": "2026-07-09",
+          "event": "Jones announced version 1.0, explaining how measurements from real computers would help users verify predicted performance.",
+          "source_url": "https://github.com/AlexsJones/llmfit/discussions/708"
+        },
+        {
+          "date": "2026-07-20",
+          "event": "Jones announced that users could submit performance measurements directly from llmfit, making it easier to improve recommendations for others.",
+          "source_url": "https://github.com/AlexsJones/llmfit/discussions/708"
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Jones released version 1.1.23, extending recommendations to groups of connected servers and giving infrastructure teams a new use for llmfit.",
+          "source_url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.23"
+        },
+        {
+          "date": "2026-12-13",
+          "event": "GitNova recorded 427 additional stars, documenting a renewed surge of interest several months after launch.",
+          "source_url": "https://gitnova.dev/en/daily/2026-12-14"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Version 1.1.28 corrected graphics hardware detection and server planning calculations, showing continued maintenance shortly before the January snapshot.",
+          "source_url": "https://github.com/AlexsJones/llmfit/releases"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/AlexsJones/llmfit",
+        "https://axjns.dev/",
+        "https://www.reddit.com/r/BestGitHubRepos/comments/1w39q60/",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 111756,
+        "usage": {
+          "input_tokens": 236126,
+          "cached_input_tokens": 209683,
+          "output_tokens": 2907,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "OpenBMB",
+        "name": "MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "topics": [
+          "minicpm",
+          "minicpm-o",
+          "minicpm-v",
+          "multi-modal"
+        ],
+        "license": "Apache-2.0",
+        "stars": 28273,
+        "forks": 2225,
+        "stars_in_period": 365,
+        "period": "daily",
+        "built_by": [
+          "yiranyyu",
+          "tc-mb",
+          "iceflame89",
+          "yaoyuanTHU",
+          "YuzaChongyi"
+        ],
+        "created_at": "2024-01-29T05:30:33Z",
+        "pushed_at": "2026-12-31T01:27:37Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FOpenBMB%2FMiniCPM-o\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "OpenBMB/MiniCPM-o",
+      "analyzed_at": "2027-01-01T17:20:29.200282Z",
+      "reason_sources": [
+        "https://arxiv.org/html/2408.01800v1",
+        "https://github.com/ggml-org/llama.cpp/pull/8967",
+        "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md",
+        "https://github.com/OpenBMB/MiniCPM-o",
+        "https://launcharchive.ai/launches/minicpm-o-5-5--x_2137930266375340216",
+        "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The original researchers tackled a practical obstacle to running AI on phones. Their image-understanding models could run directly on personal devices, making them useful for applications that need offline access or must keep sensitive information on the device.",
+        "In August 2024, llama.cpp, a widely used tool for running AI models on personal computers, incorporated support for MiniCPM-V 2.6. This gave developers an easier way to experiment with the project using software they already knew.",
+        "The January 2025 release added speech and live video conversations, expanding the audience beyond developers working with images. Six days later, the maintainers reported that the project topped GitHub Trending and reached second place on Hugging Face, a platform for sharing AI models.",
+        "The December 2026 release addressed a limitation of voice assistants that stop listening while performing tasks. Version 5.5 can continue watching and talking while other software works, allowing users to interrupt or change instructions. Downloadable models and guides made this capability available for independent testing.",
+        "The December 29 announcement reached a large audience on X, a social media platform. By January 1, Launch Archive recorded 3,683,470 views and 394 reposts. This provides direct evidence of widespread exposure, although views do not represent unique users or installations.",
+        "Hugging Face displayed 6,204 downloads over the preceding month for the newly released 5.5 model. This demonstrates distribution beyond GitHub, although repeated downloads and automated requests can inflate the count.",
+        "The 2027-01-01 snapshot recorded 365 new GitHub stars in one day, bringing the total to 28,273, alongside 2,225 forks. Stars indicate interest or bookmarks, and forks are repository copies. The recent release and widely viewed announcement are plausible explanations for the surge, but no referral data establishes how many stars they generated."
+      ],
+      "problem": "AI assistants often require powerful remote servers to understand video and speech. They can also lose track of what someone is saying or showing them while they answer or carry out a task.",
+      "solution": "MiniCPM-o is a family of downloadable AI models that can interpret images, video and speech and respond conversationally. Its latest version keeps listening and watching while using software tools, so someone can interrupt it or change instructions mid-task. Developers can run supported versions on personal devices and incorporate them into their own applications.",
+      "target_users": "Developers building voice assistants, camera-based applications and interactive software, researchers studying conversational AI, and people who want to run AI locally for privacy or offline use.",
+      "launch_channel": "GitHub",
+      "launch_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md",
+      "launch_date": "2024-02-01",
+      "how_it_spread": "Researchers from Tsinghua University's language technology group and ModelBest, an AI company, released the project through OpenBMB. Early discussion on Hugging Face developed into hands-on experimentation in Reddit's local AI community. Support from established software tools broadened access, and successive conversational releases attracted renewed attention. The original announcement's reach and the precise sources of GitHub traffic remain unknown.",
+      "timeline": [
+        {
+          "date": "2024-01-29",
+          "event": "OpenBMB created the GitHub repository that would eventually house both the visual and conversational AI models.",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "date": "2024-02-01",
+          "event": "OpenBMB publicly released MiniCPM-V and OmniLMM-12B, introducing the project's original image-understanding models.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2024-02-06",
+          "event": "A Hugging Face user asked how to train MiniCPM-V for custom tasks, documenting early interest in adapting the model.",
+          "source_url": "https://huggingface.co/openbmb/MiniCPM-V/discussions/2"
+        },
+        {
+          "date": "2024-08-03",
+          "event": "Researchers Yuan Yao, Tianyu Yu and colleagues published a report explaining how their visual AI could run on mobile devices.",
+          "source_url": "https://arxiv.org/html/2408.01800v1"
+        },
+        {
+          "date": "2024-08-13",
+          "event": "Members of Reddit's LocalLLaMA community shared ways to run MiniCPM-V 2.6 locally and discussed practical difficulties.",
+          "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1ereuk5"
+        },
+        {
+          "date": "2024-08-16",
+          "event": "The llama.cpp maintainers incorporated support for MiniCPM-V 2.6, making experimentation easier for people running AI on their own computers.",
+          "source_url": "https://github.com/ggml-org/llama.cpp/pull/8967"
+        },
+        {
+          "date": "2025-01-13",
+          "event": "OpenBMB released MiniCPM-o 2.6, extending the project's image-understanding capabilities to speech and live audiovisual conversations.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2025-01-19",
+          "event": "The team reported leading GitHub Trending and placing second on Hugging Face Trending, documenting an earlier surge in developer interest.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2026-02-03",
+          "event": "OpenBMB released MiniCPM-o 4.5 with simultaneous listening and speaking, allowing users to interrupt live conversations.",
+          "source_url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/docs/changelog_en.md"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "OpenBMB made version 5.5 available through an online service, letting developers test conversations that continue while software performs tasks.",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "OpenBMB released the downloadable 5.5 model and deployment guides, allowing developers to evaluate and run it independently.",
+          "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+        },
+        {
+          "date": "2026-12-29",
+          "event": "OpenBMB announced the release on X, generating millions of recorded views over the following days.",
+          "source_url": "https://launcharchive.ai/launches/minicpm-o-5-5--x_2137930266375340216"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The project appeared on GitHub's daily Trending list with 365 additional stars, documenting renewed interest shortly after the release.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 98911,
+        "usage": {
+          "input_tokens": 154389,
+          "cached_input_tokens": 129344,
+          "output_tokens": 2388,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "KeygraphHQ",
+        "name": "shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "homepage": "https://keygraph.io/",
+        "license": "AGPL-3.0",
+        "stars": 56292,
+        "forks": 6642,
+        "stars_in_period": 450,
+        "period": "daily",
+        "built_by": [
+          "ajmallesh",
+          "ezl-keygraph",
+          "claude",
+          "keygraphVarun",
+          "george-keygraph"
+        ],
+        "created_at": "2025-09-27T01:51:47Z",
+        "pushed_at": "2026-12-30T20:22:47Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FKeygraphHQ%2Fshannon\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "KeygraphHQ/shannon",
+      "analyzed_at": "2027-01-01T17:21:53.727544Z",
+      "reason_sources": [
+        "https://www.linkedin.com/posts/netvarun_im-excited-to-share-something-weve-been-activity-7394742319041871872-Lp68",
+        "https://varnan.tech/case-studies/8500-github-stars-across-7-dev-tools-varnans-predictable-distribution-engine",
+        "https://githubtrending.today/repo/KeygraphHQ/shannon/",
+        "https://keygraph.io/blog/secure-your-app-for-free-with-shannon-and-your-ai-subscription",
+        "https://github.locker/topics/devsecops",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Keygraph introduced Shannon with a compelling demonstration of AI checking whether security flaws actually worked. Its founder reported a 96.15% success rate on a modified set of security challenges. That gave developers a concrete reason to investigate the project, although the result does not establish equivalent performance on everyday applications.",
+        "A promotional video helped Shannon reach a much wider audience in February 2026. Varnan, a developer marketing agency, reported more than 380,000 Instagram views and 2,800 comments. The agency attributed approximately 500 GitHub stars to its campaign, an estimate that has not been independently verified.",
+        "Shannon repeatedly returned to GitHub's daily Trending list throughout 2026. An independent archive recorded 11 appearances by December 16, including a first-place finish in February. These repeat appearances gave the project opportunities to reach developers beyond its original audience.",
+        "In November 2026, Keygraph added support for existing ChatGPT Plus and Pro subscriptions. Eligible subscribers could try automated security testing using their included AI allowance, reducing a significant cost barrier to experimentation.",
+        "Independent tracking recorded 421 additional stars on December 31, making Shannon the fastest-growing project that day among the software security projects tracked in its category. This supports the conclusion that attention was accelerating before the January 1 snapshot.",
+        "On 2027-01-01, the supplied GitHub Trending snapshot recorded 450 new stars, bringing Shannon to 56,292 stars and 6,642 forks. Stars indicate interest or bookmarking, while forks represent copies of the repository. Neither establishes active usage. The renewed surge is measurable, but no specific announcement or viral post could be verified as its cause."
+      ],
+      "problem": "Software teams release changes faster than security specialists can thoroughly examine them. Automated scanners can also produce long lists of suspected weaknesses, leaving developers to determine which ones pose a genuine risk.",
+      "solution": "Shannon is an open-source AI security tester developed by Keygraph. It examines an application's source code and checks suspected weaknesses against a running test version of the application. Developers receive a report documenting security flaws the software could reproduce, with evidence to help them understand what needs fixing.",
+      "target_users": "Software developers, startup engineering teams and security specialists who need to check web applications and the interfaces through which software exchanges information, particularly between formal security reviews.",
+      "launch_channel": "YouTube",
+      "launch_url": "https://www.youtube.com/watch?v=keGiVN889AM",
+      "launch_date": "2025-10-02",
+      "how_it_spread": "Keygraph first demonstrated Shannon on YouTube, then founder Varun Sivamani promoted it on LinkedIn, a professional networking site. Developer marketing videos and repeated GitHub Trending appearances subsequently broadened its exposure. Early discussion on Hacker News, a technology community, was relatively quiet. Public evidence does not establish that investment, a major partnership or a single influential endorsement drove its growth.",
+      "timeline": [
+        {
+          "date": "2025-09-27",
+          "event": "Keygraph, the software security company behind Shannon, created its public code repository ahead of the project's introduction.",
+          "source_url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "date": "2025-10-02",
+          "event": "Keygraph published its earliest verified public demonstration on YouTube and announced that Shannon's source code was available on GitHub.",
+          "source_url": "https://www.youtube.com/watch?v=keGiVN889AM"
+        },
+        {
+          "date": "2025-11-13",
+          "event": "Founder Varun Sivamani announced Shannon on LinkedIn, highlighting its security test results and the gap between frequent software releases and occasional reviews.",
+          "source_url": "https://www.linkedin.com/posts/netvarun_im-excited-to-share-something-weve-been-activity-7394742319041871872-Lp68"
+        },
+        {
+          "date": "2026-02-06",
+          "event": "A Hacker News submission received four points and no comments, providing little evidence that this community drove Shannon's subsequent surge.",
+          "source_url": "https://news.ycombinator.com/item?id=46915303"
+        },
+        {
+          "date": "2026-02-07",
+          "event": "A GitHub user reported finding known bugs but spending $30 during an early testing stage, illustrating the cost of experimentation.",
+          "source_url": "https://github.com/KeygraphHQ/shannon/discussions/72"
+        },
+        {
+          "date": "2026-02-08",
+          "event": "Shannon reached first place on GitHub's daily Trending list, beginning four consecutive days of prominent exposure.",
+          "source_url": "https://githubtrending.today/repo/KeygraphHQ/shannon/"
+        },
+        {
+          "date": "2026-02-08",
+          "event": "Varnan published an Instagram demonstration. Its campaign report recorded growth from 11,900 stars that day to over 13,600 the following day.",
+          "source_url": "https://varnan.tech/case-studies/8500-github-stars-across-7-dev-tools-varnans-predictable-distribution-engine"
+        },
+        {
+          "date": "2026-11-11",
+          "event": "Keygraph announced ChatGPT subscription support, allowing existing subscribers to experiment without purchasing separate AI usage credits.",
+          "source_url": "https://keygraph.io/blog/secure-your-app-for-free-with-shannon-and-your-ai-subscription"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "An independent tracker recorded 672 additional stars during another GitHub Trending appearance, demonstrating renewed interest months after the February surge.",
+          "source_url": "https://githubtrending.today/repo/KeygraphHQ/shannon/"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Keygraph released version 3.7.1 to clarify restrictions imposed by an AI provider. Its effect on subsequent star growth remains unverified.",
+          "source_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.1"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "GitHub.Locker, an independent repository tracker, recorded 421 additional stars, confirming a year-end acceleration in attention.",
+          "source_url": "https://github.locker/topics/devsecops"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "Shannon appeared on GitHub's daily Trending list with 450 new stars, continuing the previous day's elevated interest.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://keygraph.io/",
+        "https://keygraph.io/about"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 86775,
+        "usage": {
+          "input_tokens": 158947,
+          "cached_input_tokens": 133986,
+          "output_tokens": 1839,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "soxoj",
+        "name": "maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "topics": [
+          "cli",
+          "cybersecurity",
+          "identification",
+          "information-gathering",
+          "infosec",
+          "investigation",
+          "open-source",
+          "osint",
+          "osint-framework",
+          "osint-python",
+          "pentesting",
+          "python",
+          "python3",
+          "reconnaissance",
+          "redteam",
+          "scraping",
+          "sherlock",
+          "social-network",
+          "socmint",
+          "username"
+        ],
+        "homepage": "https://maigret.app/gh",
+        "license": "MIT",
+        "stars": 43487,
+        "forks": 3615,
+        "stars_in_period": 683,
+        "period": "daily",
+        "built_by": [
+          "soxoj",
+          "dependabot",
+          "kustermariocoding",
+          "GeneralTony007"
+        ],
+        "created_at": "2020-06-27T14:16:42Z",
+        "pushed_at": "2027-01-01T17:16:49Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fsoxoj%2Fmaigret\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "soxoj/maigret",
+      "analyzed_at": "2027-01-01T17:21:56.994256Z",
+      "reason_sources": [
+        "https://www.sector035.nl/articles/2020-36",
+        "https://sector035.nl/articles/2021-03",
+        "https://github.com/infobyte/emploleaks",
+        "https://github.com/soxoj/maigret/blob/main/CHANGELOG.md",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Maigret initially attracted attention by extending Sherlock, an established username-search tool. In September 2020, the specialist publication Sector035 highlighted its ability to collect additional profile information, while warning that searches could return incorrect matches.",
+        "Recommendations helped renew interest. In January 2021, Sector035 reported that Maigret had resurfaced on Twitter and recommended it again for its speed, website coverage and downloadable reports.",
+        "Other developers incorporated Maigret into their own software. For example, EmploLeaks, a security research platform, uses it for social profile searches. This gives Maigret a distribution channel beyond people who discover its repository directly.",
+        "On 2026-12-31, the developers documented an expansion from 10,335 to over 31,000 supported websites. They also introduced confidence labels addressing a longstanding concern about incorrect matches. These changes provide a plausible reason for renewed interest.",
+        "The 2027-01-01 snapshot recorded 683 new GitHub stars that day, bringing the total to 43,487. Stars indicate interest or bookmarking, not active usage. The preceding day's coverage expansion coincided with this surge, but no verified announcement or referral data establishes what caused it."
+      ],
+      "problem": "People often reuse usernames across websites. Investigators trying to understand someone's public online presence must check numerous platforms individually and distinguish genuine connections from unrelated accounts sharing the same name.",
+      "solution": "Maigret searches for public accounts associated with a username across thousands of websites. It gathers available profile details and links between accounts into downloadable reports and visual maps. Confidence labels help readers assess possible matches, although shared usernames alone cannot establish identity.",
+      "target_users": "Investigative journalists, cybersecurity researchers, fraud investigators and people reviewing their own public digital footprint.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Developer Soxoj built Maigret from Sherlock, an existing username-search project. Specialist newsletters and Twitter recommendations introduced it to researchers working with publicly available information. Distribution through Python’s software directory and integration into other security tools extended its reach. The original public announcement remains unverified.",
+      "timeline": [
+        {
+          "date": "2020-06-27",
+          "event": "Soxoj created the GitHub repository, establishing the earliest verified development date. The original public announcement remains unknown.",
+          "source_url": "https://github.com/soxoj/maigret"
+        },
+        {
+          "date": "2020-09-07",
+          "event": "Sector035 introduced Maigret to its investigation research audience, highlighting richer profile information and warning about incorrect matches.",
+          "source_url": "https://www.sector035.nl/articles/2020-36"
+        },
+        {
+          "date": "2020-12-04",
+          "event": "The earliest listed packages appeared in Python’s public software directory, making Maigret easier for developers to obtain.",
+          "source_url": "https://pypi.org/project/maigret/"
+        },
+        {
+          "date": "2021-01-25",
+          "event": "Sector035 recommended Maigret again after seeing renewed discussion on Twitter, highlighting its coverage, speed and reporting features.",
+          "source_url": "https://sector035.nl/articles/2021-03"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "The developers documented version 0.6.8, tripling website coverage and introducing confidence labels to help readers evaluate possible matches.",
+          "source_url": "https://github.com/soxoj/maigret/blob/main/CHANGELOG.md"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "An independent daily technology digest recorded Maigret entering GitHub’s trending top five with 134 new stars, showing attention was already increasing.",
+          "source_url": "https://doom.mario.gdn/en/preview/2026-12-31"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The supplied GitHub Trending snapshot recorded 683 daily stars, 43,487 total stars and 3,615 forks, which are copies of the repository.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/infobyte/emploleaks",
+        "https://maigret.readthedocs.io/en/latest/features.html"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 132901,
+        "usage": {
+          "input_tokens": 221669,
+          "cached_input_tokens": 196266,
+          "output_tokens": 2068,
+          "reasoning_output_tokens": 0
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "google",
+        "name": "osv-scanner",
+        "url": "https://github.com/google/osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "topics": [
+          "osv",
+          "osv-scanner",
+          "osv-schema",
+          "scanner",
+          "security-audit",
+          "security-tools",
+          "vulnerability-scanner"
+        ],
+        "homepage": "https://google.github.io/osv-scanner/",
+        "license": "Apache-2.0",
+        "stars": 12488,
+        "forks": 972,
+        "stars_in_period": 160,
+        "period": "daily",
+        "built_by": [
+          "G-Rath",
+          "another-rex",
+          "renovate-bot",
+          "osv-robot",
+          "cuixq"
+        ],
+        "created_at": "2022-11-14T01:05:20Z",
+        "pushed_at": "2026-12-31T20:56:34Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fgoogle%2Fosv-scanner\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "google/osv-scanner",
+      "analyzed_at": "2027-01-01T17:24:28.173591Z",
+      "reason_sources": [
+        "https://security.googleblog.com/2022/12/announcing-osv-scanner-vulnerability.html?hl=en",
+        "https://security.googleblog.com/2022/12/announcing-osv-scanner-vulnerability.html?hl=en",
+        "https://news.ycombinator.com/item?id=34016188",
+        "https://blog.google/security/announcing-osv-scanner-v2-vulnerability/",
+        "https://truestars.dev/ranking/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Google’s open-source security team launched the scanner with an existing public database covering 16 software ecosystems. Developers could check their projects against security information collected across programming languages and operating systems without having to consult each source separately.",
+        "At launch, Google integrated the scanner into OpenSSF Scorecard, a service that evaluates the security of open-source projects. Scorecard already regularly evaluated 1.2 million projects, giving the scanner an established distribution channel. That figure measures potential coverage, not individual scanner users.",
+        "An early post on Hacker News, a technology discussion forum, earned 162 points and 14 comments. The project’s lead participated directly, answering questions about limitations and planned improvements. This demonstrates early interest among developers.",
+        "The 2025 major update expanded the scanner beyond project files to packaged applications and introduced recommendations for fixing vulnerable components. This made it useful to teams responsible for distributing software as well as those writing it.",
+        "Independent GitHub activity tracker TrueStars recorded 255 new stars on 2026-12-30 and another 148 partway through 2026-12-31. It described the repository as reaching a three-month high, providing evidence that attention was already surging before the January snapshot.",
+        "The 2027-01-01 GitHub Trending snapshot recorded 160 additional stars, bringing the total to 12,488. Stars indicate interest or bookmarking, not active usage. The increase is verified, but no specific announcement, release or viral discussion could be established as its cause."
+      ],
+      "problem": "Modern applications incorporate hundreds of components written by other people. When security flaws are discovered in those components, developers struggle to determine which versions their applications contain and whether they need updating.",
+      "solution": "OSV-Scanner identifies the software components a project uses and checks their versions against a public database of known security flaws. It produces a report showing affected components and, where supported, recommends updates that address the problems.",
+      "target_users": "Software developers, open-source maintainers and security teams responsible for identifying known security flaws in applications and the third-party components they rely on.",
+      "launch_channel": "Google Online Security Blog",
+      "launch_url": "https://security.googleblog.com/2022/12/announcing-osv-scanner-vulnerability.html?hl=en",
+      "launch_date": "2022-12-13",
+      "how_it_spread": "Google introduced the scanner through its security blog and an existing service that automatically evaluates open-source projects. Developers shared it on Hacker News within days, where the project team discussed its limitations. Subsequent releases broadened its audience to teams managing packaged applications. Public evidence does not establish which channels generated the latest surge.",
+      "timeline": [
+        {
+          "date": "2022-11-14",
+          "event": "Google created the GitHub repository, establishing the project's development home about a month before its public announcement.",
+          "source_url": "https://github.com/google/osv-scanner"
+        },
+        {
+          "date": "2022-12-13",
+          "event": "Google security engineer Rex Pan announced OSV-Scanner, giving developers a free tool connected to Google's existing open-source vulnerability database.",
+          "source_url": "https://security.googleblog.com/2022/12/announcing-osv-scanner-vulnerability.html?hl=en"
+        },
+        {
+          "date": "2022-12-18",
+          "event": "Hacker News user GavCo shared the repository, prompting discussion about its usefulness and gaps in programming-language coverage.",
+          "source_url": "https://news.ycombinator.com/item?id=34016188"
+        },
+        {
+          "date": "2025-03-17",
+          "event": "Google released version 2, expanding checks to packaged application environments and helping developers choose updates that resolve security problems.",
+          "source_url": "https://blog.google/security/announcing-osv-scanner-v2-vulnerability/"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "Google released version 2.8.1 with reliability fixes, including a startup crash on newer Macs. Its connection to subsequent attention remains unproven.",
+          "source_url": "https://github.com/google/osv-scanner/releases"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "TrueStars recorded 255 new GitHub stars in one day, showing a substantial increase in attention before the January Trending appearance.",
+          "source_url": "https://truestars.dev/ranking/"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "GitHub Trending recorded 160 new stars. The repository reached 12,488 stars and 972 forks, meaning developers had created 972 repository copies.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://google.github.io/osv-scanner/",
+        "https://github.com/google/osv-scanner/blob/main/README.md"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 127376,
+        "usage": {
+          "input_tokens": 160884,
+          "cached_input_tokens": 137643,
+          "output_tokens": 1893,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "LadybirdBrowser",
+        "name": "ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "topics": [
+          "browser",
+          "browser-engine"
+        ],
+        "homepage": "https://ladybird.org",
+        "license": "BSD-2-Clause",
+        "stars": 73497,
+        "forks": 3558,
+        "stars_in_period": 168,
+        "period": "daily",
+        "built_by": [
+          "awesomekling",
+          "trflynn89",
+          "kalenikaliaksandr",
+          "shannonbooth",
+          "AtkinsSJ"
+        ],
+        "created_at": "2024-05-30T09:18:10Z",
+        "pushed_at": "2027-01-01T17:17:33Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FLadybirdBrowser%2Fladybird\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "LadybirdBrowser/ladybird",
+      "analyzed_at": "2027-01-01T17:24:22.648257Z",
+      "reason_sources": [
+        "https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project/",
+        "https://ladybird.org/posts/announcement/",
+        "https://ladybird.org/posts/alpha/",
+        "https://news.ycombinator.com/item?id=51120999",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Ladybird initially attracted developers because Andreas Kling was attempting something unusually ambitious. He was building the software that interprets and displays websites from scratch, giving people interested in the future of the web an independent alternative to established browser technology.",
+        "In 2024, Kling and Chris Wanstrath, co-founder of GitHub, the platform where developers share code, established a nonprofit to support development. Its commitment to unrestricted donations gave supporters a way to fund an independent browser without relying on advertising revenue.",
+        "The November 2026 public testing release made Ladybird accessible to people who could not compile its source code themselves. Mac and Linux users could finally download the browser, try familiar websites and report problems directly.",
+        "The December 30 Windows release generated substantial discussion on Hacker News, a technology discussion forum. The announcement accumulated more than 1,200 voting points and 600 comments, demonstrating renewed attention from technically interested readers.",
+        "On 2027-01-01, the supplied GitHub Trending snapshot recorded 168 new stars, bringing the total to 73,497. Stars indicate interest or bookmarking, not active browser usage. The Windows release two days earlier is the strongest identifiable explanation for renewed attention, although no evidence directly attributes those stars to it."
+      ],
+      "problem": "Many browsers depend on the same underlying software to display websites. People who want greater independence from the companies controlling that technology have relatively few alternatives, and building another browser engine requires years of specialized work.",
+      "solution": "Ladybird is an open-source web browser with its own engine, the software that turns website code into interactive pages. Users can download an early testing version for Windows, macOS or Linux, browse websites and report problems. Some websites still fail to work, and the browser can crash.",
+      "target_users": "People interested in independent browsers, early adopters willing to test unfinished software, and developers who want to improve how websites work across different browsers.",
+      "launch_channel": "Andreas Kling's personal blog",
+      "launch_url": "https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project/",
+      "launch_date": "2022-09-12",
+      "how_it_spread": "Kling documented the browser’s beginnings through programming videos and a blog post. The project grew beyond SerenityOS, his experimental operating system, and gained an organization dedicated to funding development. Public downloads subsequently widened participation beyond programmers, while discussions on Hacker News brought each major release to a broader technology audience.",
+      "timeline": [
+        {
+          "date": "2022-07-04",
+          "event": "Andreas Kling recorded himself creating a graphical interface for the SerenityOS browser engine on Linux, producing the original Ladybird prototype.",
+          "source_url": "https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project/"
+        },
+        {
+          "date": "2022-09-12",
+          "event": "Kling publicly introduced Ladybird as a browser project intended to work across multiple operating systems, expanding its ambitions beyond SerenityOS.",
+          "source_url": "https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project/"
+        },
+        {
+          "date": "2024-05-30",
+          "event": "The current GitHub repository was created, giving the browser a dedicated home for public development.",
+          "source_url": "https://github.com/LadybirdBrowser/ladybird"
+        },
+        {
+          "date": "2024-07-01",
+          "event": "Kling and GitHub co-founder Chris Wanstrath announced a nonprofit dedicated to financing and organizing independent browser development.",
+          "source_url": "https://ladybird.org/posts/announcement/"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Ladybird released downloadable testing versions for macOS and Linux, allowing people without programming experience to try the browser.",
+          "source_url": "https://ladybird.org/posts/alpha/"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "The public testing release reached Hacker News, where readers discussed browser compatibility, performance and readiness for everyday use.",
+          "source_url": "https://news.ycombinator.com/item?id=50614249"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Kling released a Windows version ahead of the original schedule, citing repeated requests from prospective users.",
+          "source_url": "https://ladybird.org/posts/windows-alpha/"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "The Windows announcement reached Hacker News, generating hundreds of comments and exposing the release to a wider technical audience.",
+          "source_url": "https://news.ycombinator.com/item?id=51120999"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "GitHub Trending recorded 168 additional daily stars. The repository had 3,558 forks, meaning developers had created thousands of personal copies.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://news.ycombinator.com/best",
+        "https://ladybird.org"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 134328,
+        "usage": {
+          "input_tokens": 245866,
+          "cached_input_tokens": 218256,
+          "output_tokens": 2466,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "unslothai",
+        "name": "unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "chatgpt",
+          "deepseek",
+          "fine-tuning",
+          "gemma",
+          "image-generation",
+          "llama",
+          "llm",
+          "llms",
+          "openai",
+          "python",
+          "qwen",
+          "reinforcement-learning",
+          "self-hosted",
+          "stable-diffusion",
+          "text-to-speech",
+          "tts",
+          "ui",
+          "unsloth"
+        ],
+        "homepage": "https://unsloth.ai",
+        "license": "Apache-2.0",
+        "stars": 86459,
+        "forks": 8118,
+        "stars_in_period": 244,
+        "period": "daily",
+        "built_by": [
+          "danielhanchen",
+          "pre-commit-ci",
+          "shimmyshimmer",
+          "NilayYadav",
+          "oobabooga"
+        ],
+        "created_at": "2023-11-29T16:50:09Z",
+        "pushed_at": "2027-01-01T17:24:22Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Funslothai%2Funsloth\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "unslothai/unsloth",
+      "analyzed_at": "2027-01-01T17:26:38.804705Z",
+      "reason_sources": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/188197j/80_faster_50_less_memory_0_accuracy_loss_llama/",
+        "https://huggingface.co/blog/unsloth-trl",
+        "https://github.blog/news-insights/company-news/2024-github-accelerator-meet-the-11-projects-shaping-open-source-ai/",
+        "https://unslothai.substack.com/p/introducing-unsloth-studio",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1yxc53x/meet_unsloth_creative_studio/",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Unsloth initially attracted attention by making AI training practical on less expensive hardware. Daniel Han shared working examples that readers could try using Google's free online computing service, making the performance claims easy to investigate.",
+        "Hugging Face, a major platform for sharing AI models and development tools, published a joint evaluation covering 59 training runs. Unsloth achieved up to 2.7 times the training speed and used up to 74% less graphics memory in those tests. Integration with existing training software made adoption easier.",
+        "GitHub, the platform where developers share software, selected Unsloth as one of 11 projects for its 2024 open-source AI accelerator. The program provided financial support, mentorship and exposure to a wider developer audience.",
+        "The introduction of Unsloth Studio expanded its potential audience beyond programmers. People could customize and run AI models through a graphical interface without writing training code.",
+        "The December 30 Creative Studio announcement gave people interested in generating images, audio and video a new reason to explore Unsloth. Its Reddit discussion shows interest in using these capabilities together on personal computers.",
+        "The January 1, 2027 snapshot recorded 244 new GitHub stars, bringing the total to 86,459. Stars indicate interest or bookmarking, not active usage. The Creative Studio launch and December 31 performance improvements are plausible contributors, but no public evidence establishes how many stars either generated or whether this represents an unusual daily spike."
+      ],
+      "problem": "Customizing an AI model can require expensive graphics cards, substantial computing time and specialized programming knowledge. People who want to work with their own data on personal computers often encounter hardware limits and complicated software.",
+      "solution": "Unsloth helps people run and customize AI models on their own computers. It reduces the memory and computation needed to learn from new examples, and provides a graphical application for preparing data, training models and testing results. Users can export their customized models or use them locally to generate text, images, audio and video.",
+      "target_users": "AI developers, researchers, students, independent creators and small teams that want to customize or run AI models using hardware they already own, particularly when computing budgets or data privacy matter.",
+      "launch_channel": "Unsloth's website and Reddit's LocalLLaMA community for people running AI models on their own hardware",
+      "launch_url": "https://www.unsloth.ai/introducing",
+      "launch_date": "2023-12-01",
+      "how_it_spread": "The Han brothers reached early enthusiasts through Reddit and shared experiments that readers could reproduce. Hugging Face then introduced the software to developers already training AI models, while GitHub gave it broader institutional visibility. Later graphical applications and support for new models brought it to people interested in using AI locally without programming.",
+      "timeline": [
+        {
+          "date": "2023-12-01",
+          "event": "Brothers Daniel and Michael Han introduced Unsloth. Daniel shared runnable training examples with Reddit readers interested in using AI on personal hardware.",
+          "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/188197j/80_faster_50_less_memory_0_accuracy_loss_llama/"
+        },
+        {
+          "date": "2024-01-10",
+          "event": "Hugging Face published reproducible performance tests and showed developers how to incorporate Unsloth into existing AI training software.",
+          "source_url": "https://huggingface.co/blog/unsloth-trl"
+        },
+        {
+          "date": "2024-05-23",
+          "event": "GitHub selected Unsloth for its accelerator, a program providing funding and mentorship to promising publicly developed software projects.",
+          "source_url": "https://github.blog/news-insights/company-news/2024-github-accelerator-meet-the-11-projects-shaping-open-source-ai/"
+        },
+        {
+          "date": "2024-12-04",
+          "event": "Daniel Han discussed model compression on Hacker News, a technology discussion site. The modest response shows that some promotion reached relatively few readers.",
+          "source_url": "https://news.ycombinator.com/item?id=42321583"
+        },
+        {
+          "date": "2026-03-17",
+          "event": "Unsloth launched Studio, allowing people to train, test and export AI models through a browser without writing code.",
+          "source_url": "https://unslothai.substack.com/p/introducing-unsloth-studio"
+        },
+        {
+          "date": "2026-12-30",
+          "event": "Unsloth introduced Creative Studio, bringing image, video and audio generation together in a desktop application and attracting discussion on Reddit.",
+          "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxc53x/meet_unsloth_creative_studio/"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Unsloth improved Creative Studio and accelerated processing of instructions for Qwen4, a language model, on supported graphics cards and Apple computers.",
+          "source_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "GitHub Trending recorded 244 additional stars. The repository also had 8,118 forks, representing copies developers made for their own work.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/unslothai/unsloth",
+        "https://unsloth.ai/",
+        "https://github.com/unslothai/unsloth/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 93144,
+        "usage": {
+          "input_tokens": 223061,
+          "cached_input_tokens": 193066,
+          "output_tokens": 1982,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "huggingface",
+        "name": "speech-to-speech",
+        "url": "https://github.com/huggingface/speech-to-speech",
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "assistant",
+          "language-model",
+          "machine-learning",
+          "python",
+          "speech",
+          "speech-synthesis",
+          "speech-to-text",
+          "speech-translation"
+        ],
+        "license": "Apache-2.0",
+        "stars": 14587,
+        "forks": 1799,
+        "stars_in_period": 225,
+        "period": "daily",
+        "built_by": [
+          "andimarafioti",
+          "jackboyla",
+          "eustlb",
+          "A-Mahla",
+          "salignatmoandal"
+        ],
+        "created_at": "2024-08-07T15:32:09Z",
+        "pushed_at": "2026-12-26T22:36:05Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fhuggingface%2Fspeech-to-speech\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "huggingface/speech-to-speech",
+      "analyzed_at": "2027-01-01T17:26:02.384652Z",
+      "reason_sources": [
+        "https://huggingface.co/blog/s2s_endpoint",
+        "https://news.ycombinator.com/item?id=41941845",
+        "https://huggingface.co/blog/local-reachy-mini-conversation",
+        "https://github.com/huggingface/speech-to-speech/releases",
+        "https://trendoday.com/github/repo/huggingface/speech-to-speech",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Hugging Face, a company that hosts and develops publicly available AI models, gave developers a working example of how to combine separate AI models into a conversational voice assistant. Its early guide also showed how to run the system on rented computing infrastructure.",
+        "Developers could replace individual components to suit their own applications. In October 2024, a participant on Hacker News, a technology discussion forum, recommended the project to someone exploring offline speech translation because it was easy to modify.",
+        "The project gained a concrete use beyond software experiments when Hugging Face showed how to use it with Reachy Mini, a programmable desktop robot. Owners could have spoken conversations with the robot without sending their audio outside their network.",
+        "The September 2026 release simplified trying the software by letting developers start a complete voice conversation with one command. It also expanded the choice of speech recognition and voice generation models.",
+        "The independent ranking tracker Trendoday recorded the project at ninth among trending Python repositories on 2026-12-31. By 2027-01-01, it had reached fourth in Python and twelfth across all languages, confirming that attention was increasing across successive days.",
+        "On 2027-01-01, the supplied GitHub Trending snapshot recorded 225 new stars, bringing the total to 14,587. Stars indicate interest or bookmarking. The 1,799 forks represent copies of the code. Neither measures active users. No verified release, viral post or other event explains that day's increase."
+      ],
+      "problem": "Building a voice assistant requires getting several AI systems to listen, understand a question and speak a reply quickly enough for a natural conversation. Developers who want to keep recordings private also need the whole process to work on their own hardware.",
+      "solution": "Speech-to-Speech turns a computer into a voice assistant using open-source AI models. It detects when someone finishes speaking, converts their speech into text, generates a reply and reads it aloud. Developers can replace individual models, connect their own applications and run conversations offline after downloading the models.",
+      "target_users": "Software developers, robotics builders and AI researchers creating customizable voice assistants, especially those who need offline operation or control over where conversations are processed.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "Hugging Face contributors including Andres Marafioti and Eustache Le Bihan published an early technical guide. Developers subsequently discussed the project on Reddit and Hacker News. Later, the Reachy Mini integration introduced it to robot builders. The original public announcement and the relative contribution of each channel to star growth remain unverified.",
+      "timeline": [
+        {
+          "date": "2024-08-07",
+          "event": "Hugging Face created the GitHub repository. Its creation date establishes the project's origins, although the original public announcement remains unverified.",
+          "source_url": "https://github.com/huggingface/speech-to-speech"
+        },
+        {
+          "date": "2024-10-22",
+          "event": "Marafioti, Le Bihan and two colleagues published a guide demonstrating how developers could run the voice assistant on Hugging Face's hosted infrastructure.",
+          "source_url": "https://huggingface.co/blog/s2s_endpoint"
+        },
+        {
+          "date": "2024-10-29",
+          "event": "A Hacker News participant recommended the repository as a starting point for building an offline speech translator, demonstrating interest beyond its original purpose.",
+          "source_url": "https://news.ycombinator.com/item?id=41941845"
+        },
+        {
+          "date": "2026-05-27",
+          "event": "Hugging Face engineers Amir Mahla and Andres Marafioti demonstrated how Reachy Mini owners could use the project for private, locally processed conversations.",
+          "source_url": "https://huggingface.co/blog/local-reachy-mini-conversation"
+        },
+        {
+          "date": "2026-09-06",
+          "event": "Version 1.0 simplified starting a voice conversation and expanded the range of speech models developers could use.",
+          "source_url": "https://github.com/huggingface/speech-to-speech/releases/tag/v1.0.0"
+        },
+        {
+          "date": "2026-10-24",
+          "event": "Marafioti released version 1.1, adding further speech-processing options. This was the latest published release identified before the January snapshot.",
+          "source_url": "https://github.com/huggingface/speech-to-speech/releases"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Trendoday recorded the repository at ninth on GitHub's daily Python trending list, documenting renewed attention before the January snapshot.",
+          "source_url": "https://trendoday.com/github/repo/huggingface/speech-to-speech"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The project gained 225 stars in the supplied daily snapshot, confirming a fresh increase in developer interest whose immediate cause remains unknown.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ga6utn/speech_to_speech_pipelines/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "history_used": true,
+    "attempts": [
+      {
+        "duration_ms": 119461,
+        "usage": {
+          "input_tokens": 207032,
+          "cached_input_tokens": 181023,
+          "output_tokens": 2272,
+          "reasoning_output_tokens": 9
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "hatchet-dev",
+        "name": "hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "topics": [
+          "concurrency",
+          "dag",
+          "distributed",
+          "distributed-systems",
+          "durable-execution",
+          "event-driven",
+          "fastapi",
+          "golang",
+          "nodejs",
+          "python",
+          "queue",
+          "typescript",
+          "workflow-engine"
+        ],
+        "homepage": "https://hatchet.run",
+        "license": "MIT",
+        "stars": 9017,
+        "forks": 614,
+        "stars_in_period": 313,
+        "period": "daily",
+        "built_by": [
+          "dependabot",
+          "abelanger5",
+          "mrkaye97",
+          "grutt",
+          "mnafees"
+        ],
+        "created_at": "2023-12-15T17:50:29Z",
+        "pushed_at": "2027-01-01T15:16:41Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2Fhatchet-dev%2Fhatchet\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "hatchet-dev/hatchet",
+      "analyzed_at": "2027-01-01T17:18:35.086355Z",
+      "reason_sources": [
+        "https://news.ycombinator.com/item?id=39643136",
+        "https://www.reddit.com/r/golang/comments/1b30xkp",
+        "https://news.ycombinator.com/item?id=40810986",
+        "https://hatchet.run/announcement/hatchet-v2",
+        "https://pydantic.dev/articles/hatchet-pydantic-ai",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "Developers recognized a familiar problem in Hatchet's early pitch. It could keep track of unfinished work using PostgreSQL, a database many teams already operate. The founders' presentation on Hacker News, a technology discussion forum, attracted 578 points and 189 comments, showing substantial interest among developers.",
+        "The project showed early signs of practical use. In February 2024, the creators reported that five companies were already using it in live applications. This was an encouraging early adoption signal, although the figure was self-reported.",
+        "Opening the hosted service made Hatchet easier to try because developers could use it without operating their own servers. The announcement attracted another 245 points and 95 comments on Hacker News.",
+        "In November 2026, Hatchet expanded its ability to coordinate work across different computing environments and announced $5.7 million in early-stage funding. The investment supported further development as AI applications were creating demand for more reliable background processing.",
+        "In December 2026, Pydantic AI, a toolkit for building AI applications in Python, added direct support for Hatchet. Developers could now resume interrupted AI tasks without repeating completed work. That introduced Hatchet to an established audience of AI developers.",
+        "The supplied 2027-01-01 GitHub Trending snapshot recorded 313 new stars and 9,017 total. Stars indicate interest or bookmarking, not active use. A separate archive recorded different figures that day. Recent AI integrations provide a plausible backdrop, but no specific announcement or viral post could be established as the cause of this spike."
+      ],
+      "problem": "Applications often need to process files, synchronize data or complete several AI requests after a user starts an action. If a server crashes or an external service stops responding, developers can lose progress and struggle to determine what needs to run again.",
+      "solution": "Hatchet is an open-source system that organizes background work and saves its progress in a database. It retries failed tasks, coordinates steps that depend on one another and provides a dashboard showing what happened. Developers can resume interrupted work without rebuilding the entire process themselves.",
+      "target_users": "Software developers and engineering teams building applications that process large amounts of data, run scheduled jobs or coordinate AI assistants that perform multiple steps over time.",
+      "launch_channel": "Reddit (r/golang, a community for Go programmers)",
+      "launch_url": "https://www.reddit.com/r/golang/comments/18ydr78",
+      "launch_date": "2024-01-04",
+      "how_it_spread": "Founders Alexander Belanger and Gabe Ruttner initially reached programmers through Reddit and then brought Hatchet to a broader technical audience on Hacker News. Their participation in Y Combinator, a program that helps early-stage companies develop their businesses, provided additional exposure. Later, the hosted service and integration with AI development tools gave more developers ways to encounter and try the project.",
+      "timeline": [
+        {
+          "date": "2023-12-15",
+          "event": "The current GitHub repository was created, establishing the public codebase for Hatchet's background processing system.",
+          "source_url": "https://github.com/hatchet-dev/hatchet"
+        },
+        {
+          "date": "2024-01-04",
+          "event": "The Hatchet team introduced its workflow engine to Reddit's Go programming community, demonstrating how applications could respond to events.",
+          "source_url": "https://www.reddit.com/r/golang/comments/18ydr78"
+        },
+        {
+          "date": "2024-02-29",
+          "event": "The team announced that Hatchet had completed preliminary testing and reported its first five companies using it in live applications.",
+          "source_url": "https://www.reddit.com/r/golang/comments/1b30xkp"
+        },
+        {
+          "date": "2024-03-08",
+          "event": "Belanger and Ruttner presented Hatchet on Hacker News, prompting extensive discussion about reliable background processing and database design.",
+          "source_url": "https://news.ycombinator.com/item?id=39643136"
+        },
+        {
+          "date": "2024-06-27",
+          "event": "The founders opened Hatchet Cloud to everyone, allowing developers to try the hosted service without an invitation.",
+          "source_url": "https://news.ycombinator.com/item?id=40810986"
+        },
+        {
+          "date": "2026-01-13",
+          "event": "Belanger explained Hatchet's origins and reaffirmed its permissive open-source license, addressing concerns about future restrictions on independent use.",
+          "source_url": "https://hatchet.run/blog/two-years-open-source"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Hatchet announced version two and $5.7 million in funding, expanding its support for applications that distribute work across different computing environments.",
+          "source_url": "https://hatchet.run/announcement/hatchet-v2"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Pydantic AI introduced built-in Hatchet support, demonstrating how interrupted AI applications could resume without repeating completed requests.",
+          "source_url": "https://pydantic.dev/articles/hatchet-pydantic-ai"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "Hatchet published version 0.16.0 of its Ruby programming library. The release confirms ongoing development, but its effect on attention is unknown.",
+          "source_url": "https://github.com/hatchet-dev/hatchet/releases"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "An independent GitHub Trending archive listed Hatchet first among Go projects, recording 8,846 stars and a daily gain of 35.",
+          "source_url": "https://github.com/CrazyFondpeace/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://www.ycombinator.com/companies/hatchet-run",
+        "https://github.com/trending"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 169026,
+        "usage": {
+          "input_tokens": 181880,
+          "cached_input_tokens": 155766,
+          "output_tokens": 2088,
+          "reasoning_output_tokens": 8
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "NVIDIA",
+        "name": "SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "topics": [
+          "agent-evaluation",
+          "agent-plugins",
+          "agent-security",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "benchmark",
+          "ci-templates",
+          "claude-code",
+          "codex",
+          "evaluation",
+          "github-actions",
+          "harbor-framework",
+          "harness",
+          "plugin",
+          "plugin-evaluation",
+          "security-scanner",
+          "skill-evaluation",
+          "skill-evaluator",
+          "skills"
+        ],
+        "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+        "license": "Apache-2.0",
+        "stars": 5608,
+        "forks": 496,
+        "stars_in_period": 153,
+        "period": "daily",
+        "built_by": [
+          "rng1995",
+          "chrisknvidia",
+          "claude",
+          "YMuskrat",
+          "Afloat16"
+        ],
+        "created_at": "2026-06-24T02:32:26Z",
+        "pushed_at": "2027-01-01T16:37:21Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FNVIDIA%2FSkillEvaluator\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "NVIDIA/SkillEvaluator",
+      "analyzed_at": "2027-01-01T17:30:39.661109Z",
+      "reason_sources": [
+        "https://developer.nvidia.com/blog/evaluating-ai-agent-skill-performance-with-nvidia-skillevaluator/",
+        "https://www.reddit.com/r/openclaw/comments/1vt2hbw",
+        "https://github.com/NVIDIA/SkillEvaluator/releases/tag/v1.0.0",
+        "https://github.com/NVIDIA/SkillEvaluator/releases",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "NVIDIA, a major maker of AI chips and software, demonstrated the tool on more than 300 skills across over 30 of its products. It reported an average 41-point improvement in correctness on a 100-point scale when agents used those skills. This gave developers a concrete example of how to measure whether extra instructions help, although the results concern NVIDIA’s own selected skills.",
+        "OpenClaw, an open-source AI assistant project, announced work with NVIDIA to bring SkillEvaluator into ClawHub, its directory of downloadable skills. This introduced the project to people who wanted evidence that a skill would improve their assistant before installing it. The announcement establishes collaboration, but widespread adoption remains unverified.",
+        "The November release addressed a practical problem for developers sharing skills across different AI assistants. It added checks for whether an assistant would actually load a skill and expanded automated testing, making the project useful beyond research experiments.",
+        "The December release made repeated testing easier. Developers could receive feedback while editing skills, compare reports to find newly introduced problems and rerun failed tests. These improvements gave teams maintaining collections of skills a reason to keep using the tool.",
+        "On 2027-01-01, the supplied GitHub Trending snapshot recorded 153 new stars, bringing the total to 5,608, alongside 496 forks. Stars indicate interest or bookmarking, while forks are copies of the code. Neither establishes active usage. The recent releases and community exposure are plausible contributors, but no specific event could be verified as the cause of that day’s increase."
+      ],
+      "problem": "AI assistants can follow downloadable sets of instructions called skills, but developers often struggle to tell whether those instructions improve results, introduce risks or even load correctly. Testing every change across different assistants takes considerable work.",
+      "solution": "SkillEvaluator checks skills for quality, security problems, duplication and compatibility with AI assistants. It also runs the same tasks with and without a skill, then produces reports showing how the instructions affected results and which problems need attention.",
+      "target_users": "Developers creating AI assistant skills, teams maintaining shared collections of skills, and operators of directories who need to assess submissions before distributing them.",
+      "launch_channel": "GitHub Releases",
+      "launch_url": "https://github.com/NVIDIA/SkillEvaluator/releases/tag/v0.1.0",
+      "launch_date": "2026-08-05",
+      "how_it_spread": "NVIDIA followed its public release with a technical article and research paper explaining its experiments. OpenClaw then discussed bringing the results into its skill directory, while developers on Reddit shared their own experiences testing skills. These discussions establish interest beyond NVIDIA, although the available evidence does not identify which channel attracted the most visitors.",
+      "timeline": [
+        {
+          "date": "2026-06-24",
+          "event": "NVIDIA created the GitHub repository, beginning development ahead of its documented public release.",
+          "source_url": "https://github.com/NVIDIA/SkillEvaluator"
+        },
+        {
+          "date": "2026-08-05",
+          "event": "NVIDIA published version 0.1.0, explicitly identifying it as the first public release and making its evaluation framework available to developers.",
+          "source_url": "https://github.com/NVIDIA/SkillEvaluator/releases/tag/v0.1.0"
+        },
+        {
+          "date": "2026-08-19",
+          "event": "NVIDIA published results from hundreds of skills, demonstrating how developers could measure improvements in AI assistants’ task performance.",
+          "source_url": "https://developer.nvidia.com/blog/evaluating-ai-agent-skill-performance-with-nvidia-skillevaluator/"
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Christopher Kevin, Narendran Raghavan and ten coauthors published their evaluation research on arXiv, a public research archive, linking readers to the software.",
+          "source_url": "https://arxiv.org/abs/2608.20614"
+        },
+        {
+          "date": "2026-11-17",
+          "event": "NVIDIA announced its first major release, expanding compatibility checks and automated evaluation. A follow-up release supplied the complete downloadable package.",
+          "source_url": "https://github.com/NVIDIA/SkillEvaluator/releases/tag/v1.0.0"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Version 1.5.0 added immediate feedback during editing, report comparisons and selective retesting, making ongoing maintenance easier.",
+          "source_url": "https://github.com/NVIDIA/SkillEvaluator/releases"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The supplied daily GitHub Trending snapshot recorded 153 additional stars, confirming renewed attention without establishing its precise cause.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://docs.nvidia.com/skills/skillevaluator/",
+        "https://www.reddit.com/r/openclaw/comments/1vt2hbw",
+        "https://www.reddit.com/r/AgentSkills/comments/1yyxj0e/i_ran_static_checks_on_113_agent_skills_the/",
+        "https://www.reddit.com/r/codex/comments/1w4vloz",
+        "https://www.reddit.com/r/BestGitHubRepos/comments/1y5zgtn/skillevaluator_evaluate_and_improve_ai_agent/",
+        "https://pypi.org/project/skillevaluator/"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  },
+  {
+    "attempts": [
+      {
+        "duration_ms": 101222,
+        "usage": {
+          "input_tokens": 206764,
+          "cached_input_tokens": 181077,
+          "output_tokens": 1994,
+          "reasoning_output_tokens": 4
+        },
+        "confidence": "medium"
+      }
+    ],
+    "evidence": {
+      "repo": {
+        "owner": "DavidHDev",
+        "name": "react-bits",
+        "url": "https://github.com/DavidHDev/react-bits",
+        "description": "The largest open-source library of animated, interactive, and customizable React \u0026 Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "language": "JavaScript",
+        "topics": [
+          "3d",
+          "animations",
+          "component-library",
+          "components",
+          "components-library",
+          "components-react",
+          "css-animations",
+          "javascript",
+          "react",
+          "react-components",
+          "reactjs",
+          "tailwind",
+          "tailwindcss",
+          "ui-components",
+          "ui-library",
+          "web"
+        ],
+        "homepage": "https://reactbits.dev",
+        "stars": 56388,
+        "forks": 2945,
+        "stars_in_period": 374,
+        "period": "daily",
+        "built_by": [
+          "DavidHDev",
+          "EnderRomantice",
+          "PedroMarianoAlmeida",
+          "Copilot",
+          "joyalgeorgekj"
+        ],
+        "created_at": "2024-08-06T06:54:54Z",
+        "pushed_at": "2027-01-01T07:48:31Z"
+      },
+      "stars": {
+        "truncated": false
+      },
+      "notes": [
+        "Hacker News search: GET https://hn.algolia.com/api/v1/search?hitsPerPage=20\u0026query=github.com%2FDavidHDev%2Freact-bits\u0026restrictSearchableAttributes=url\u0026tags=story: unexpected status 403"
+      ]
+    },
+    "insight": {
+      "repo": "DavidHDev/react-bits",
+      "analyzed_at": "2027-01-01T17:28:22.230646Z",
+      "reason_sources": [
+        "https://motion.dev/magazine/interview-david-haz-creator-of-react-bits",
+        "https://dev.to/davidhaz/introducing-react-bits-a-library-of-beautifully-animated-react-ui-components-kcm",
+        "https://github.com/DavidHDev/react-bits",
+        "https://dev.to/kdjayakody_lk/5-sites-i-use-so-my-vibe-coded-apps-dont-look-ai-generated-c28",
+        "https://gh-trending.bintini.com/repo/DavidHDev/react-bits",
+        "https://github.com/trending"
+      ],
+      "why_popular": [
+        "The first attraction was unusual visual effects. Creator David Haz identified SplashCursor, which makes colorful fluid follow the mouse pointer, as the component that attracted the most early attention. It gave developers a striking example of what they could add to their own websites.",
+        "Developers could experiment with animations before committing to them. By January 2025, Haz had expanded the collection to more than 30 components, improved the interactive demonstrations and added customization options. He reported reaching nearly 1,000 GitHub stars in just over a week.",
+        "The collection grew to more than 220 free components. Developers can preview effects, adjust their appearance and copy editable code that fits their existing projects. This makes the collection useful across multiple projects and gives people reasons to return.",
+        "The rise of AI-assisted website building gave React Bits another audience. In October 2026, a developer writing on DEV Community, a publishing platform for programmers, recommended it to people trying to make AI-generated websites look less generic. This illustrates a new use case, although its contribution to star growth is unknown.",
+        "Interest was already growing before the latest appearance. An independent GitHub tracking service recorded 49,802 stars on 2026-10-20 and 56,038 on 2027-01-01. It also recorded eighth place among daily trending JavaScript projects on 2026-12-31, with 151 stars gained.",
+        "The supplied GitHub Trending snapshot for 2027-01-01 shows 374 new stars and 56,388 total. Stars are bookmarks or expressions of interest, not evidence of active use. The daily gain shows renewed attention, but no specific release, viral announcement or external recommendation could be verified as its immediate cause."
+      ],
+      "problem": "Building distinctive website animations can require considerable design and programming work. Developers often struggle to turn impressive visual demonstrations into reusable effects that fit their own websites.",
+      "solution": "React Bits provides ready-made animated elements for React, a popular tool for building websites. Developers can preview an effect, adjust its appearance and copy the underlying code into their project. Examples include animated headlines, interactive image galleries and backgrounds that respond to mouse movements.",
+      "target_users": "Website developers, designers who write code, and people using AI coding assistants to build portfolios, product pages and interactive websites.",
+      "launch_channel": "Unknown",
+      "launch_url": "",
+      "launch_date": "Unknown",
+      "how_it_spread": "David Haz initially built React Bits as a personal project. His account of its early growth appeared on DEV Community, followed by independent developer discussions and coverage in a specialist animation publication. Later recommendations introduced it to people building websites with AI. The original announcement and the source of its first surge remain unverified.",
+      "timeline": [
+        {
+          "date": "2024-08-06",
+          "event": "David Haz created the GitHub repository, establishing the project's development history. The exact public launch date remains unknown.",
+          "source_url": "https://github.com/DavidHDev/react-bits"
+        },
+        {
+          "date": "2025-01-08",
+          "event": "Haz published an introduction on DEV Community, reporting nearly 1,000 stars and explaining how the collection had grown since its 2024 launch.",
+          "source_url": "https://dev.to/davidhaz/introducing-react-bits-a-library-of-beautifully-animated-react-ui-components-kcm"
+        },
+        {
+          "date": "2025-07-28",
+          "event": "A developer on Reddit asked how to reproduce the project's homepage background, illustrating how its own website encouraged experimentation.",
+          "source_url": "https://www.reddit.com/r/nextjs/comments/1mb8ymo/"
+        },
+        {
+          "date": "2026-01-08",
+          "event": "Motion Magazine, a publication about web animation, interviewed Haz after React Bits passed 30,000 stars, documenting its early appeal and continued development.",
+          "source_url": "https://motion.dev/magazine/interview-david-haz-creator-of-react-bits"
+        },
+        {
+          "date": "2026-10-31",
+          "event": "An independent DEV Community writer recommended React Bits to people seeking more distinctive designs for websites built with AI assistance.",
+          "source_url": "https://dev.to/kdjayakody_lk/5-sites-i-use-so-my-vibe-coded-apps-dont-look-ai-generated-c28"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "An independent tracker recorded React Bits in eighth place on GitHub's daily JavaScript chart, showing heightened interest before the January snapshot.",
+          "source_url": "https://gh-trending.bintini.com/repo/DavidHDev/react-bits"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "The supplied daily snapshot recorded 374 additional stars, bringing the total to 56,388. The immediate trigger remains unverified.",
+          "source_url": "https://github.com/trending"
+        }
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/DavidHDev/react-bits/releases"
+      ],
+      "cost_usd": 0
+    },
+    "cached": false
+  }
+]
